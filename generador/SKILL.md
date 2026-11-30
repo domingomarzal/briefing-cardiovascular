@@ -513,6 +513,33 @@ parece normalidad y no lo era. Hasta la pasada siguiente (15 min) no se arreglab
  --oneline -3 origin/main`. Que no esté en local NO significa que no se generara.
  El arreglo manual es `git pull --ff-only` + ejecutar `sync.py`: 20 segundos.
 
+🔎 «ES RARO QUE NO HAYA NADA DE <SECCIÓN>»: CÓMO SE CONTESTA (30/11/2026, N25).
+El usuario preguntó por qué Dislipemia estaba vacía. La respuesta NO es «el cribado
+lo decidió»: hay que ABRIR EL CORPUS y enseñarle los candidatos uno por uno. Guion:
+  1. `n<n>_corpus.json` → clave `recs`. Filtra por `adate` DENTRO de la ventana y
+     busca la señal del tema (para lípidos: lipid|lipoprotein|cholester|statin|LDL|
+     PCSK9|Lp\(a\)|triglycerid|ezetimib|bempedoic|inclisiran|apolipoprotein|
+     dyslipid|hypercholesterol|remnant|atherogen).
+  2. Clasifica cada candidato: tipo no elegible (editorial/carta), ya seleccionado
+     en OTRA sección, o elegible de verdad.
+  3. Para el que quede, comprueba el abstract en PubMed, Crossref
+     (`api.crossref.org/works/<doi>`) y Europe PMC
+     (`ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:<pmid>&resultType=core`).
+  4. Mira si ese documento YA salió en un número anterior antes de proponerlo.
+ CASO N25, para que no se repita el trabajo: 7 candidatos lipídicos en ventana = 1
+ editorial (JACC Adv, LDL treatment gap) + 2 cartas (Circulation, Lp(a)) + 3 ya
+ seleccionados en otras secciones + 1 original de verdad, «Repeat lipoprotein(a)
+ measurements change the label, not the risk» (Eur J Prev Cardiol, 26-nov,
+ 10.1093/eurjpc/zwag599), SIN abstract en PubMed, Crossref NI Europe PMC, y OUP
+ bloquea la lectura automática. Por la regla dura del PASO 2 (sin abstract no entra)
+ la sección se queda vacía, y es correcto. El usuario lo revisó y dijo «así está ok».
+ Contexto que conviene darle: las tres semanas anteriores fueron densas en dislipemia
+ (statement de Lp(a) de la EAS en el N23, statement de estrategias hipolipemiantes
+ del ACC como DESTACADO del N24, Lp(a) y arteriopatía periférica en el N24).
+ ⚠️ NO se rellena una sección vacía con una ficha sin contenido verificable por
+ iniciativa propia: la ficha mínima del PASO 2 es SOLO para documentos de inclusión
+ obligatoria, o si el usuario lo autoriza expresamente para un caso concreto.
+
 PASO 12b — COORDINACIÓN DE LA CADENA COMPLETA (regla dura del usuario, 23/11/2026:
 «cada lunes tiene que ocurrir todo, como ocurría hasta ahora»). La cadena tiene
 CUATRO eslabones y cada uno es independiente de los demás, a propósito:
