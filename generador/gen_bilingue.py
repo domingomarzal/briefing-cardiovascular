@@ -292,7 +292,12 @@ def colorcss():
 
 def jl(a, t3=False):
     href = jlink(a["doi"], a["title_en"], a["key"]); cls = "j t3j" if t3 else "j"
-    return '<a class="%s" href="%s" target="_blank">%s</a>' % (cls, href, he(a["journal"]))
+    # SIN target en el marcado (30/11/2026). El visor de documentos del iPhone (el que
+    # abre un HTML recibido por WhatsApp o desde Archivos) no tiene pestanas y no
+    # ejecuta JavaScript: un enlace con target="_blank" no hace nada al tocarlo. Sin
+    # target, el visor pasa el enlace a Safari. En un navegador de verdad, el SCRIPT
+    # vuelve a poner target="_blank" (mejora progresiva), asi que alli no cambia nada.
+    return '<a class="%s" href="%s">%s</a>' % (cls, href, he(a["journal"]))
 
 def ptype_span(a):
     return T(a["ptype"], PTEN.get(a["ptype"], a["ptype"]), "ptype")
@@ -490,6 +495,8 @@ LOGO_B64 = __import__("base64").b64encode(open(os.path.join(os.path.dirname(os.p
 
 SCRIPT = """<script>
 (function(){
+ // Enlaces a revistas en pestana nueva SOLO cuando hay navegador (ver jl()).
+ document.querySelectorAll('a.j').forEach(function(a){ a.setAttribute('target','_blank'); a.setAttribute('rel','noopener'); });
  function setLang(l){
   document.querySelectorAll('[data-es]').forEach(function(e){var v=e.getAttribute('data-'+l); if(v!==null) e.textContent=v;});
   document.documentElement.setAttribute('lang', l==='en'?'en':'es');

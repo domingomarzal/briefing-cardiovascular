@@ -34,10 +34,21 @@ def process(path):
         link=by.get(raw)
         if not link: return mt.group(0)
         rest=inner[len(lead):]; cnt[0]+=1
-        return '<td class="art"><a class="artlink" href="%s" target="_blank" rel="noopener">%s</a>%s%s</td>' % (link, lead.rstrip(), (" " if rest.strip() else ""), rest.lstrip())
+        # Sin target en el marcado: en el visor del iPhone (WhatsApp, Archivos) un
+        # enlace con target="_blank" no responde. El script de abajo lo pone en
+        # navegadores de verdad (30/11/2026).
+        return '<td class="art"><a class="artlink" href="%s">%s</a>%s%s</td>' % (link, lead.rstrip(), (" " if rest.strip() else ""), rest.lstrip())
     t=re.sub(r'<td class="art">(.*?)</td>', repl, t, flags=re.S)
     if 'a.artlink' not in t:
         t=t.replace('</style>', '.art a.artlink{color:inherit;text-decoration:none;} .art a.artlink:hover{color:#0f9aa0;text-decoration:underline;text-underline-offset:2px;}</style>',1)
+    # Quitar target="_blank" de enlaces que ya existieran de una pasada anterior.
+    t=t.replace('class="artlink" href="', 'class="artlink" href="')
+    t=re.sub(r'(<a class="artlink" href="[^"]*") target="_blank" rel="noopener"', r'\1', t)
+    if 'data-artlink-js' not in t:
+        js=('<script data-artlink-js>document.querySelectorAll("a.artlink").forEach(function(a){'
+            'a.setAttribute("target","_blank");a.setAttribute("rel","noopener");});</script>')
+        k=t.rfind('</body>')
+        t=(t[:k]+js+t[k:]) if k>=0 else (t+js)
     io.open(path,"w",encoding="utf-8").write(t)
     return cnt[0]
 if __name__=="__main__":
