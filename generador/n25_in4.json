@@ -1,0 +1,212 @@
+[
+ {
+  "idx": 68,
+  "journal": "J Am Heart Assoc",
+  "title": "Role of the Optical Coherence Tomography-Guided Percutaneous Coronary Intervention for Patients With Anatomically Complex Lesions: An OCCUPI Substudy.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The OCCUPI (Optical Coherence Tomography-guided Coronary Intervention in Patients with Complex Lesions) trial demonstrated the superiority of optical coherence tomography (OCT)-guided percutaneous coronary intervention (PCI) over angiography-guided PCI. However, the definition of complex lesions varies across studies, limiting the interpretation of the clinical benefits of OCT guidance in complex coronary lesions. This study aimed to evaluate the clinical benefit of OCT-guided PCI in anatomical complex lesions from the OCCUPI trial population. METHODS: In this post hoc analysis, anatomically complex lesions were defined as left main disease, true bifurcation, chronic total occlusion, severe calcification, in-stent restenosis, total stent length >60 mm, multivessel PCI, ≥3 target lesions, or ≥3 implanted stents. The primary end point was major adverse cardiovascular events, defined as the composite of cardiac death, myocardial infarction, stent thrombosis, or ischemia-induced target-vessel revascularization at 12 months after PCI. RESULTS: Of the total OCCUPI population (n=1604), 1042 patients met the criteria for anatomically complex lesions: 523 (50.2%) were allocated to OCT-guided PCI and 519 (49.8%) to angiography-guided PCI. Compared with angiography-guided PCI, OCT-guided PCI resulted in a significantly lower risk of major adverse cardiovascular events (5.0% versus 8.3%; hazard ratio 0.59 [95% CI, 0.36-0.96]; P=0.034). Patients with OCT stent optimization had a lower incidence of major adverse cardiovascular events than those with stent sub-optimization (2.6% versus 10.1%; hazard ratio 0.24 [95% CI, 0.11-0.56]; P<0.001). CONCLUSIONS: Among patients who underwent PCI for anatomically complex coronary lesions, OCT guidance resulted in a significantly lower incidence of major adverse cardiovascular events at 12 months than angiography guidance, particularly when stent optimization was achieved. REGISTRATION: URL: https://www.clinicaltrials.gov; Unique Identifier: NCT03625908.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.049980"
+ },
+ {
+  "idx": 69,
+  "journal": "J Am Heart Assoc",
+  "title": "Associations Between Particle Radioactivity and Mean Arterial Pressure Among a Cohort of Older Men.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Although particulate matter and the radiometric components of ambient particulate matter, namely, particle radioactivity (PR) (measured as particle gross β activity), have been associated with cardiovascular health effects including increased blood pressure, there is a lack of epidemiological literature demonstrating associations between PR exposures on mean arterial pressure (MAP) differed by measured positions. As such, in this study, we examined the impact of PR exposures on MAP in a cohort of older men. METHODS: We investigated the associations between PR and MAP in sitting, supine, and standing positions using repeated measurements of 1749 participants including a total of 10 111 visits from 1980 to 2017. We analyzed the data using generalized linear mixed-effects regression models with random intercepts for each individual. RESULTS: We found increases in sitting MAP, supine MAP, and standing MAP associated with PR across all exposure windows (1-28 days) after adjusting for covariates, with supine MAP showing the strongest estimated associations. Specifically, an interquartile range change in the 28-day moving average PR exposure (Bq/m3) was associated with 1.66 (95% CI, 1.13-2.18) mm Hg (P<0.01), 1.78 (95% CI, 1.22-2.35) mm Hg (P<0.01), and 1.57 (95% CI, 1.00-2.14) mm Hg (P<0.01) increases in sitting MAP, supine MAP, and standing MAP, respectively. We also observed that the associations differed between diabetes groups for exposure windows of 1 to 3 days. CONCLUSIONS: As an extension of our previous study in 2018, we observe a positive association between PR exposures and MAP in different positions. MAP can be an important biomarker when assessing air pollution health effects on cardiovascular diseases.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.124.034353"
+ },
+ {
+  "idx": 70,
+  "journal": "Heart Rhythm",
+  "title": "Cardioneuroablation for Vasovagal Syncope: A Systematic Computed Tomography-Guided Anatomical Approach.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Cardioneuroablation (CNA) targeting parasympathetic ganglionated plexi (GP) is a emerging therapy for vasovagal syncope (VVS). Various methods have been proposed to identify GPs and optimize acute denervation. OBJECTIVES: To describe the results of an anatomy-guided, reproducible approach for CNA in patients with implantable loop recorder (ILR) and Holter based indication for ablation. METHODS: Consecutive patients with VVS who underwent anatomy-guided CNA using segmented Computed Tomography (CT) imaging for ILR-guided indication were retrospectively included. The primary outcome included clinical recurrence of ILR-documented bradyarrhythmia. RESULTS: Fifty-four patients (mean age 39.9±12.7, 50% female) from four centers were included. All patients had spontaneous cardioinhibitory syncope documented, predominantly by ILR (89%), with a mean pause duration of 17.5±12.6 seconds. Contrast-enhanced CT with epicardial fat segmentation identified GP locations and guided ablation in all patients. Extra-cardiac vagal stimulation (ECVS) was used as a procedural endpoint in 61.1% of patients. The superior paraseptal GP and the inferior paraseptal GP were the primary GPs targeted (90.7% and 96.3% respectively). Additional GPs were targeted when ECVS continued to induce sinus arrest or atrioventricular block after initial denervation. Mean procedural time was 127.5 ± 32 minutes. During a follow-up of 17.4±11.9 months, all patients were monitored with ILR; 9 patients (18%) experienced the primary outcome, including atrioventricular block in 33.3%. CONCLUSION: An anatomically guided CNA strategy based on fat-pad segmented CT, combined with patient selection using documented spontaneous VVS events and follow-up with ILR, appears to be a practical approach for the management of VVS.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.031"
+ },
+ {
+  "idx": 71,
+  "journal": "Eur J Heart Fail",
+  "title": "Clinical profiles and associated outcomes of distinct inflammatory phenotypes in patients with acute heart failure.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Elevated levels of inflammatory biomarkers are common in acute decompensated heart failure (ADHF) and have been associated with disease progression, diminished diuretic response and adverse outcomes, but a comprehesive understanding of specific inflammatory phenotypes remains elusive. We aimed to identify clinical characteristics, decongestion trajectories and outcomes across inflammatory profiles. METHODS: Plasma levels of 34 cytokines were measured in 270 patients hospitalized for ADHF enrolled in PUSH-AHF. Unsupervised clustering analyses were performed on cytokine levels to identify patient subgroups based on their inflammatory phenotype. Clinical characteristics, diuresis, natriuresis and clinical outcomes were compared among clusters. We validated our findings in the Japanese JEDI-AHF cohort (n=301) using Random Forest-based cluster projection derived from cytokine levels. RESULTS: Four distinct inflammatory clusters were identified: a low-inflammation cluster, a low-grade eotaxin-dominant cluster, and two NF-κB-related inflammatory clusters characterized by IFN-γ/Th1 and Th17/IL-17-dominant responses, respectively. Patients in the low-inflammation and eotaxin-dominant-clusters had the most favourable outcomes. Patients within the IFN-γ/Th1-dominant cluster more often had pre-existing heart failure and reduced kidney function. Patients in the Th17/IL-17-dominant cluster predominantly presented with new-onset heart failure, preserved kidney function, the highest NT-proBNP levels and the most impaired natriuresis and diuresis. The IFN-γ/Th1-dominant cluster was associated with an increased risk of 180-day all-cause mortality (HR=2.59 95%CI [1.22-5.49]) compared to the low-inflammation cluster. External validation in JEDI-AHF showed similar findings. CONCLUSION: Distinct inflammatory phenotypes are present in patients with ADHF and associate with distinctly different clinical profiles, decongestion trajectories and outcomes. This underscores the heterogeneity of inflammation in ADHF and suggests a potential for personalized anti-inflammatory interventions.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ejhf/xuag341"
+ },
+ {
+  "idx": 72,
+  "journal": "BMJ",
+  "title": "Preconception antidepressant use in fathers and risk of metabolic disorders in offspring: Danish population based cohort study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "OBJECTIVES: To investigate the associations between paternal antidepressant use during spermatogenesis and risk of metabolic disorders in offspring. DESIGN: Nationwide population based cohort study. SETTING: Danish national registers. PARTICIPANTS: 1 365 887 liveborn singleton infants in Denmark from 2000 to 2023, followed from birth until 31 December 2023, death, emigration, or first occurrence of outcome, whichever came first. MAIN OUTCOME MEASURES: Metabolic disorders in offspring, including type 2 diabetes, hypertension, hypercholesterolaemia, and overweight or obesity, were identified from hospital and prescription records. Offspring of fathers who took antidepressants during spermatogenesis (three months before pregnancy) were compared with those of fathers who did not take antidepressants during this period and fathers who used antidepressants only during pregnancy to further account for underlying paternal mental health conditions. Associations between paternal antidepressant use and metabolic disorders, collectively and individually, were estimated as propensity score weighted hazard ratios using Cox regression. RESULTS: 23 572 (1.7%) offspring were born to fathers who used antidepressants during spermatogenesis. During a mean follow-up of 12.1 years (standard deviation 7.0 years), 18 353 (1.3%) offspring were diagnosed with a metabolic disorder, including 364 whose fathers used antidepressants during spermatogenesis and 17 989 whose fathers did not use antidepressants during this period (1.39 v 1.11 events per 1000 person years, respectively). Offspring whose fathers used antidepressants during spermatogenesis had a slightly higher risk of developing metabolic disorders (weighted hazard ratio 1.20, 95% confidence interval (CI) 1.04 to 1.38) compared with offspring who were unexposed. The associations varied by specific metabolic outcomes, with weighted hazard ratios ranging from 0.81 (95% CI 0.45 to 1.47) for hypercholesterolaemia to 1.64 (95% CI 1.21 to 2.22) for hypertension. However, when compared with offspring of fathers who took antidepressants during the pregnancy period only, no increased risk was found of any metabolic disorders (0.75, 95% CI 0.58 to 0.98) or of specific metabolic disorders. CONCLUSIONS: The slightly increased risk of metabolic disorders in offspring of fathers using antidepressants during spermatogenesis was probably attributable to underlying paternal mental health disorders. These findings offer reassurance for men treated with antidepressants before pregnancy.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1136/bmj-2026-101239"
+ },
+ {
+  "idx": 73,
+  "journal": "JACC Adv",
+  "title": "Comprehensive Exome Sequencing in Swedish Patients With Spontaneous Coronary Artery Dissection.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Spontaneous coronary artery dissection (SCAD) is a well-recognized cause of acute coronary syndrome particularly among women without conventional cardiovascular risk factors. Increasing evidence indicates a genetic contribution; however, the underlying genetic architecture of SCAD remains insufficiently understood. OBJECTIVES: The aim of this study was to assess the prevalence of rare variants in previously reported SCAD associated genes and to explore the potential presence of novel genetic alterations in well-characterized Swedish patients with SCAD. METHODS: The study comprised 201 patients enrolled in SweSCAD, a national project examining the clinical characteristics, etiology, and outcomes of SCAD. All individuals had a confirmed diagnosis based on invasive coronary angiography. Comprehensive exome sequencing was performed to identify rare variants contributing to disease susceptibility. RESULTS: Genetic variants that have been associated with SCAD according to current clinical genetics practice for variant reporting were identified in approximately 4% of patients. In addition, rare potentially relevant variants were detected in almost 60% of patients in genes associated with vascular integrity and vascular remodeling. CONCLUSIONS: This study supports SCAD as a genetically complex arteriopathy, driven by rare high-impact variants together with broader polygenic susceptibility. Variants in collagen, vascular extracellular matrix, and estrogen-responsive pathways provide biologically plausible links to female-predominant disease. Although the diagnostic yield of clearly actionable variants is modest, these findings support broader genomic evaluation beyond overt syndromic presentations and highlight the need for larger integrative genomic and functional studies to refine risk stratification and management.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103386"
+ },
+ {
+  "idx": 74,
+  "journal": "JACC Cardiovasc Interv",
+  "title": "Pharmacodynamic Effects of Different Ticagrelor Dosing Regimens With and Without Aspirin in Patients With Diabetes.",
+  "ptypes": [
+   "Comparative Study",
+   "Equivalence Trial",
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "BACKGROUND: Although P2Y12 inhibitor monotherapy with ticagrelor is efficacious for secondary prevention in coronary artery disease (CAD) patients with diabetes mellitus (DM), there are limited data on its pharmacodynamic (PD) effects and the impact of drug dosing. OBJECTIVES: The aim of this study was to assess the PD effects of ticagrelor monotherapy at a 60-mg dosing regimen and how this compares with ticagrelor- and clopidogrel-based dual antiplatelet therapy (DAPT). METHODS: OPTIMUS-7 (Optimizing Antiplatelet Therapy in Diabetes Mellitus-7) is a randomized PD study in CAD patients with DM (n = 81). After a 7-day run-in with DAPT using aspirin (81 mg once daily) plus ticagrelor (90 mg twice daily), followed by ticagrelor 90 mg monotherapy for 10 days, patients were randomized to: 1) ticagrelor 60 mg monotherapy; 2) aspirin plus ticagrelor 60 mg; or 3) aspirin plus clopidogrel 75 mg. PD assessments included VerifyNow P2Y12 reaction units (PRU), whole-blood vasodilator-stimulated phosphoprotein, and light transmittance aggregometry. The primary endpoint was noninferiority of ticagrelor 60 mg monotherapy vs aspirin plus ticagrelor 60 mg on trough levels of PRU after 10 days (noninferiority margin 45 PRU). Markers of thromboxane-mediated platelet reactivity and total platelet-mediated global thrombogenicity were also assessed. RESULTS: Ticagrelor 60 mg monotherapy led to similar PRU levels compared with aspirin plus ticagrelor 60 mg (47 PRU [95% CI: 24-69 PRU] vs 40 PRU [95% CI: 18-61 PRU]; mean difference 7 PRU; 95% CI: -23 to 38 PRU), meeting the noninferiority primary endpoint. Clopidogrel-based DAPT showed higher PRU than both ticagrelor dosing regimens. Light transmittance aggregometry and whole-blood vasodilator-stimulated phosphoprotein showed parallel findings. Markers of thromboxane-mediated platelet reactivity and total platelet-mediated global thrombogenicity were increased with ticagrelor monotherapy compared with DAPT. CONCLUSIONS: In CAD patients with DM, ticagrelor 60 mg monotherapy achieved similar P2Y12 inhibition compared with aspirin plus ticagrelor 60 mg and greater inhibition than clopidogrel-based DAPT. Ticagrelor monotherapy showed increased thromboxane-mediated aggregation and total platelet-mediated global thrombogenicity compared with DAPT regimens. (Ticagrelor With and Without Aspirin in Patients With Diabetes Mellitus [OPTIMUS-7]; NCT04484259).",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcin.2026.08.023"
+ },
+ {
+  "idx": 75,
+  "journal": "JACC Heart Fail",
+  "title": "Genetic and Clinical Predictors of Myocardial Recovery in Biopsy-Proven Pediatric Myocarditis Requiring Ventricular Assist Device.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Myocardial recovery with ventricular assist device (VAD) support is a rare but favorable outcome. OBJECTIVES: This study aims to identify genetic and clinical determinants of myocardial recovery in pediatric patients with myocarditis requiring VAD support. METHODS: This multicenter study included 86 pediatric patients with biopsy-proven myocarditis on VAD support from MYKKE (Myocarditis Registry for Children and Adolescents). A subcohort (n = 57) underwent next-generation sequencing of cardiomyopathy-associated genes. Patients were stratified by outcome (recovery vs nonrecovery). The least absolute shrinkage and selection operator (LASSO) model and logistic regression were applied to identify clinical variables of recovery. Gene burden and rare variant enrichment analyses were conducted. RESULTS: Recovery occurred in 37% (32/86) of patients. Cardiomyopathy-associated variants were enriched in the cohort compared with population control subjects (P < 0.001). Likely pathogenic/pathogenic (LP/P) cardiomyopathy-associated variants were more common in the nonrecovery group (P = 0.045). Gene burden analyses implicated TNNI3 (cardiac troponin I), BAG3 (BAG cochaperone 3), and LMNA (lamin A/C) in nonrecovery. Patients with findings of chronic myocarditis on biopsy more often carried LP/P variants or high-probability variants of uncertain significance compared with patients with acute myocarditis (P = 0.027). The LASSO-derived model showed good discrimination for recovery (area under the curve: 0.90; 95% CI: 0.83-0.98), identifying 11 variables. In multivariable logistic regression analysis, young age, female sex, and acute myocarditis on biopsy were significantly associated with recovery. Genetic variants provided independent negative predictive value for recovery beyond the LASSO-derived model (LP/P: P = 0.065; LP/P/high-probability variants of uncertain significance: P = 0.008). CONCLUSIONS: In pediatric myocarditis, myocardial recovery is associated with absence of cardiomyopathy-associated genetic variants, severe inflammation, and young age. Incorporating genetic analyses into the diagnostic workflow may improve identification of recovery candidates and guide personalized treatment strategies.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jchf.2026.103506"
+ },
+ {
+  "idx": 76,
+  "journal": "JAMA Cardiol",
+  "title": "Computed Tomography Imaging Markers Associated With Prognosis at 10 Years: A Post Hoc Analysis of the SCOT-HEART Randomized Clinical Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "IMPORTANCE: Coronary computed tomography (CT) angiography reduces long-term myocardial infarction in patients with stable chest pain. However, the extent to which quantitative and qualitative plaque characteristics retain prognostic value over the long term remains unclear. OBJECTIVE: To assess the association between CT markers of coronary artery disease and 10-year outcomes. DESIGN, SETTING, AND PARTICIPANTS: This was a post hoc observational analysis of the Scottish Computed Tomography of the HEART (SCOT-HEART) randomized clinical trial, which took place at 3 centers in Scotland from November 2010 to September 2014. Participants in the SCOT-HEART trial who underwent CT were included, after excluding those with for whom CT was not available or was not of adequate quality for analysis. This analysis was conducted from November 2010 to May 2023. EXPOSURES: Quantitative assessment (Autoplaque 2.5) included calcium score and burden in percentage of calcified, noncalcified, low-attenuation, and total plaque and right coronary artery pericoronary adipose tissue (RCA PCAT) attenuation. Obstructive disease (>70% stenosis) and adverse plaque characteristics were visually assessed. MAIN OUTCOMES AND MEASURES: The primary outcome was myocardial infarction or coronary artery disease death at 10 years. RESULTS: Among 1769 patients (mean [SD] age, 57.6 [9.4] years; 997 [56.4%] male), a primary event occurred in 117 (6.6%) during the 10 years of follow-up. Patients with myocardial infarction or coronary artery disease death had a higher median (IQR) cardiovascular risk score (22 [15-32] vs 15 [9-23]; P < .001), calcium score (387 [59-1041] vs 15 [0-190] Agatston units; P < .001), and more had obstructive disease (59% vs 23%; P < .001). Median (IQR) total (37.7 [0-48.8] vs 48.6 [42.2-54.7]; P < .001), calcified (0.3 [0-2.5] vs 3.2 [0.9-7.9]; P < .001), noncalcified (34.5 [0-45.0] vs 42.5 [36.4-48.5]; P < .001), and low-attenuation plaque burden (3.9 [0-6.8] vs 6.3 [4.3-8.3]; P < .001) and mean (SD) RCA PCAT attenuation (-76.1 [8.2] vs -73.4 [8.7]; P = .002) were higher in patients with the primary outcome. When adjusted for cardiovascular risk score and CT scanner type, total, calcified, noncalcified, and low-attenuation plaque burdens were independently associated with the primary outcome in all patients (hazard ratio [HR] per doubling for total: 1.32; 95% CI, 1.18-1.48; P < .001; calcified: 1.65; 95% CI, 1.44-1.88; P < .001; noncalcified: 1.29; 95% CI, 1.16-1.44; P < .001; and low-attenuation plaque: 1.51; 95% CI, 1.28-1.78; P < .001), and in both male individuals (HR per doubling for total: 1.27; 95% CI, 1.10-1.46; P = .001; calcified: 1.53; 95% CI, 1.32-1.79; P < .001; noncalcified: 1.24; 95% CI, 1.08-1.42; P = .002; and low-attenuation plaque: 1.41; 95% CI, 1.15-1.73; P < .001) and female individuals (HR per doubling for total: 1.30; 95% CI, 1.07-1.57; P = .007; calcified: 1.64; 95% CI, 1.17-2.30; P = .004; noncalcified: 1.30; 95% CI, 1.07-1.57; P = .008; and low-attenuation plaque: 1.57; 95% CI, 1.15-2.13; P = .004), but RCA PCAT attenuation was not associated in male participants. Patients with a low-attenuation plaque burden greater than 4% were more likely to experience the primary event (adjusted hazard ratio, 2.66; 95% CI, 1.69-4.20; P < .001). CONCLUSIONS AND RELEVANCE: In this post hoc analysis of a randomized clinical trial, among patients with stable chest pain, CT findings including quantitative plaque metrics were associated with outcomes up to 10 years, suggesting potential prognostic value. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT01149590.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1001/jamacardio.2026.5350"
+ },
+ {
+  "idx": 77,
+  "journal": "J Am Heart Assoc",
+  "title": "Inflammasome Nexus: Central Role of NLRP3 Inflammasome in Cardiovascular-Kidney-Metabolic Syndrome.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Cardiovascular-kidney-metabolic syndrome is a systemic disease resulting from interactions and exacerbation of dysfunction among the cardiovascular, kidney, and metabolic systems. It is characterized by high prevalence, high mortality, and rapid disease progression. Chronic low-grade inflammation is a key underlying pathological mechanism, with the NLRP3 (NOD-like receptor pyrin domain-containing 3) inflammasome serving as a central molecular hub. This hub integrates signals from metabolic disturbances, cardiovascular injury and renal damage. This integration drives a vicious cycle of \"inflammation-injury-reactivation\", ultimately promoting multi-organ functional decline. This review systematically summarizes the structural composition, priming, and activation mechanisms of the NLRP3 inflammasome. It also clarifies its pathological roles in cardiovascular-kidney-metabolic syndrome. Furthermore, it provides an in-depth analysis of its novel role in establishing a cross-organ inflammatory cascade. Additionally, this review outlines the limitations and advances in current comprehensive management strategies for cardiovascular-kidney-metabolic syndrome. It evaluates intervention approaches targeting the NLRP3 inflammasome pathway and offers new perspectives for the development of prevention and control strategies.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.049546"
+ },
+ {
+  "idx": 78,
+  "journal": "JACC Cardiovasc Interv",
+  "title": "Transcatheter Valve Repair of Tricuspid Regurgitation: 2-Year Outcomes From the TriCLASP Study.",
+  "ptypes": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "abstract": "BACKGROUND: Tricuspid transcatheter edge-to-edge repair is a viable option for patients with ≥severe tricuspid regurgitation (TR). OBJECTIVES: This study aims to evaluate 2-year outcomes with the PASCAL transcatheter valve repair system from the TriCLASP European, single-arm, postmarket clinical follow-up study, including outcomes stratified by baseline TR severity. METHODS: The TriCLASP study evaluated the safety and effectiveness of tricuspid transcatheter edge-to-edge repair with the PASCAL system. TR reduction and clinical, functional, and quality of life outcomes were assessed at 2 years. Outcomes were also assessed by baseline TR severity (≤moderate vs ≥severe TR). RESULTS: In 300 enrolled patients, mean age was 80.1 years, 52.0% were women, and 75.8% had ≥severe TR. Significant and sustained TR reduction was observed from baseline to 2 years, with ≤moderate TR achieved in 81.3% (P < 0.001). The 2-year Kaplan-Meier estimates for survival and freedom from heart failure hospitalization (HFH) were 77.5% ± 2.6% and 71.9% ± 2.8%, respectively, with a 71.4% decrease in annualized HFH rate (P < 0.001). Patients experienced significant improvements in functional capacity and quality of life at 2 years (NYHA functional class I/II: 73.2%; 6-minute walk distance: +26.6 m; Kansas City Cardiomyopathy Questionnaire overall summary score: +7.3 points; all P < 0.001). Outcomes were similar in patients stratified by baseline ≤moderate and ≥severe TR, including significant TR reduction and meaningful clinical, functional, and quality-of-life improvements. CONCLUSIONS: Outcomes from the TriCLASP study confirm durable safety and effectiveness of the PASCAL system at 2 years in a postmarket setting. Results demonstrated significant and sustained TR reduction, favorable survival, reduced HFH, and clinically meaningful improvements in symptoms, function, and quality of life, which were consistent across patients with moderate and severe TR.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcin.2026.07.054"
+ },
+ {
+  "idx": 79,
+  "journal": "JACC Cardiovasc Interv",
+  "title": "Impact of Targeted Bleeding Source Treatment on Recurrent Bleeding Following Percutaneous Coronary Intervention.",
+  "ptypes": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "abstract": "BACKGROUND: Whether targeted treatment (TT) to potentially cure the cause of bleeding before percutaneous coronary intervention (PCI) is effective in preventing recurrent bleeding or death after PCI is unknown. OBJECTIVES: This study sought to assess whether TT affects recurrent bleeding or survival after PCI. METHODS: We included patients from the Cardiobase Bern PCI registry with Bleeding Academic Research Consortium (BARC) 2 to 4 bleeding before index PCI. TT was defined as surgical, interventional, or medical therapy targeted to cure the cause of prior bleeding. The primary endpoint was recurrent BARC 2 to 5 bleeding at the identical location; secondary endpoints were any BARC 2 to 5 bleeding and mortality throughout 1 year (median: 390 days [Q1-Q3: 371-430 days]) after PCI. We report inverse probability weight-adjusted hazard ratios (IPW-HRs) with TT as dependent variable, and as covariates we report the Academic Research Consortium for High Bleeding Risk variables associated with ≥4% 1-year BARC 3 to 5 bleeding, antithrombotic treatment, and bleeding location. RESULTS: Of 19,352 patients, 847 (4.4%) had prior bleeding, 358 of 847 (42.3%) with and 489 of 847 (57.7%) without TT. Recurrent BARC 2 to 5 bleeding at the identical location occurred in 8.9% (32/358) with TT vs 5.1% (25/489) without TT (IPW-HR: 1.88; 95% CI: 1.10-3.19; P = 0.020). There were no differences in any recurrent BARC 2 to 5 bleeding (TT 14.5% [52/358] vs no TT of 10.6% [52/489]; IPW-HR: 1.41; 95% CI: 0.95-2.08; P = 0.087) or mortality (TT 14.0% [50/358] vs no TT 12.3% [60/489]; IPW-HR: 1.16; 95% CI: 0.79-1.70; P = 0.455). CONCLUSIONS: Among patients with prior bleeding before PCI, despite TT of the bleeding source, the risk of recurrent bleeding remained significantly higher at the identical location when compared with patients without TT, without a reduction in any recurrent bleeding or mortality after PCI. (CARDIOBASE Bern PCI Registry; NCT02241291).",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcin.2026.08.026"
+ },
+ {
+  "idx": 80,
+  "journal": "J Am Heart Assoc",
+  "title": "SARS-CoV-2 Infection and Long-Term Risk of First-Time Pulmonary Embolism and Deep Vein Thrombosis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: COVID-19 has been linked to acute thrombotic complications, but the long-term risk of pulmonary embolism (PE) and deep vein thrombosis (DVT) among survivors and its association with acute-phase biomarkers remain unclear. METHODS: We conducted a retrospective cohort study of 192 115 adults tested for SARS-CoV-2 at the Montefiore Health System (February 2020 through August 2024). Patients with prior PE/DVT were excluded. Cox proportional hazards models, adjusted for demographic, clinical, and socioeconomic variables, assessed the association between COVID-19 status, hospitalization, and new-onset PE and DVT 30 days to 4.5 years after the index date. Biomarkers at infection were evaluated among hospitalized patients with COVID-19. RESULTS: Hospitalized patients with COVID-19 had higher risks of PE (adjusted hazard ratio [HR], 1.53 [95% CI, 1.26-1.86]) and DVT (adjusted HR, 1.47 [95% CI, 1.31-1.66]) than COVID-negative controls. Nonhospitalized patients had similar risks (P>0.05), except those on anticoagulants. Vaccination was not associated with PE or DVT risk. Reinfection was linked to increased PE (adjusted HR, 1.68 [95% CI, 1.19-2.38]) and DVT (adjusted HR, 1.54 [95% CI, 1.23-1.92]) risk. Among hospitalized patients, elevated d-dimer, low hemoglobin, elevated neutrophil-to-lymphocyte ratio, and elevated creatinine during hospitalization predicted long-term PE and DVT. Multivariate regression results were corroborated by inverse probability weighting and Fine-Gray subdistribution hazards models. CONCLUSIONS: Severe COVID-19, defined by hospitalization, was associated with elevated risk of PE and DVT up to 4.5 years after infection. Reinfection and acute-phase biomarkers may identify patients at long-term risk. Further studies are warranted to determine the efficacy of long-term monitoring and individualized preventive strategies in high-risk survivors.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.125.043919"
+ },
+ {
+  "idx": 81,
+  "journal": "JAMA Cardiol",
+  "title": "Antithrombotic Therapy After Coronary Artery Bypass Grafting.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "IMPORTANCE: Coronary artery bypass grafting (CABG) remains the cornerstone of myocardial revascularization in patients with complex coronary artery disease. However, long-term outcomes are limited by graft failure, particularly with saphenous vein grafts, and recurrent ischemic events. Graft attrition follows time-dependent mechanisms, with early failure driven predominantly by platelet-mediated thrombosis and later failure mainly related to intimal hyperplasia and accelerated atherosclerosis. Antithrombotic therapy is, therefore, central to secondary prevention after CABG, but requires a time-adapted approach. OBSERVATIONS: Lifelong aspirin remains the foundation of post-CABG antiplatelet therapy and is uniformly recommended by current guidelines, whereas the role, including the intensity and duration, of dual-antiplatelet therapy (DAPT) remains controversial. Historically, post-CABG antithrombotic strategies have been extrapolated from percutaneous coronary intervention (PCI), despite important differences in pathophysiology in ischemic recurrences and bleeding risk. As PCI paradigms have shifted toward risk-adapted and de-escalation strategies, emerging CABG-specific randomized clinical trials are now challenging the routine use of PCI-like DAPT after surgery. CONCLUSIONS AND RELEVANCE: This review summarizes the biological rationale for antithrombotic therapy after CABG, critically appraises contemporary randomized evidence, and proposes a risk-adapted framework integrating the pathophysiology of graft failure, clinical presentation, and bleeding susceptibility.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1001/jamacardio.2026.5118"
+ },
+ {
+  "idx": 82,
+  "journal": "JACC Adv",
+  "title": "Accuracy of a 3-Lead Smartwatch Electrocardiogram for Detecting Ischemic Electrocardiographic Changes.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Timely diagnosis of acute coronary syndrome (ACS) is critical, but delays in obtaining an electrocardiogram (ECG) remain a challenge. Smartwatches may enable rapid, out-of-hospital assessment. OBJECTIVES: The objective of the study was to determine the diagnostic accuracy of a simplified 3-lead smartwatch ECG (I, III, and V2) for detecting ischemic ECG changes, using the standard 12-lead ECG as the reference standard. METHODS: In this prospective, multicenter study, patients with suspected ACS underwent both a standard 12-lead ECG (reference standard) and a 3-lead (I, III, and V2) smartwatch ECG. The primary endpoint was diagnostic accuracy (sensitivity and specificity) of the smartwatch ECG for detecting ischemic ECG changes by fully blinded interpretation. Key secondary endpoints included accuracy by ACS subtype, intermethod agreement, and quantitative ST-segment correlation. RESULTS: A total of 309 participants were enrolled (120 ST-segment elevation myocardial infarction [STEMI], 120 non-STEMI, and 69 controls). The smartwatch ECG showed a sensitivity of 93.2% (95% CI: 89.2%-96.0%) and specificity of 95.9% (95% CI: 88.5%-99.1%) for ischemic ECG changes vs the reference 12-lead ECG (κ = 0.84). Performance was high for both STEMI (sensitivity, 88.9%) and non-STEMI (sensitivity, 97.4%; enriched by inclusion criteria requiring overt ischemic ECG changes). The intraclass correlation coefficient for ST-segment elevation was 0.851 (95% CI: 0.777-0.900). CONCLUSIONS: A simplified 3-lead smartwatch ECG provides reliable, quantitatively accurate data for identifying ischemic ECG changes. This technology may empower patients to seek care sooner, addressing patient-related delay, the dominant component of total ischemic time.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103558"
+ },
+ {
+  "idx": 83,
+  "journal": "JAMA",
+  "title": "Review of Postural Orthostatic Tachycardia Syndrome. [recuperado por Crossref]",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "",
+  "oblig": false,
+  "noabs": true,
+  "doi": "10.1001/jama.2026.22228"
+ },
+ {
+  "idx": 84,
+  "journal": "Atherosclerosis",
+  "title": "Major adverse cardiovascular events following COVID-19 across pandemic waves: a nationwide cardiovascular risk-matched cohort study in Japan [recuperado por Crossref; sin abstract disponible]",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "",
+  "oblig": false,
+  "noabs": true,
+  "doi": "10.1016/j.atherosclerosis.2026.121977"
+ }
+]

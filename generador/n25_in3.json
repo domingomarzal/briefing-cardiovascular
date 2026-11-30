@@ -1,0 +1,208 @@
+[
+ {
+  "idx": 51,
+  "journal": "Nat Cardiovasc Res",
+  "title": "Functional cardiac maturation and the loss of regenerative capacity in warm-blooded hearts.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Heart regeneration capacity differs between ectotherm and endotherm species. Many endotherms lose this ability shortly after birth while most ectotherms retain regenerative capacity throughout life. Here, we dissect critical differences in the endothermic heart, highlighting stronger cardiovascular function and a higher metabolic rate as key acquisitions. The gain of these properties during early neonatal development in mammals coincides with the gain of full thermogenic potential, cardiac maturation and loss of cardiac cell cycle activity. We discuss these maturation aspects in light of cardiac regeneration, how they influence proposed proliferation barriers and current knowledge gaps. These insights are complemented by supporting evidence in mouse genetic studies, case reports of humans with genetic mutations and drug treatments, where decreased contractile function can extend the postnatal proliferative window. Collectively, we highlight a compelling overarching paradigm that increased contractile function and metabolic demand are associated with the evolutionary loss of cardiac regenerative capacity.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s44161-026-00920-5"
+ },
+ {
+  "idx": 52,
+  "journal": "Eur J Heart Fail",
+  "title": "Left Atrial Stiffness Index and Prognosis Across Heart Failure Phenotypes in Acute Heart Failure: Insights from the STRATS-AHF Registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: The left atrial stiffness index (LASI), calculated as mitral E/e' divided by LA reservoir strain, reflects atrial myopathy and elevated filling pressure but has been studied mainly in heart failure with preserved ejection fraction (HFpEF). We examined whether LASI predicts all-cause mortality and HF hospitalization, and adds to established risk factors, across HF phenotypes in acute heart failure (AHF). METHODS AND RESULTS: We analyzed 3,133 patients with AHF from the multicenter STRATS-AHF registry, classified by LVEF into HFrEF, HFmrEF, and HFpEF. During a median follow-up of 32.5 months, 616 (19.7%) had HF admissions, and 1,281 (40.9%) died. After adjustment, each doubling of LASI was associated with mortality (HR 1.13, 95% CI 1.08-1.19), as was LASI above the exploratory cutoff of 1.0 (HR 1.27, 95% CI 1.11-1.46). The association was similar across phenotypes (P for interaction = 0.65) and extended to HF hospitalization and the composite of death or HF hospitalization. LASI added modestly to established predictors; after adjustment for NT-proBNP, its association was not significant in patients with a measured value (HR 1.03, 95% CI 0.97-1.10) but persisted after multiple imputation in the whole cohort (HR 1.10, 95% CI 1.04-1.15). CONCLUSION: In patients hospitalized for AHF, a higher LASI independently predicted all-cause mortality and HF hospitalization across HF phenotypes. Obtained from the admission echocardiogram, LASI captures an atrial component of risk that LVEF does not reflect, although part of this information overlaps with that of NT-proBNP; whether it can guide management remains to be tested.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ejhf/xuag346"
+ },
+ {
+  "idx": 53,
+  "journal": "J Am Heart Assoc",
+  "title": "Allostatic Load and Major Adverse Cardiovascular Events in Patients With Cancer: A Veterans Affairs Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Patients with cancer face increased risk of major adverse cardiovascular events (MACEs) because of shared comorbidities, cardiotoxic therapies, and chronic stress. Allostatic load has been associated with adverse outcomes in cancer, but its association with cardiovascular events after cancer diagnosis remains unclear. METHODS: We conducted a retrospective cohort study of 198 199 patients diagnosed with cancer in the nationwide Veterans Affairs health care system. Prediagnostic allostatic load was calculated using 12 biomarkers reflecting cardiovascular, metabolic, and inflammatory function. The primary outcome was incident MACE, defined as the first recorded myocardial infarction, heart failure, stroke, or cardiovascular death. Associations between prediagnostic allostatic load and incident MACE were evaluated using Fine-Gray competing-risks regression, accounting for noncardiovascular death. RESULTS: The median age was 67 years; 96.0% of patients were men, 22.4% were non-Hispanic Black, and 4.8% were Hispanic. The 5-year cumulative incidence of incident MACE was 13.9%. Patients with hematologic malignancies had the highest incidence, whereas those with testicular cancer had the lowest. Higher prediagnostic allostatic load was associated with increased incident MACE risk in a dose-dependent manner. Compared with patients with a prediagnostic allostatic load score of 0, those with the highest scores (≥9) had a 143% higher hazard of incident MACE (adjusted hazard ratio, 2.43 [95% CI, 1.94-3.04]). CONCLUSIONS: Higher prediagnostic allostatic load is associated with increased risk of incident MACE among patients with cancer. Assessing prediagnostic allostatic load may improve cardiovascular risk stratification and identify patients who may benefit from targeted prevention strategies.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.050751"
+ },
+ {
+  "idx": 54,
+  "journal": "J Am Heart Assoc",
+  "title": "Outcomes and Health Care Use Associated With the Use of Corticosteroids in Patients With Recurrent Pericarditis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Recurrent pericarditis is typically managed with NSAIDs and colchicine, whereas corticosteroids are reserved for refractory cases. However, corticosteroid-based regimens have been associated with higher recurrence rates and adverse effects. Real-world data on long-term outcomes and health care burden associated with corticosteroids in recurrent pericarditis remain limited. We aimed to compare recurrence, treatment escalation, and health care use among patients selected for prolonged corticosteroid-based management versus NSAIDs/colchicine alone. METHODS: We retrospectively studied adults with recurrent pericarditis at the Cleveland Clinic (2007-2020). Patients receiving corticosteroids (±NSAIDs/colchicine) were propensity-matched 1:1 to those receiving NSAIDs/colchicine alone. The primary end point was recurrence. Because the primary definition incorporated treatment escalation, a co-primary analysis restricted recurrence to events meeting 2015 European Society of Cardiology criteria. Secondary end points included escalation to biologics/disease-modifying antirheumatic drugs and health care use. Kaplan-Meier analysis assessed time-to-event outcomes, with a 6-month landmark analysis performed to address immortal-time and postbaseline selection bias. Zero-inflated regression estimated health care use. RESULTS: Among 372 patients (age 46±16 years; 58% female), 108 were matched per group. Recurrence occurred in 89 corticosteroids versus 47 without-corticosteroids patients. At 2 years, recurrence rates were 64 versus 18 per 100 patient-years, with significantly lower freedom from recurrence with corticosteroids. This association persisted using European Society of Cardiology-defined recurrence (P<0.005). Corticosteroid-managed patients had greater cumulative recurrences and escalation to biologics (42% versus 5.5%) and disease-modifying antirheumatic drugs (41% versus 11%). MyChart messages and telephone calls were also significantly higher. CONCLUSIONS: Patients selected for prolonged corticosteroid-based management experienced greater recurrence burden, treatment escalation, and patient-provider contact. These associations could reflect treatment selection and underlying disease severity/refractoriness and should not be interpreted as demonstrating a direct causal effect of corticosteroids.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.125.047775"
+ },
+ {
+  "idx": 55,
+  "journal": "Eur J Heart Fail",
+  "title": "Pulmonary hypertension, pulmonary vascular disease, and right ventricular adaptation in transcatheter tricuspid valve intervention.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Severe tricuspid regurgitation (TR) commonly coexists with pulmonary hypertension (PH), which is associated with adverse outcomes after transcatheter tricuspid valve intervention (TTVI). However, the prognostic impact of PH subtypes and pulmonary vascular resistance (PVR) thresholds in this setting remains insufficiently defined. We evaluated guideline-based PH classifications and their association with outcomes in a large real-world TTVI cohort. METHODS: In an international multicenter registry, 903 patients with severe TR undergoing TTVI underwent pre-procedural right heart catheterization and were followed for up to two years. PH was defined as mean pulmonary artery pressure >20 mmHg, and PVR was stratified according to guideline thresholds. Endpoints included procedural success, New York Heart Association (NYHA) functional class, and all-cause mortality. RESULTS: PH was present in 88% of patients; among patients with PH, median PVR was 2.7 WU. A pre-capillary component (PVR >2 WU) was observed in 68%, including 13% with PVR >5 WU. Procedural success was 81%. NYHA functional class improved significantly from baseline to follow-up irrespective of PH status or PVR. Mortality increased with PH and higher PVR. A PVR threshold of >2 WU alone did not discriminate survival, whereas PVR >5 WU identified a high-risk phenotype. An integrated classification combining PH status, PVR >5 WU, and RV-PA uncoupling (TAPSE/PASP <0.30 mm/mmHg) provided effective prognostic stratification. CONCLUSION: High procedural success and symptomatic improvement were observed following TTVI across PH subgroups. Although infrequent among TTVI patients, a PVR >5 WU identifies a high-risk phenotype with increased mortality. Comprehensive hemodynamic profiling improves risk stratification and may support patient counselling and informed decision-making.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ejhf/xuag347"
+ },
+ {
+  "idx": 56,
+  "journal": "Eur J Heart Fail",
+  "title": "Proposal for Preference-Informed Win Statistics and Use to Re-Analyze Seven Heart Failure Pharmacotherapy Trials.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Win ratios (WRs) allow simultaneous evaluation of multiple outcomes using hierarchical composite endpoints, but outcome hierarchies are typically determined by researchers without patient input.We sought to develop a patient preference-informed approach to constructing hierarchical composite endpoints for WR analysis and use it to re-analyze heart failure (HF) pharmacotherapy trials. METHODS: We synthesized patient preference data from multiple sources to derive two preference-informed hierarchical composite endpoints: tolerability-over-quality of life (QoL) (in descending order, primary: death, HF hospitalization, side-effects, QoL) and QoL-prioritized (QoL, death, HF hospitalization, side-effects). We then re-analyzed individual participant-level data from seven RCTs (n=15,357) using these preference-informed hierarchies and, for comparison, a conventional hierarchy (death, HF hospitalization, QoL, side-effects) with two to four components. RESULTS: Of seven re-analyzed trials, five showed consistent results across preference-informed and conventional WRs, indicating preference insensitivity. Two trials exhibited preference-sensitive findings. In TOPCAT-Americas, benefit with spironolactone over placebo was attenuated in the tolerability-over-QoL hierarchy (WR 1.03 [95% confidence interval 0.92-1.15] versus conventional four-component WR 1.13 [1.01-1.26]), reflecting large between-group differences in side-effects. In BEST, the benefit of bucindolol over placebo was attenuated and no longer statistically significant with the QoL-prioritized hierarchy (WR 1.07 [0.98-1.16] versus conventional four-component WR 1.15 [1.05-1.26]), despite favorable effects on all four components. CONCLUSIONS: Integrating empirically-derived patient preferences into hierarchical composite endpoints provides a pragmatic and generalizable approach to evaluating the net clinical benefit of HF pharmacotherapy using WRs. These results highlight the value of incorporating patient priorities into trial design and interpretation, and in therapeutic decision-making.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ejhf/xuag342"
+ },
+ {
+  "idx": 57,
+  "journal": "JACC Cardiovasc Imaging",
+  "title": "Beyond Calcium: CT Phenotyping of Fibrocalcific Aortic Stenosis.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Aortic stenosis is characterized by progressive fibrocalcific remodeling driven by inflammation, fibrosis, and calcification. Although echocardiography and noncontrast computed tomographic calcium scoring (aortic valve calcium score) remain the clinical standards for hemodynamic and structural assessment, computed tomographic angiography, already routinely performed for transcatheter aortic valve replacement planning, provides complementary tissue-level characterization of fibrotic and calcific valve remodeling. Artificial intelligence is increasingly being applied to facilitate the quantitative assessment of fibrocalcific burden and periaortic adipose tissue inflammation. This review examines emerging applications of computed tomographic angiography for fibrocalcific tissue characterization, inflammatory phenotyping, and artificial intelligence-enabled risk assessment in aortic stenosis and discusses their potential role in complementing conventional hemodynamic assessment.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcmg.2026.09.019"
+ },
+ {
+  "idx": 58,
+  "journal": "Heart Rhythm",
+  "title": "Trends in Atrial Fibrillation and Atrial Flutter Management in Reproductive-Age Women: GWTG-AFib Registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The occurrence of cardiac arrhythmias in reproductive-aged women has increased in the United States. Management remains challenging due to limited guideline evidence and the maternal/fetal risks associated with many anti-arrhythmia therapies. OBJECTIVE: This study aims to characterize prescription patterns and management trends in the treatment of atrial arrhythmias in reproductive-aged women over the past decade. METHODS: The Get With The Guidelines (GWTG)-Atrial Fibrillation registry was queried between 2013 and 2024, and all women of reproductive-age (≤50 years) hospitalized with atrial fibrillation (AFib) or flutter (AFL) were included. Medications were classified into low risk, conflicted, and avoided/contraindicated during pregnancy. Discharge prescribing patterns of the most used anticoagulants, antiarrhythmic agents, and rate control medications were analyzed. Temporal trends were assessed using the Cochrane-Armitage test, and group comparisons were performed using Chi-square analysis. RESULTS: Among 3,755 hospitalizations for AFib or AFL in reproductive-aged women between 2013 and 2024, 2,732 (72.8%) were discharged on an anticoagulant, while 1,380 (36.8%) received an antiarrhythmic medication. Overall, 75.3% of encounters were discharged on medications generally classified as avoided/contraindicated during pregnancy, with a significant upward trend in the use of such medications over the study period (p<0.05), largely driven by increased anticoagulant use. New-onset AFib accounted for 651 hospitalizations (20.5%), with rhythm-control strategies used more frequently than rate control in this subgroup (62%). CONCLUSION: The frequent and increasing use of medications with potential pregnancy-related concerns highlights the need for reproductive-specific guidance that integrates arrhythmia management with reproductive planning and medication safety.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.034"
+ },
+ {
+  "idx": 59,
+  "journal": "Heart Rhythm",
+  "title": "Clonal hematopoiesis of indeterminate potential and progression of paroxysmal atrial fibrillation.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Clonal hematopoiesis of indeterminate potential (CHIP) is associated with incident atrial fibrillation (AF). However, its relationship with AF progression remains unclear. OBJECTIVE: To assess whether CHIP is associated with AF progression. METHODS: We prospectively enrolled patients with paroxysmal AF who underwent deep targeted sequencing for CHIP mutations between April 2021 and December 2022. Variant allele fraction (VAF) ≥2.0% defined CHIP. The primary endpoint was documented AF progression, defined as either (1) AF documented on at least two separate 12-lead ECGs obtained >1 week apart, or (2) 100% AF burden on extended ECG monitoring. We assessed the association between CHIP and AF progression using Cox proportional hazards regression. In patients with available left atrial (LA) electroanatomical mapping, we compared low-voltage areas (LVA) by clonal hematopoiesis (CH) status (VAF ≥1.0% cutoff). RESULTS: Among the 310 patients (mean age 65.7±5.7 years), CHIP was present in 64 patients (20.6%). Over a mean follow-up of 2.6±1.0 years, documented AF progression occurred in 10/64 (15.6%) patients with CHIP and 15/246 (6.1%) without CHIP. CHIP was independently associated with AF progression [adjusted hazard ratio 3.38, 95% CI 1.45-7.85; P = 0.005]. In an exploratory mapping subgroup, extensive LVA (≥10.0%) was more frequent in CH [24.4% vs 9.5%; unadjusted OR 3.10, 95% CI 1.10-8.71] and numerically higher at the VAF ≥2.0% cutoff. CONCLUSION: In patients with paroxysmal AF, CHIP was associated with a 3.4-fold higher risk of documented AF progression. Exploratory mapping findings suggest a possible association between CH and advanced atrial substrate, warranting further validation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.027"
+ },
+ {
+  "idx": 60,
+  "journal": "JACC Adv",
+  "title": "Renal Response to a Dual Vasopressin Antagonist in Acute Heart Failure: Post-Hoc Analysis From AVANTI.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The dual vasopressin 1a/2 receptor antagonist pecavaptan improved congestion on the short term, but the effect was not maintained at 30 days in patients hospitalized with heart failure (HF). Little is known about the renal effects of vasopressin antagonists in patients with HF. OBJECTIVES: The objective of the study was to investigate the effects of pecavaptan related to kidney function. METHODS: The AVANTI trial randomized hospitalized HF patients with residual congestion to 30 mg pecavaptan or placebo adjunctive to standard of care. Changes in kidney function and treatment response according to estimated glomerular filtration rate (eGFR) were assessed. RESULTS: Among 438 patients (baseline eGFR 53 mL/min/1.73 m2 [IQR: 42-68]), pecavaptan relative to placebo decreased eGFR (difference in change -3.67 mL/min/1.73 m2 [95% CI: -6.38 to -0.96]; P = 0.008) and increased urine albumin-creatinine ratio (log-transformed difference 0.47 [95% CI: 0.12-0.83]; P = 0.009) from baseline to day 30. In contrast, treatment with pecavaptan relative to placebo showed a trend towards reduction in blood urea nitrogen (BUN) (log-transformed difference -0.07 [95% CI: -0.15 to 0.01]; P = 0.079) at day 30. Baseline kidney function did not modify the treatment effect of pecavaptan on weight loss at day 7 and 30 (P interaction = 0.694 and 0.778). CONCLUSIONS: In patients hospitalized with HF, pecavaptan relative to placebo decreased eGFR, increased urine albumin-creatinine ratio, and showed a trend toward reduction in BUN. Baseline kidney function did not modify the effect of pecavaptan on weight loss. While the decline in eGFR and BUN likely reflect reversible hemodynamic and direct drug-mediated effects, respectively, further research is needed to establish the renal safety of dual vasopressin receptor antagonists in HF patients. (A Trial to Study BAY1753011 in Patients With Congestive Heart Failure [AVANTI]; NCT03901729).",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103539"
+ },
+ {
+  "idx": 61,
+  "journal": "JACC Adv",
+  "title": "Building a Rural Cardiovascular Workforce Through Research Fellowship Immersion: Thad Waites Rural CVD Research Fellowship.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Rural communities face significant challenges of access that disproportionately burden cardiovascular disease outcomes. Yet, cardiology training remains concentrated in urban tertiary. We describe the rationale, design, and prespecified evaluation framework of a launched 12-month rural cardiovascular research immersion fellowship. The program combines academic and community site-specific rotations in Washington, Mississippi, West Virginia, and Georgia with protected research time for a fellow-driven capstone project. The research activities are supported with educational modules of data and implementation science, leadership and policy, community immersion, and structured mentorship. The primary feasibility outcome is the proportion of 18 prespecified program deliverables completed by year-end. This pilot model is a transparent prospective evaluation of clinical research immersion in an expansive and diverse rural setting. This program will demonstrate the potential of nationally supported immersive research initiatives to produce measurable and more expansive competencies customized to training early-career cardiologists in the nuances of rural cardiovascular health.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103318"
+ },
+ {
+  "idx": 62,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Association of Cardiac Rehabilitation with Mortality after Aortic Valve Replacement (TAVI/SAVR): A Systematic Review and Meta-analysis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Surgical aortic valve replacement (SAVR) and transcatheter aortic valve implantation (TAVI) treat severe aortic stenosis. Although cardiac rehabilitation (CR) improves functional recovery, its association with mortality remains unclear. We aimed to assess this association in adults following TAVI or SAVR. METHODS: PubMed, Scopus, and Web of Science were searched from inception to April 17, 2026. We included randomized and observational studies comparing mortality after CR versus usual care following TAVI or SAVR. Study quality was assessed using the Newcastle-Ottawa Scale. Random-effects meta-analyses and exploratory meta-regressions were performed. RESULTS: A total of 7 observational studies (n=178,525 participants) were included (six pooled; n=92,213), all focusing on all-cause mortality. Participants reported mean or median ages ranged from 67 to 83.9 years, with 37-66.7% women across studies. All studies were deemed to have a high methodological quality. Pooled results revealed that CR was associated with a lower all-cause mortality risk compared to control groups (HR 0.59 [95% CI 0.41-0.84], p=0.004; I2=95%). Sensitivity analyses yielded similar results, as did sub-analyses restricted to TAVI participants (HR 0.68 [95% CI 0.50-0.92], p=0.012). No sub-analysis could be performed for SAVR participants alone. Exploratory meta-regression analyses found no statistically significant associations between studies' characteristics (e.g., patients' age, CR duration, follow-up length) and effect estimates (all p>0.05), although these findings should be interpreted cautiously given the small number of studies. CONCLUSION: Participation in CR after TAVI/SAVR is associated with a lower risk of all-cause mortality. Future studies should determine whether participants' or interventions' characteristics modulate these effects.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag591"
+ },
+ {
+  "idx": 63,
+  "journal": "J Am Heart Assoc",
+  "title": "Direct Oral Anticoagulants Versus Warfarin According to Antiplatelet Therapy Use in Atrial Fibrillation: A Patient-Level Meta-Analysis of 4 Randomized Trials From COMBINE-AF.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Combination of antiplatelet therapy (APT) and anticoagulation is common and influences the risk-benefit of anticoagulation in atrial fibrillation. METHODS: COMBINE-AF (A Collaboration Between Multiple Institutions to Better Investigate Non-Vitamin K Antagonist Oral Anticoagulant Use in Atrial Fibrillation) is an individual patient-data meta-analysis of 4 randomized trials comparing direct oral anticoagulants (DOACs) with warfarin. Baseline APT was administered at the treating physician's discretion. Primary analyses assessed the association of baseline APT and treatment-effect modification of standard-dose DOACs versus warfarin on stroke or systemic embolic events and major bleeding. RESULTS: Of 57 598 patients enrolled, 19 774 (34.3%) received APT at baseline (>90% aspirin monotherapy). Compared with non-APT users, those on APT had similar age and were more commonly men, with greater prevalence of atherosclerotic cardiovascular disease. After multivariable adjustment and irrespective of randomization arm, patients receiving APT had a higher hazard of stroke/systemic embolic events (adjusted hazard ratio [HRadj], 1.17 [95% CI, 1.07-1.29]; P<0.001) and major bleeding (HRadj, 1.38 [95% CI, 1.28-1.48]; P<0.001) versus those not treated with APT. Compared with warfarin, randomization to DOACs reduced both stroke/systemic embolic events (no APT: HR, 0.85 [95% CI, 0.76-0.95]; APT: HR, 0.77 [95% CI, 0.66-0.89]; Pint=0.27) and major bleeding (no APT: HR, 0.85 [95% CI, 0.77-0.93]; APT: HR, 0.88 [95% CI, 0.78-0.98]; Pint=0.64) to a similar degree with and without APT. Secondary analyses revealed a consistent benefit with DOACs versus warfarin for reduction of fatal and intracranial bleeding irrespective of APT use, but an increase in major gastrointestinal bleeding, particularly in older patients on APT. CONCLUSIONS: DOACs offer consistent benefits over warfarin, reducing stroke/systemic embolic events and major bleeding irrespective of baseline antiplatelet use. In patients on oral anticoagulants, APT should be restricted to those with a clear indication.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.051065"
+ },
+ {
+  "idx": 64,
+  "journal": "JAMA",
+  "title": "Hypertrophic Cardiomyopathy: A Review.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "IMPORTANCE: Hypertrophic cardiomyopathy is defined as left ventricular hypertrophy of greater than 15 mm in any part of the left ventricular wall in the absence of valvular disease, uncontrolled hypertension, or other chronic conditions causing severe left ventricular hypertrophy such as uncontrolled hypertension or cardiac amyloidosis. Most people with hypertrophic cardiomyopathy have a normal lifespan; however, hypertrophic cardiomyopathy is associated with a 0.8% annual incidence of sudden cardiac death. OBSERVATIONS: Hypertrophic cardiomyopathy affects an estimated 0.2% of people worldwide (including more than 600 000 people in the US) and is typically diagnosed with echocardiography. Approximately 35% to 40% of patients report effort-related dyspnea, chest pain or pressure, or lightheadedness. Approximately 30% to 40% of people with hypertrophic cardiomyopathy have a pathogenic gene variant that encodes for cardiac sarcomere proteins (predominantly myosin binding protein C, myosin heavy chain, and troponin). Other patients with hypertrophic cardiomyopathy may have a polygenic predisposition and/or nongenetic risk factors. The sarcomeric gene variants cause hypercontractility and delayed relaxation of the cardiac sarcomere, which characterizes the underlying pathophysiologic problem in people with hypertrophic cardiomyopathy. Approximately 60% to 70% of patients have obstructive hypertrophic cardiomyopathy, characterized by dynamic left ventricular outflow tract obstruction due to basal septal hypertrophy. The remainder do not have outflow tract obstruction and, therefore, have nonobstructive hypertrophic cardiomyopathy. Patients with hypertrophic cardiomyopathy should participate in regular low- to moderate-intensity physical activity (such as brisk walking, jogging) as part of a healthy lifestyle. Medical therapies such as β-blockers (eg, metoprolol, bisoprolol, nadolol) and nondihydropyridine-class calcium channel blockers (eg, verapamil or diltiazem) are first-line medical therapy for patients with symptoms due to hypertrophic cardiomyopathy. If first-line therapies do not relieve symptoms, alternative treatments include disopyramide, which improves symptoms in approximately 60% of patients, cardiac myosin inhibitors (mavacamten or aficamten), which improve symptoms in approximately 70% to 80% of patients, or procedures to thin the septal wall of the left ventricle, including percutaneous alcohol septal ablation, which improves symptoms in approximately 75% to 80% of patients, or surgical septal myectomy, which improves symptoms in approximately 90% to 95% of patients. Guidelines recommend that first-degree relatives of patients with hypertrophic cardiomyopathy undergo screening for hypertrophic cardiomyopathy with genetic testing or echocardiography. CONCLUSIONS: Hypertrophic cardiomyopathy is caused by a monogenetic pathogenic variant in approximately 30% to 40% of patients and can cause effort-related dyspnea, chest pain or pressure, or lightheadedness. Hypertrophic cardiomyopathy is associated with an incidence of sudden cardiac death of 0.8% per year. First-line therapies for symptomatic hypertrophic cardiomyopathy are β-blockers (eg, metoprolol, bisoprolol, nadolol) or nondihydropyridine calcium channel blockers (eg, verapamil, diltiazem).",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1001/jama.2026.21415"
+ },
+ {
+  "idx": 65,
+  "journal": "J Am Coll Cardiol",
+  "title": "Process, Heterogeneity, and Modifiable Risk Factors of Postoperative Recovery After Cardiac Surgery.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Cardiac surgery improves clinical endpoints but imposes challenges in recovery. Understanding patient-reported postoperative recovery is crucial for optimal care. OBJECTIVES: The goal of this study was to reveal the process, heterogeneity, and modifiable risk factors of patient-reported postoperative recovery. METHODS: In this multicenter prospective cohort study involving patients undergoing nonemergent cardiac surgery, patient-reported outcomes were assessed using the Fuwai-Cardiac Recovery Scale (a 9-item scale including symptoms and functional status) at baseline and 8 timepoints after surgery (days 1-4, weeks 2 and 3, and months 1 and 3). Total score and each item score of the Fuwai-Cardiac Recovery Scale were reported to characterize the recovery process. Group-based trajectory models were applied to detect heterogeneity, and trajectory with the largest area under trajectory curve was defined as poor recovery pattern. Multivariable stepwise regression was performed to uncover modifiable risk factors of poor recovery. RESULTS: From May 2023 to December 2024, 2,993 patients from 8 Chinese centers were enrolled. The proportions of patients achieving a total score ≤30 (less likely to experience 3-month unplanned readmission) were 77.4% at discharge (week 2) and 97.7% at month 3. Areas under the curve of the item score within 2 weeks, ranked from highest to lowest, were thirst, toileting dependency, poor mobility, fatigue, pain, poor sleep, poor appetite, shortness of breath, and nausea or vomiting. Three different poor recovery patterns were identified: 1) \"initial worsening followed by improving\" in shortness of breath, poor appetite, nausea or vomiting, poor sleep, and pain; 2) \"persistently not improving\" in thirst; and 3) \"slowly improving\" in fatigue, poor mobility, and toileting dependency. Several modifiable risk factors were significantly associated with poor recovery patterns, including smoking (shortness of breath, OR: 1.55; 95% CI: 1.07-2.24), obesity (poor mobility, OR: 1.52; 95% CI: 1.02-2.26), and anemia (poor appetite, OR: 1.47; 95% CI: 1.11-1.95; fatigue, OR: 1.36; 95% CI: 1.11-1.67). CONCLUSIONS: Recovery after cardiac surgery is a dynamic trajectory that unfolds over time, differs substantially among patients, and offers opportunities for earlier recognition and intervention.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacc.2026.07.057"
+ },
+ {
+  "idx": 66,
+  "journal": "JACC Heart Fail",
+  "title": "Effect of Aficamten vs Metoprolol on Cardiac Biomarkers in Obstructive Hypertrophic Cardiomyopathy.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Biomarkers associated with clinical outcomes in obstructive hypertrophic cardiomyopathy (oHCM) may change with therapy. OBJECTIVES: The aim of this study was to examine biomarker responses to aficamten vs metoprolol monotherapy in patients with oHCM in the randomized MAPLE-HCM (Phase 3 Trial to Evaluate the Efficacy and Safety of Aficamten Compared to Metoprolol Succinate in Adults With Symptomatic oHCM) trial and assess if changes parallel treatment effects. METHODS: Differences in N-terminal pro-B-type natriuretic peptide (NT-proBNP) and high-sensitivity cardiac troponin I (hs-cTnI) from baseline to end of therapy were compared by treatment. RESULTS: Participants receiving aficamten (n = 88) or metoprolol (n = 87) were generally well matched for baseline characteristics. After 24 weeks, geometric mean NT-proBNP decreased by 73% with aficamten but increased by 42% with metoprolol (treatment effect -81% [-85% to -76%]; P < 0.001). Mean hs-cTnI decreased by 43% with aficamten and by 17% with metoprolol (treatment effect -28% [-41% to -13%]; P = 0.001); both biomarkers reverted to baseline after washout. Regardless of treatment, the correlation between changes in biomarkers was significant for NT-proBNP and peak oxygen uptake (-0.42; P < 0.001) and Kansas City Cardiomyopathy Questionnaire-Clinical Summary Score (KCCQ-CSS) (-0.26; P < 0.001) and between changes in hs-cTnI and KCCQ-CSS (-1.9; P = 0.013) but not peak oxygen uptake (-0.11; P = 0.22). When considering treatment, there were significant correlations between improvements in NT-proBNP and Valsalva left ventricular outflow tract gradient (LVOT-G) (r = +0.25; P = 0.02) and the ratio between early transmitral filling and early diastolic tissue Doppler velocity (r = +0.50; P = 0.001) with aficamten. Correlations between improvements in hs-cTnI and Valsalva LVOT-G (r = +0.17; P = 0.03) and maximal left ventricular wall thickness (r = +0.25; P = 0.001) were observed with aficamten. CONCLUSIONS: Aficamten treatment resulted in lower NT-proBNP and hs-cTnI vs metoprolol. Reduction in NT-proBNP correlated with improved exercise capacity, LVOT-G, and health status. These results provide mechanistic insights regarding the benefit of aficamten over metoprolol in MAPLE-HCM. (Phase 3 Trial to Evaluate the Efficacy and Safety of Aficamten Compared to Metoprolol Succinate in Adults With Symptomatic oHCM [MAPLE-HCM]; NCT05767346).",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jchf.2026.103508"
+ },
+ {
+  "idx": 67,
+  "journal": "Heart Rhythm",
+  "title": "Comparison of Pulsed Field Ablation Technologies for Atrial Fibrillation Ablation: a Systematic Review and Pairwise Meta-Analysis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Commercial pulsed field ablation (PFA) platforms differ in catheter geometry, mapping integration, irrigation, and energy-delivery strategy. OBJECTIVE: To compare FARAPULSE, VARIPULSE, PulseSelect, Affera/Sphere-9, and Volt across procedural, biological, safety, and efficacy outcomes. METHODS: PubMed/MEDLINE, Scopus, and CENTRAL were searched through October 8, 2026. Separate random-effects pairwise meta-analyses were performed for each direct device comparison. Exploratory analyses examined lesion strategy, publication year, electroanatomic mapping, and intracardiac echocardiography. RESULTS: Forty-six observational reports representing 43 studies were included. VARIPULSE workflows used less fluoroscopy than FARAPULSE (MD -13.54 minutes; 95% CI -18.89 to -8.19) and PulseSelect (MD -11.45; 95% CI -16.96 to -5.94), while Affera/Sphere-9 used less than FARAPULSE (MD -7.20; 95% CI -10.27 to -4.14). Affera/Sphere-9 showed less haptoglobin depletion than FARAPULSE, PulseSelect, and VARIPULSE; Volt showed less than FARAPULSE. No platform consistently shortened procedure time or differed clearly in overall complications or acute kidney injury. Comparative durability remained limited outside FARAPULSE and PulseSelect. CONCLUSION: The platforms showed distinct workflow and biomarker profiles without one uniformly superior system. VARIPULSE and Affera/Sphere-9 workflows used less fluoroscopy in available direct comparisons, and Affera/Sphere-9 and Volt showed less haptoglobin depletion in selected comparisons. These biomarker findings did not establish a renal or hard clinical advantage. Comparative durability remains uncertain.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.036"
+ }
+]

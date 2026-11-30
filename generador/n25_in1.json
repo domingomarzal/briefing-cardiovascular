@@ -1,0 +1,209 @@
+[
+ {
+  "idx": 17,
+  "journal": "J Am Heart Assoc",
+  "title": "Diagnostic Accuracy of Captopril Challenge Test in Primary Aldosteronism While Taking Interfering Medications.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Diagnosing primary aldosteronism requires discontinuing interfering antihypertensives, which is not always feasible. This study assessed the diagnostic accuracy of the captopril challenge test (CCT) for primary aldosteronism in patients taking these medications. METHODS: This prospective study (NCT04991961) enrolled hypertensive patients who underwent CCT both on and off interfering medications. Diagnostic accuracy was assessed using the area under the receiver operating characteristic curve, which refers to discriminating between patients with a final diagnosis of primary aldosteronism and those with essential hypertension. The reference standard combined off-medication aldosterone/renin ratio plus off-medication CCT or saline infusion test. RESULTS: A total of 341 patients completed the study (122 primary aldosteronism, 219 essential hypertension). On-medication plasma aldosterone concentration pre-CCT and post-CCT (132.0 and 94.5 pg/mL) did not differ significantly from off-medication values (141.0 pg/mL, P=0.188; 91.2 pg/mL, P=0.122). On-medication plasma renin concentration pre-CCT and post-CCT (10.7 and 17.0 μIU/mL) was higher than off-medication values (pre: 6.6 μIU/mL, P<0.001; post: 10.4 μIU/mL, P<0.001). Plasma aldosterone concentration suppression rates on-medications were slightly lower than off-medications (28.8% versus 33.5%; P=0.016). The area under the receiver operating characteristic curve for post-CCT plasma aldosterone concentration on medications was 0.83. A cutoff of 79 pg/mL yielded a sensitivity of 0.90 and a specificity of 0.55, while a 130-pg/mL cutoff yielded a specificity of 0.91 and a sensitivity of 0.54. CONCLUSIONS: Post-CCT plasma aldosterone concentration measured on interfering medications showed moderate diagnostic discrimination and may serve as a preliminary triage tool for patients unable to discontinue medications. However, the proposed cutoffs require external validation and should not replace standard off-drug confirmatory testing.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.125.043206"
+ },
+ {
+  "idx": 18,
+  "journal": "JACC Adv",
+  "title": "Beyond PREVENT-HF: Assessing the Added Value of NT-proBNP and Imaging for Prediction of Heart Failure.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Risk prediction models for incident heart failure (HF) may enable targeted primary prevention. The American Heart Association developed the PREVENT (Predicting Risk of CVD EVENTs) equations for incident HF (PREVENT-HF). OBJECTIVES: The purpose of this study was to externally validate PREVENT-HF in a European community-based population and assess the incremental value of N-terminal pro-B-type natriuretic peptide (NT-proBNP) and imaging biomarkers. METHODS: PREVENT-HF was externally validated and recalibrated in 428,084 participants from UK Biobank. Calibration, discrimination, and net clinical benefit were assessed within a competing risks framework. The incremental predictive value of NT-proBNP (N = 43,329) and cardiovascular magnetic resonance-derived variables (N = 58,360) was evaluated in dedicated subcohorts. RESULTS: Over a median follow-up of 14.1 years, 10,296 participants (2.4%) developed incident HF. PREVENT-HF substantially overpredicted HF risk (observed-to-expected ratio: 0.40), though discrimination was good (area under the receiver-operating characteristic curve: 0.742). Net clinical benefit was observed only under simulated higher-incidence scenarios. NT-proBNP was strongly and independently predictive of incident HF after adjustment for PREVENT-HF (subdistribution HR: 1.61; 95% CI: 1.52-1.70), significantly improving discrimination (change in area under the receiver-operating characteristic curve: 0.038) and net clinical benefit across all incidence scenarios. Body surface area-indexed left atrial volume, indexed left ventricular mass, left ventricular ejection fraction, and global longitudinal strain were independently predictive of HF after adjustment for PREVENT-HF. After additional adjustment for NT-proBNP, only indexed left atrial volume and left ventricular ejection fraction remained independently predictive. CONCLUSIONS: PREVENT-HF requires recalibration for European populations and generates net clinical benefit only in higher-risk populations. NT-proBNP significantly augments PREVENT-HF and should be incorporated as a continuous predictor. Imaging-derived variables provide modest further prognostic information, which may support staged screening approaches.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103464"
+ },
+ {
+  "idx": 19,
+  "journal": "J Am Heart Assoc",
+  "title": "Sleep-Wake Transitions Reveal Distinct Sex-, Race-, Age-, and Sleep State-Specific Electrocardiographic Autonomic Dynamics in Community Adults.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Sleep comprises one-third of our lives. Autonomic function during sleep is vital for health, yet fundamental population-level information on autonomic changes during sleep-wake transitions remain incompletely characterized. Demographic factors may shape these dynamics in ways not captured during daytime testing. We hypothesized that autonomic changes during sleep-wake transitions differ by demographic group independent of established cardiovascular risk factors. METHODS: We analyzed 5589 consecutive adults who were in sinus rhythm during overnight home polysomnography in the Sleep Heart Health Study. The ratio of ECG-derived sympathetic-to-parasympathetic (sympathovagal) modulation and EntropyXRR, a nonlinear dynamic measure, was evaluated across 6 sleep-wake stages. Marginal means were estimated for age, sex, and race or ethnicity using mixed-effects models adjusted for cardiovascular risk factors. Interaction terms were used to quantify demographic differences in state-specific autonomic responses. RESULTS: Participants were (median [interquartile range]) 63 [55-72] years old, 53% female, and 15% non-White (9% Black, 6% other races or ethnicities including Hispanic, Asian, and Pacific Islander). Age, sex and race were strongly associated with autonomic changes, but not EntropyXRR, during sleep state transitions independent of cardiovascular risk factors. Sympathovagal modulation: (1) was lowest in female, non-White, and oldest quartile adults; (2) increased transiently during sleep onset for all groups except non-White; and (3) exhibited the largest changes associated with greatest demographic disparities during final morning awakening from sleep. These were driven primarily by changes in vagal modulation. CONCLUSIONS: Sleep-wake transitions reveal robust age-, sex-, and race-specific autonomic signatures not apparent during steady-state sleep. This novel foundation may be used to test whether sleep-related autonomic responses contribute unique prognostic value to conventional measures of cardiovascular risk.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.051226"
+ },
+ {
+  "idx": 20,
+  "journal": "N Engl J Med",
+  "title": "Giant-Cell Arteritis.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Giant-cell arteritis is a granulomatous vasculitis of large and medium-sized arteries that occurs almost exclusively in older adults. Suspected giant-cell arteritis warrants urgent diagnostic evaluation and, when ischemic risk is high, immediate treatment before diagnostic confirmation. Although glucocorticoids remain the cornerstone of therapy, treatment is frequently prolonged, associated with substantial toxic effects, and complicated by relapses. Advances in vascular imaging and insights into disease immunopathogenesis have expanded our understanding of disease heterogeneity and enabled the development of targeted therapies, particularly interleukin-6-receptor and Janus kinase inhibitors. Here, we review current concepts in the pathogenesis, clinical presentation, diagnosis, and management of giant-cell arteritis and highlight areas of uncertainty that warrant further investigation.",
+  "oblig": true,
+  "noabs": false,
+  "doi": "10.1056/NEJMra2605238"
+ },
+ {
+  "idx": 21,
+  "journal": "J Am Heart Assoc",
+  "title": "Intracranial Atherosclerotic Disease: Exploring the Future of Diagnosis and Management.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Intracranial atherosclerosis disease is a significant and complex cause of ischemic stroke, characterized by plaque accumulation and narrowing within the brain's intracranial arteries. Despite advancements in medical therapies, intracranial atherosclerosis disease continues to pose substantial challenges in clinical management and remains a critical area for ongoing research and therapeutic innovation. This focused update will outline the current epidemiology of intracranial atherosclerosis disease, highlight advances in diagnostic accuracy using novel magnetic resonance imaging protocols, and review emerging approaches in both medical and surgical management.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.051923"
+ },
+ {
+  "idx": 22,
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "title": "Right atrial reservoir strain and clinical outcomes after mitral transcatheter edge-to-edge repair.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The clinical relevance of right atrial (RA) function in patients undergoing mitral transcatheter edge-to-edge repair (M-TEER) remains unclear. We investigated the association between RA reservoir strain (RASr) and clinical outcomes in patients undergoing M-TEER. METHODS: We retrospectively assessed RASr using automated two-dimensional strain analytical software in patients undergoing M-TEER. The primary outcome was a composite of all-cause mortality and heart failure hospitalization after M-TEER. RESULTS: Of 298 patients undergoing M-TEER (age 78.1 ± 9.6 years; male 61.1%; and functional mitral regurgitation 64.4%), the median RASr was 19.6% (interquartile range: 10.3-32.5%). Atrial fibrillation, larger RA area, lower left atrial reservoir strain, and lower tricuspid annular plane systolic excursion or right ventricular fractional area change were correlated to lower RASr. Lower RASr was associated with a higher risk of the primary outcome, independently of clinical and echocardiographic characteristics and procedural results (adjusted hazard ratio: 0.96 per 1% increase in RASr, 95% confidence interval: 0.92-0.99, p=0.031). Our maximally selected log-rank statistics showed that the optimal cut-off value of RASr to discriminate the primary outcome was 24%. Incorporating RASr into conventional clinical and echocardiographic parameters improved model fit, with a modest improvement in discrimination for clinical outcome after M-TEER. CONCLUSION: Reduced RASr is associated with adverse clinical outcomes after M-TEER. Our findings highlight the potential importance of RASr as a component of right-sided cardiac function. The assessment of RASr may improve risk stratification in patients undergoing M-TEER.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ehjci/jeag331"
+ },
+ {
+  "idx": 23,
+  "journal": "JAMA",
+  "title": "Telehealth to Support Coordinated Spontaneous Awakening and Breathing Trials in Invasive Ventilation: The TEACH Cluster Randomized Clinical Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "IMPORTANCE: Coordinated spontaneous awakening trials and spontaneous breathing trials (C-SAT/SBT) improve outcomes for patients receiving invasive mechanical ventilation, but implementation remains inadequate. OBJECTIVE: To evaluate whether a telehealth intervention added to a standard audit and feedback implementation of C-SAT/SBT increases adherence and improves outcomes compared with standard audit and feedback implementation alone (control). DESIGN, SETTING, AND PARTICIPANTS: A cluster randomized type 2 hybrid effectiveness-implementation clinical trial was conducted in 12 Intermountain Health hospitals in Utah and Idaho. Patients aged 16 years or older who were intubated and mechanically ventilated in the intensive care unit were enrolled from December 1, 2022, until July 31, 2025, with last follow-up on January 23, 2026. INTERVENTION: Telehealth hospitals received real-time oversight from telecritical care nurses and respiratory therapists for adherence to C-SAT/SBT and a standard audit and feedback implementation. Control hospitals received only standard audit and feedback. MAIN OUTCOMES AND MEASURES: Co-primary outcome measures were adherence to C-SAT/SBT and ventilator-free days to day 28. C-SAT/SBT was defined as any day that the SAT and SBT were separately adherent, and the SAT followed the SBT within 2 hours or both occurred before noon, or the patient was extubated. Change in adherence from baseline was compared between groups using a mixed-effects logistic model with prespecified 1-sided significance testing. Change in ventilator-free days was compared using a mixed-effects proportional odds model. RESULTS: There were 4544 patients at telehealth hospitals, 6438 patients at control hospitals, and 1789 preimplementation common baseline patients (median [IQR] age, 62 [47-71] years; 4826 [37.8%] female). The baseline C-SAT/SBT adherence rate of 43.9% increased to 90.3% at telehealth intervention hospitals and to 77.6% at control hospitals (odds ratio for change in telehealth vs change in control, 2.87; 1-sided 95% lower confidence limit, 2.44; P < .001; absolute difference, 11.4%; 95% CI, 8.8%-14.3%). Median (IQR) ventilator-free days from a common baseline of 24 (0-26) increased to 25 (10-27) at telehealth intervention hospitals and 25 (1-27) at control hospitals (odds ratio for change in telehealth vs change in control, 1.21; 95% CI, 1.01-1.45, P = .04; absolute difference, 1.02 days; 95% CI, 0.05-1.96 days). CONCLUSIONS AND RELEVANCE: Among adults intubated and mechanically ventilated in the intensive care unit, adding real-time telehealth support for C-SAT/SBT improved adherence and increased ventilator-free days more than a standard audit and feedback implementation alone. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT05141396.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1001/jama.2026.25197"
+ },
+ {
+  "idx": 24,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Elevated blood pressure is independently associated with atherosclerosis in asymptomatic, low-risk individuals.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: In 2024 European Society of Cardiology (ESC) Guidelines, treatment recommendations for elevated blood pressure (BP) are based primarily on SCORE2 estimated cardiovascular risk. Screening for silent atherosclerosis is recommended (class IIb) to guide treatment decisions only in individuals with an intermediate SCORE2 (5-<10%). Those with SCORE2 < 5% are not recommended for pharmacological intervention. Whether elevated BP is associated with silent atherosclerosis (a known independent predictor of mortality) in low-risk individuals (<5%) is unknown. This study aimed to evaluate atherosclerosis across BP categories in asymptomatic, low-risk individuals from the Progression of Early Subclinical Atherosclerosis (PESA) study. METHODS AND RESULTS: PESA participants not receiving antihypertensive medications were included. Participants underwent screening of carotid and femoral atherosclerosis (3D vascular ultrasound), as well as coronary calcium scoring (CACS, by non-contrast CT) at enrollment and at 6 years follow-up. Office BP at enrollment was categorized according to the 2024 ESC guidelines as non-elevated (<120/70 mmHg), elevated (120-139/70-89 mmHg), and hypertension (≥140/90 mmHg). Global plaque volume (GPV) was defined as the sum of bilateral carotid and femoral plaque burden. Progression of plaque or CACS was calculated as the change between baseline and follow-up. A total of 3833 participants (45.5 ± 4.2 years, 61% male) were included. 1619 had non-elevated BP, 2041 had elevated BP, and 173 had hypertension. Mean SCORE2 was 2%, and 94% of the cohort had a SCORE2 < 5% (94% in those with elevated BP). Among individuals with elevated BP, 49% had peripheral atherosclerosis, and 22% had CAC. Compared with the non-elevated BP group, and after adjusting for age, sex, and other cardiovascular risk factors, elevated BP was significantly associated with higher prevalence of peripheral atherosclerosis, greater GPV, and greater atherosclerosis progression over 6 years. Similar associations were observed in the hypertension group. Within the elevated BP group, individuals at the lower end of the range (120-129/70-79 mmHg) had increased peripheral atherosclerosis but not CACS, while those at the higher end (130-139/80-89 mmHg) showed both higher prevalence of peripheral atherosclerosis and CACS. CONCLUSION: In this low-risk, asymptomatic population, elevated BP was independently associated with greater atherosclerosis burden and progression. While peripheral atherosclerosis was higher across the entire spectrum of elevated BP, CACS was only significantly higher in individuals in the higher-end values of BP. Silent atherosclerosis determination provides complementary information to conventional risk assessment in individuals with elevated BP and a low SCORE2.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag540"
+ },
+ {
+  "idx": 25,
+  "journal": "N Engl J Med",
+  "title": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.",
+  "ptypes": [
+   "Journal Article",
+   "Meta-Analysis"
+  ],
+  "abstract": "BACKGROUND: Treatment for lowering blood pressure reduces the risk of cardiovascular events among persons at high risk. Whether this benefit extends to those at lower risk remains unclear. METHODS: We performed a meta-analysis of individual participant data from randomized trials comparing antihypertensive treatment (intervention) with placebo, an active comparator, or usual care (comparator). The primary outcome was the first occurrence of a major cardiovascular event (fatal or nonfatal stroke, fatal or nonfatal ischemic heart disease, or heart failure resulting in death or hospitalization; composite outcome). Safety was assessed in trials that compared antihypertensive treatment with placebo or usual care, according to three prespecified composite outcomes: cardiovascular or hemodynamic events (palpitations, bradycardia, or hypotension), adverse renal events, and neurovestibular or fall-associated events. Participants were grouped into deciles according to predicted 5-year risk of a major cardiovascular event (median, 12.3%; lowest decile, <4%; highest decile, >27%). RESULTS: We included data from 51 trials and 357,440 participants - 169,042 in the intervention group and 188,398 in the comparator group. Over a median follow-up of 4.2 years, a major cardiovascular event occurred in 19,202 participants (11.4%) in the intervention group and in 24,398 (13.0%) in the comparator group. The overall estimated hazard ratio for a major cardiovascular event per 5-mm Hg reduction in systolic blood pressure was 0.90 (95% confidence interval, 0.88 to 0.92), with no evidence of variation across deciles. The absolute reduction in the 5-year cumulative risk of a major cardiovascular event was greater in the highest decile than in the lowest decile (2.6 vs. 0.4 percentage points), and the number needed to treat to prevent one major cardiovascular event over 5 years was lower in the highest decile than in the lowest decile (38 vs. 255). The incidence of a cardiovascular or hemodynamic event was 12.0 per 1000 person-years in the intervention group and 6.5 per 1000 person-years in the comparator group; the incidence of an adverse renal event was 3.3 and 2.2 per 1000 person-years, respectively; and the incidence of a neurovestibular or fall-associated event was 19.1 and 16.6 per 1000 person-years. The relative increase in the risk of each safety-outcome event with antihypertensive treatment as compared with placebo or usual care did not appear to vary across deciles. CONCLUSIONS: Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).",
+  "oblig": true,
+  "noabs": false,
+  "doi": "10.1056/NEJMoa2607848"
+ },
+ {
+  "idx": 26,
+  "journal": "J Am Heart Assoc",
+  "title": "Trajectories of Fasting Blood Glucose and Brain Health in Middle Age.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Research on associations between long-term fasting blood glucose (FBG) trajectories and brain health in early adulthood is limited. We investigated associations of FBG trajectories with cognition and brain structure. METHODS: Participants were from the CARDIA (Coronary Artery Risk Development in Young Adults) study, followed for 30 years, who completed ≥1 cognitive test at year 30. Among participants without diabetes with ≥3 FBG measurements from baseline to year 30, we identified FBG trajectories using latent growth mixture models. Participants who developed diabetes after baseline were included for comparison (n=345). Cognition was assessed using tests of processing speed, executive function, memory, fluency, and global cognition. Structural magnetic resonance imaging data from 605 participants included total gray matter volume and white matter lesions. Associations were examined using multivariable linear regression adjusted for demographics and health behaviors. RESULTS: We included 2808 participants (mean age, 55.2±3.6 years; 56% women; 44% Black individuals). Three FBG trajectories were identified: lower-stable (n=1387), moderate-stable (n=938), and increasing (n=138). Compared with the lower-stable group, increasing FBG and incident diabetes were associated with worse performance in memory, processing speed, executive function, and composite cognition; increasing FBG was also associated with worse global cognition. Incident diabetes was associated with lower total and parietal gray matter volume and greater parietal white matter abnormalities. No consistent sex or race interactions were observed. CONCLUSIONS: Persistently elevated glucose below the diabetes threshold was associated with worse cognitive performance in midlife, while incident diabetes was associated with structural brain changes.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.050167"
+ },
+ {
+  "idx": 27,
+  "journal": "Circulation",
+  "title": "Transcatheter Edge-to-Edge Repair for Severe Isolated Tricuspid Regurgitation After Extended Follow-Up: The TRI-FR Randomized Clinical Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Transcatheter tricuspid edge-to-edge repair (T-TEER) improves symptoms and health status at 1 year in patients with severe tricuspid regurgitation, but its association with clinical events during longer follow-up remains uncertain. METHODS: This secondary analysis reports extended follow-up of TRI-FR (URL: https://www.clinicaltrials.gov; Unique identifier: NCT04646811), a prospectively registered, multicenter randomized trial comparing T-TEER plus optimized medical therapy (OMT) with OMT alone in patients with severe symptomatic tricuspid regurgitation. In total, 300 patients were randomized (152 to T-TEER plus OMT and 148 to OMT alone). Prespecified analyses included time to first heart failure hospitalization (HFH), tricuspid surgery, or cardiovascular death using cause-specific Cox proportional-hazards models and recurrent HFH using the Lin-Wei-Yang-Ying model. A 12-month landmark analysis included patients alive and under follow-up at 12 months. RESULTS: During a median follow-up of 30.8 months (75th percentile, 41.0; maximum, 56.4), 101 HFHs (17 fatal), 5 additional cardiovascular deaths, and 11 tricuspid surgeries were recorded. Among 81 patients with a first composite event, T-TEER plus OMT reduced the risk versus OMT alone (hazard ratio, 0.56 [95% CI, 0.36-0.88]; P=0.0109). Cardiovascular death or tricuspid surgery did not differ significantly (hazard ratio, 0.75 [95% CI, 0.33-1.71]; P=0.4911). T-TEER plus OMT reduced recurrent HFH (Lin-Wei-Yang-Ying rate ratio, 0.52 [95% CI, 0.32-0.84]; P=0.0073). In the 12-month landmark cohort (n=276), T-TEER plus OMT was associated with lower risks of a first composite event (hazard ratio, 0.40 [95% CI, 0.23-0.70]; log-rank P=0.0009) and recurrent HFH (Lin-Wei-Yang-Ying rate ratio, 0.44 [95% CI, 0.23-0.83]; P=0.0120). Severe or greater tricuspid regurgitation at the last core laboratory assessment was present in 6.77% with T-TEER plus OMT and 53.5% with OMT alone (P<0.0001). CONCLUSIONS: In patients with severe symptomatic tricuspid regurgitation, T-TEER plus OMT reduced first composite events and recurrent HFH compared with OMT alone during extended follow-up. These associations persisted among patients alive and under follow-up at the 12-month landmark. REGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT04646811.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCULATIONAHA.126.080397"
+ },
+ {
+  "idx": 28,
+  "journal": "Heart Rhythm",
+  "title": "Electrocardiographic imaging of ventricular activation and repolarization in PLN- and PKP2-cardiomyopathy.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: 12-lead electrocardiograms, though commonly used in arrhythmogenic right ventricular cardiomyopathy diagnosis, lack spatial detail. Electrocardiographic imaging (ECGI) offers a comprehensive assessment of cardiac electrical activity and may better detect electrical abnormalities to identify individuals at risk of disease expression. OBJECTIVE: To characterize activation and repolarization in Plakophilin-2 (PKP2) and Phospholamban (PLN) pathogenic variant carriers compared to controls. METHODS: ECGI was used to estimate cardiac activation and repolarization in controls and PKP2-/PLN-carriers. Patterns most frequently observed in controls subjects were classified as normal activation/repolarization; distinct patterns as delayed right/left ventricular (RV/LV) activation/repolarization. RESULTS: 131 subjects (40 [27;54] years, 55% female) were included: 20 controls and 111 variant carriers with absent or variable phenotypes (54 PKP2, 57 PLN). Ventricular arrhythmias occurred more frequently in PKP2-carriers with delayed RV repolarization compared to normal repolarization (85% vs 21%, P<0.001), and more often in PLN-carriers with delayed LV repolarization compared to normal repolarization (38% vs 0%, P=0.003). T-wave inversions (TWI) in V1-V3 were more often observed in PKP2-carriers with delayed RV repolarization compared to normal repolarization (77% vs 0%, P<0.001), and TWI in V4-V6 were more common in PLN-carriers with delayed LV repolarization compared to normal repolarization (50% vs 4%, P=0.001). Delayed repolarization was also identified in 31% of pre-symptomatic PLN-carriers. Delayed activation was not associated with a more severe phenotype. CONCLUSION: Delayed repolarization was associated with more severe phenotypic disease expression. As delayed RV/LV repolarization was also identified in a subset of pre-symptomatic variant carriers, ECGI may aid early risk stratification of pathogenic variant carriers.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.032"
+ },
+ {
+  "idx": 29,
+  "journal": "Heart Rhythm",
+  "title": "Risk of Stroke and Transient Ischemic Attack After Pulsed Field Ablation Compared with Thermal Ablation for Atrial Fibrillation: A Meta-Analysis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Whether pulsed field ablation (PFA) carries a cerebrovascular risk different from that of thermal ablation has been questioned since an adjudicated cohort reported a higher 30-day incidence of stroke or transient ischemic attack (TIA) with PFA. Previous meta-analyses addressed this question only as a secondary outcome, with pooling methods poorly suited to rare events. OBJECTIVES: To compare the incidence of stroke or TIA after PFA and thermal ablation for atrial fibrillation. METHODS: We searched PubMed, Embase and the Cochrane Library through September 2026 for studies comparing PFA with thermal ablation for atrial fibrillation (AF). The primary endpoint was the composite of stroke or TIA within 30 days; secondary endpoints were stroke and TIA within 30 days, and all endpoints over the full follow-up. Effects were pooled as random-effects Peto odds ratios (ORs). RESULTS: Twenty-eight studies comprising 21,915 patients were included. Within 30 days, stroke or TIA occurred in 24 of 6,688 patients after PFA and in 17 of 10,973 after thermal ablation (OR 2.18; 95% CI 1.13-4.22; I2 = 0%). In paroxysmal AF, the estimate was in the same direction but not significant (OR 2.76; 95% CI 0.85-8.93). Stroke (OR 1.43; 95% CI 0.36-5.73) and TIA (OR 2.09; 95% CI 0.37-11.67) did not differ, nor did any endpoint over the full follow-up. CONCLUSIONS: PFA was associated with an approximately 2-fold higher incidence of stroke or TIA within 30 days than thermal ablation. This result should be considered hypothesis-generating. Prospective studies with systematic neurological assessment are warranted.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.039"
+ },
+ {
+  "idx": 30,
+  "journal": "Circulation",
+  "title": "VAD Wean Recovery Network: Long-Term Outcomes of LVAD Weaning for Myocardial Recovery.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Myocardial recovery facilitated by the combination of a left ventricular assist device (LVAD) and guideline-directed medical therapy can lead to sufficient myocardial improvement. This in turn may allow LVAD weaning in appropriately selected patients with chronic advanced heart failure. However, sufficient data on the long-term outcomes of this therapeutic strategy are lacking, thereby hindering widespread adoption of LVAD weaning. We present the primary results from the VAD Wean Myocardial Recovery International Network examining long-term outcomes after LVAD weaning for myocardial recovery. METHODS: We studied 603 patients with chronic advanced heart failure from 60 international centers who underwent LVAD weaning. Preimplantation, LVAD cardiac recovery assessment, and postweaning patient characteristics and outcomes were analyzed. The primary outcome was event-free survival (free of heart transplantation or re-LVAD) in the weaned-for-recovery cohort. RESULTS: The LVAD-weaned cohort had a mean age of 42±15 years; 33% were female; and 9.4% had ischemic cardiomyopathy. At LVAD implantation, 88% had Intermacs (Interagency Registry for Mechanically Assisted Circulatory Support) profiles 1 to 3, and 41.6% required temporary mechanical circulatory support. Median LVAD support duration was 440 days (interquartile range, 261-770) before weaning. At the time of weaning, median left ventricular ejection fraction was 50% (interquartile range, 45%-57.5%), and left ventricular internal diastolic diameter was 48 mm (interquartile range, 43-53 mm). One-year survival after weaning was 91%, with 2.3% requiring re-LVAD and 3.7% requiring heart transplantation. In a secondary exploratory matched analysis against LVAD bridge-to-transplantation recipients from the International Society for Heart and Lung Transplantation registry, long-term survival was similar between groups. CONCLUSIONS: This international, multicenter analysis suggests that in patients with chronic advanced heart failure achieving myocardial recovery with LVAD support, device weaning yields excellent long-term outcomes. These findings may help address the underuse of LVADs as a bridge-to-recovery strategy in select patients.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCULATIONAHA.126.081028"
+ },
+ {
+  "idx": 31,
+  "journal": "Circ Res",
+  "title": "Desmoplakin Deficiency Disrupts Mechanotransduction and Calcium Homeostasis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Arrhythmogenic cardiomyopathy (ACM) is an inherited cardiac disorder characterized by progressive myocardial dysfunction and life-threatening arrhythmias. Pathogenic variants in DSP, encoding the desmosomal protein desmoplakin, are among the leading causes of ACM. Although desmosomal disruption is central to disease initiation, the mechanisms linking DSP (desmoplakin) deficiency to arrhythmogenesis and adverse cardiac remodeling remain poorly defined. We investigated the molecular basis of DSP deficiency-mediated ACM and evaluated mechanism-based therapeutic strategies. METHODS: DSP-deficient mice and human iPSC-based engineered heart tissues were established to evaluate arrhythmogenic phenotypes. YAP1 (yes-associated protein 1)-overexpression and Myo5a (myosin Va) depletion models were generated in vivo and in vitro to validate potential mechanistic links between DSP deficiency and arrhythmogenic cardiomyopathy. Mitochondrial reactive oxygen species scavenger MitoTEMPO, adeno-associated virus-mediated CaMKII inhibition using AIP, and genetic introduction of the ryanodine receptor 2-S2814A variant were used to verify mechanism-based therapeutic strategies targeting mitochondrial dysfunction and CaMKII-dependent calcium dysregulation. RESULTS: DSP deficiency in vivo and in vitro leads to cytoskeletal disorganization, impaired YAP1-TEAD1 transcriptional activity, and suppressed expression of the mitochondria-skeleton tethering protein Myo5a. These structural and transcriptional alterations are accompanied by mitochondrial impairment, reduced contractile force, and calcium-handling abnormalities in cardiomyocytes. At the tissue and organ levels, these cellular defects increase signal-transduction heterogeneity, ultimately resulting in ventricular arrhythmias. Phenotypic rescue was achieved through multiple interventions: restoring YAP1 signaling, scavenging mitochondrial reactive oxygen species with MitoTEMPO, AAV-mediated CaMKII inhibition with AIP, and genetic introduction of the ryanodine receptor 2-S2814A variant in DSP-deficient iPSC-derived cardiomyocytes. All these approaches successfully improved mitochondrial function, restored contractile capability, and alleviated arrhythmia phenotypes in cells, engineered tissues, and mice. CONCLUSIONS: DSP deficiency drives ACM through a novel mechanotransduction-mitochondrial-calcium signaling axis. These findings elucidate the functional network linking myocardial structure, mitochondrial-calcium homeostasis, and arrhythmic phenotypes, providing potential therapeutic targets for ACM.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCRESAHA.126.328799"
+ },
+ {
+  "idx": 32,
+  "journal": "Rev Esp Cardiol (Engl Ed)",
+  "title": "Impact of obesity on angina-related health status and coronary microvascular function in patients with nonobstructive coronary artery disease.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "INTRODUCTION AND OBJECTIVES:   Influence of obesity in patients with angina and nonobstructive coronary artery disease (ANOCA) and its impact on symptom improvement following endotype-guided therapy is poorly understood. METHODS:  we conducted a retrospective, multicenter, observational study including consecutive patients diagnosed with ANOCA between January 2020 and March 2025 at 3 tertiary hospitals. Obesity was defined as body mass index (BMI) ≥ 30 kg/m². Patients were divided into 2 groups according to obesity. Relationship between BMI and coronary microcirculation indices was further analysed using inverse probability of treatment weighting-adjusted cubic spline regression models. The primary endpoint was clinically meaningful improvement in angina-related health status, defined as a ≥ 5-point increase in SAQ-7 score, at 6-month follow-up. RESULTS:  A total of 407 patients were included, of whom 95 (23.3%) had obesity. Obesity was associated with a higher prevalence of compensated high-resistance endotype (28.4% vs 15.4%; P = .004). In inverse probability of treatment weighting -adjusted spline analyses, higher BMI was independently associated with higher index of microvascular resistance (P = .047), with a trend towards lower coronary flow reserve (P = .050). Primary endpoint was reached in 74.4% of patients (65% in patients with obesity). In multivariable analysis, baseline SAQ-7 score (OR, 0.93 per point; 95%CI, 0.91-0.95; P < .001) and obesity (OR, 0.48; 95%CI, 0.26-0.89; P = .020) were independently associated with a lower probability of achieving clinically meaningful SAQ-7 improvement while male sex was associated with a clinically meaningful SAQ-7 improvement (OR, 2.04; 95%CI, 1.13-3.66; P = .018). CONCLUSIONS:  in patients with ANOCA, obesity is associated with impaired coronary microvascular function and reduced symptom improvement following endotype-guided therapy.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.rec.2026.10.010"
+ },
+ {
+  "idx": 33,
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "title": "PET imaging for cardiac sarcoidosis: a prospective comparison of 64Cu-DOTATATE and 18F-FDG.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Diagnosing cardiac sarcoidosis with 18F-FDG positron emission tomography/computed tomography (PET/CT) is complicated by high physiological myocardial 18F-FDG uptake. We conducted a prospective clinical trial to assess the value of 64Cu-DOTATATE-a preparation-free alternative to 18F-FDG-in cardiac sarcoidosis. METHODS AND RESULTS: We included 66 patients ≥ 18 years: 22 with suspected cardiac sarcoidosis, 22 with previously diagnosed cardiac sarcoidosis; and 22 controls without known inflammatory heart disease. Patients with suspected and previously diagnosed cardiac sarcoidosis underwent 18F-FDG and 64Cu-DOTATATE PET/CT; controls underwent 64Cu-DOTATATE PET/CT. Two expert nuclear medicine physicians performed blinded scan readings. Median age was 55.2 years (82% men) in suspected cardiac sarcoidosis; 57.4 years (91% men) in previously diagnosed cardiac sarcoidosis; and 57.2 years (82% men) in controls. Median scan interval was 9 days (IQR 6-18). In suspected cardiac sarcoidosis, scan interpretation (active vs. no active cardiac sarcoidosis) was concordant in 20/22 patients (91%), showing substantial agreement (Cohen's kappa = 0.70). In previously diagnosed cardiac sarcoidosis, scan interpretation was concordant in 20/22 patients (91%), showing almost perfect agreement (Cohen's kappa = 0.82). No controls had ⁶⁴Cu-DOTATATE uptake suggestive of active cardiac sarcoidosis. In patients with suspect foci on both scans (n = 13), myocardial-to-background ratio was 3.28 (IQR 2.81-5.13) for 18F-FDG and 2.63 (IQR 2.11-3.46) for 64Cu-DOTATATE (P = 0.24). Inter-observer agreement was high (Cohen's kappa = 1.00 for 18F-FDG and 0.84 for 64Cu-DOTATATE). CONCLUSION: 18F-FDG and 64Cu-DOTATATE PET/CT showed high scan interpretation agreement and strong inter-observer agreement. Unlike 18F-FDG, 64Cu-DOTATATE requires no patient preparation. Our findings support a potential clinical value of 64Cu-DOTATATE PET/CT in cardiac sarcoidosis.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ehjci/jeag314"
+ }
+]

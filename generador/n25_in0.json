@@ -1,0 +1,209 @@
+[
+ {
+  "idx": 0,
+  "journal": "J Am Heart Assoc",
+  "title": "Pregnancy Outcomes in Women With Turner Syndrome: A Systematic Review.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Turner syndrome poses unique challenges during pregnancy due to its associated cardiovascular conditions. A comprehensive understanding of maternal cardiovascular and fetal outcomes in this population is critical for informing clinical decision-making across the preconception, pregnancy, and postpartum periods. METHODS: A systematic review of studies published between January 1990 and August 2025 was conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analysis guidelines. Searches were performed in MEDLINE, Embase, and CINAHL Complete using keywords and subject headings related to Turner syndrome and pregnancy. RESULTS: A total of 2271 women across 22 studies with 2622 pregnancies were analyzed. Maternal cardiac and cardiometabolic complications included mortality (0.2%), aortic dissection (0.3%), arrhythmia (0.8%), heart failure (0.5%), hypertensive disorders of pregnancy (18.1%), and gestational diabetes (9.6%). Prepregnancy cardiac screening was performed in 52% of pregnant women. Mean preconception aortic diameter was 28 mm and 28.7 mm with pregnancy. Obstetric outcomes included spontaneous abortions (29%), induced abortions (4%), ectopic pregnancies (0.4%), stillbirths (1%), and cesarean delivery (52%). Fetal outcomes included live birth (73%), prematurity (22%), small for gestational age/intrauterine growth restriction (21%), and neonatal mortality (0.8%). CONCLUSIONS: Pregnancy was generally well tolerated in women with Turner syndrome with a low incidence of heart failure, arrhythmias, and mortality. Preconception cardiac screening was suboptimal, and there was an increased incidence of pregnancy-associated hypertension and diabetes. Aortic dissection was the leading cause of mortality. Thorough preconception evaluation and close monitoring throughout pregnancy and the extended postpartum period are therefore advised to facilitate early detection and treatment of hypertension and potential aortic complications.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.052850"
+ },
+ {
+  "idx": 1,
+  "journal": "Eur Heart J",
+  "title": "Macrophage CD40 signalling inhibition improves cardiac function after myocardial infarction by limiting fibroblast activation.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Myocardial infarction (MI) triggers a dynamic immune response transitioning through inflammatory, reparative, and fibrotic phases. While CD40L-CD40 signalling is central to immune activation, its role in macrophage-driven fibrosis post-MI remains poorly understood. METHODS: Plasma soluble (s)CD40L was determined in patients with ST-segment elevation MI (STEMI; n = 360). Left ventricular (LV) function was quantified by cardiac magnetic resonance imaging (CMR) at 5 days and 6 months post-MI. In a murine model of reperfused MI, CD40-TRAF6 signalling was inhibited using TRAF-STOP. LV function was assessed by echocardiography. Cardiac fibrosis was analysed histologically and by qPCR. Cardiac cells were profiled by scRNA-/CITE-seq, flow cytometry, and spatial transcriptomics. Predicted key cell-cell interactions were recapitulated in vitro. RESULTS: In STEMI patients, sCD40L peaked 5 days post-admission and was associated with scar size, LV remodelling, and re-hospitalization at 6 months. In mice, a CD40+SPP1+ macrophage population with pro-fibrotic marker expression (e.g. Fn1, Nampt, Spp1) emerged transiently at Day 5 post-MI and co-localized with activated fibroblasts. TRAF-STOP treatment initiated 5 days post-MI reduced CD40+SPP1+ macrophage abundance, attenuated fibrotic gene expression, limited scar formation, and improved LV function. In co-culture experiments, TRAF-STOP ameliorated pro-fibrotic macrophage signalling and macrophage-mediated fibroblast activation. CONCLUSIONS: In STEMI patients, elevated plasma sCD40L at Day 5 post-MI is associated with larger scar size, impaired LV function, adverse remodelling, and an increased rate of re-hospitalization at 6 months. Mechanistically, this is driven by a transient CD40+SPP1+ macrophage population emerging during the reparative phase of MI that is targetable by CD40-TRAF6 inhibition to limit fibrosis and preserve LV function.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag764"
+ },
+ {
+  "idx": 2,
+  "journal": "J Am Heart Assoc",
+  "title": "Midterm Outcomes of Intra-Annular Versus Supra-Annular Self-Expanding Transcatheter Aortic Valves.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Intra-annular self-expanding valves have been a relatively recent addition to transcatheter heart valves in the United States when compared with the more established supra-annular self-expanding valve. Although many studies have compared outcomes between self-expanding and balloon-expandable valves, evidence specifically comparing intra-annular and supra-annular self-expanding valves is sparse. METHODS: This is a retrospective observational study including all patients who underwent transcatheter aortic valve replacement with a self-expanding valve in our institutional TVT (Transcatheter Valve Therapy) registry between 2014 and 2024. Patients were grouped between the intra-annular and supra-annular groups. RESULTS: Of 5470 patients undergoing transcatheter aortic valve replacement in the time period, a total of 2294 patients underwent transcatheter aortic valve replacement with self-expanding valves, including 356 (18.4%) with intra-annular and 1938 (84.5%) with supra-annular. Propensity-score matching provided 354 patients in each group. After propensity-score matching, the incidence of new permanent pacemaker placement was higher in the intra-annular group (11.9% versus 3.4% in the supra-annular group, P<0.001). Moderate or greater paravalvular regurgitation was only seen in 1.6% (n=11) overall. Although mild paravalvular regurgitation was more frequently seen in the intra-annular group at the immediate postoperative echocardiogram (22.0% versus 11.9% in the supra-annular group, P<0.001), its statistical differences diminished at 1 year (5.1% in the intra-annular group versus 8.5% in the supra-annular group, P=0.07). The midterm survival was comparable between groups at 2 years. A Cox hazard analysis demonstrated that the type of valve was not associated with all-cause mortality (hazard ratio, 1.06 [95% CI, 0.72-1.57], P=0.77). CONCLUSIONS: Permanent pacemaker placement was significantly higher in the intra-annular group. This may be related to only high-risk approval for intra-annular valves. Survival and other complications were comparable between the groups.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.050799"
+ },
+ {
+  "idx": 3,
+  "journal": "JACC Heart Fail",
+  "title": "Effects of Digoxin in Modern Heart Failure Treatment: The DIG-Mod HF Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The DIG-Mod HF trial is the first trial to evaluate the mechanistic effects of low-dose digoxin on myocardial work and functional exercise capacity in patients with heart failure (HF) with reduced ejection fraction receiving contemporary guideline-recommended medical therapy (GRMT). Although a recent meta-analysis demonstrated clinical benefit of cardiac glycosides in addition to contemporary GRMT, the mechanistic basis for this effect remains unexplored. OBJECTIVES: The authors aimed to investigate whether low-dose digoxin improves myocardial work and functional exercise capacity when added to optimized GRMT. METHODS: An open-label, randomized crossover trial enrolled 50 patients with HF with reduced ejection fraction on maximally tolerated GRMT. Patients were randomized 1:1 to digoxin 0.125 mg/day plus standard of care or standard of care alone, each for 24 weeks, for a total study duration of 48 weeks. Co-primary endpoints were within-patient changes in peak oxygen consumption (Vo2) and left ventricular global work index. RESULTS: The study population was highly optimized, with 88% in NYHA functional class II on near-universal quadruple GRMT. Digoxin did not significantly improve peak Vo2 (mean difference: -0.08 mL/kg/min; 95% CI: -1.64 to 1.47 mL/kg/min; P = 0.914). Global work index improved significantly (mean difference: 157.8 mm Hg%; 95% CI: 12.2-303.4 mm Hg%; P = 0.034). N-terminal pro-B-type natriuretic peptide and Kansas City Cardiomyopathy Questionnaire-12 score also improved during the digoxin period. The composite safety endpoint did not differ significantly between arms (P = 0.089). CONCLUSIONS: Low-dose digoxin significantly improved myocardial work without improving peak Vo2. Demonstrating these effects in a clinically stable, well-treated population is consistent with an independent pharmacologic effect of digoxin in addition to modern guideline-directed therapy. (Effects of Digoxin in Modern Heart Failure Treatment [DIG-Mod HF]; EU Clinical Trials Register Number: 2024-513448-26-00).",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jchf.2026.103495"
+ },
+ {
+  "idx": 4,
+  "journal": "JACC Cardiovasc Interv",
+  "title": "Excimer Laser Coronary Atherectomy in Contemporary Percutaneous Coronary Intervention: A Position Statement.",
+  "ptypes": [
+   "Consensus Statement",
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Excimer laser coronary atherectomy (ELCA) was introduced over 4 decades ago for the modification and debulking of coronary atherosclerotic plaque. However, the adoption of ELCA has remained low, in part because of misperceptions around and limited understanding of its mechanism of action, the disappointing early experience with the device, and limited awareness of the significant body of safety and efficacy data generated after optimization of catheter design and procedural methods. The introduction of other techniques, such as rotational atherectomy, orbital atherectomy, and lately, intravascular lithotripsy, has further contributed to uncertainty regarding the optimal placement and value of ELCA within the percutaneous coronary intervention (PCI) algorithm. This document clarifies the value and role of ELCA in contemporary PCI, with new insights on its mechanism of action as well as recommendations for settings and protocols for use to help cardiologists achieve successful procedural and clinical outcomes. ELCA is a valuable tool for uncrossable and undilatable thrombotic and stent-related lesions. Lesion composition, settings, and lasing medium affect the magnitude of ELCA's photoablative effects. This study contains recommendations for ELCA setup, settings, and protocols.",
+  "oblig": true,
+  "noabs": false,
+  "doi": "10.1016/j.jcin.2026.05.042"
+ },
+ {
+  "idx": 5,
+  "journal": "JACC Adv",
+  "title": "Health Status Predicts Clinical Outcomes in Chronic Limb-Threatening Ischemia in a Prospective Registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: There is a relationship between patient-reported outcomes (PROs) and clinical outcomes in patients with peripheral artery disease, but their role in chronic limb-threatening ischemia remains unknown. OBJECTIVES: The authors evaluated the association between PROs and clinical outcomes. METHODS: We used the prospective BEST-CLI (Best Endovascular versus Best Surgical Therapy in Patients with Critical Limb Ischemia) registry (N = 1,009) 2019 to 2023. Baseline characteristics were stratified by dichotomized PRO scores for 3 instruments: EuroQol 5 Dimensions (EQ-5D) (low = <0.36, high = 0.36-1.00), Vascular Quality of Life Questionnaire-6 (VascuQOL) (low = 6-10, high = 1,124), and Short Form 12 (SF-12) (as a composite of its 2 components; low = 47.00-79.63, high = 79.66-120). Using Cox proportional hazards modeling, we evaluated the association between baseline PRO scores and improvements in PRO scores over time with outcomes over 1 year of follow-up. RESULTS: Compared with patients with low scores, patients with high scores were older, functional, more likely to be male, and had fewer comorbid conditions including heart failure, obstructive lung disease, smoking, and prior coronary intervention (P < 0.05). Compared with patients with low scores, patients with high baseline VascuQOL and EQ-5D scores had significantly lower composite major adverse limb events (MALE)/all-cause mortality over 1 year in adjusted models (P < 0.05). Patients with high baseline SF-12 scores had lower all-cause mortality, major adverse cardiovascular events, and MALE/all-cause mortality. Improvements in VascuQOL from baseline to 6 months were associated with lower risk of major adverse cardiovascular events (adjusted HR: 0.30; 95% CI: 0.15-0.57). Improvements in EQ-5D were associated with lower risk of all-cause mortality (0.28; 0.14-0.57) and MALE/all-mortality (0.38; 0.21-0.69). Improvements in the SF-12 composite were associated with a lower risk of all 3 outcomes. CONCLUSIONS: Improvements in PRO scores are independently associated with lower mortality and adverse limb outcomes in chronic limb-threatening ischemia.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103349"
+ },
+ {
+  "idx": 6,
+  "journal": "JACC Adv",
+  "title": "Seroreactivity and Heparin Exposure in Anti-Gal IgE Sensitized Patients Following Bioprosthetic Aortic Valve Replacement.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Patients may demonstrate asymptomatic seropositivity to galactose-α-1,3-galactose (alpha gal). Bioprosthetic valves contain significant alpha gal, and heparin may contain alpha gal. OBJECTIVES: This manuscript seeks to characterize perioperative anti-gal immunoglobulin E (IgE) responses in patients undergoing surgical and transcatheter bioprosthetic aortic valve replacement. It will also evaluate heparin exposure in this population undergoing bioprosthetic aortic valve replacement. METHODS: This is a single-institution prospective cohort study. Anti-gal IgE levels were assessed preoperatively and at postoperative days 1 and 3 for transcatheter and surgical aortic valve recipients, respectively. Statistical analysis was completed using Wilcoxon's signed rank test. RESULTS: A total of 270 patients underwent preoperative testing for anti-gal and total IgE. Following an Institutional Review Board amendment, an additional postoperative sample was collected from 52 patients, of which 17 were seropositive. This equated to a prevalence of 32.7% (17/52). No patients demonstrated anaphylaxis, urticaria, or other symptoms indicative of an IgE-mediated response perioperatively. The median anti-gal IgE level preoperatively was 0.31 IU/mL (interquartile range [IQR]: 2.1 IU/mL), and the overall IgE level was 39.7 IU/mL (IQR: 153.8 IU/mL). Postoperatively, the median anti-gal IgE was 0.37 IU/mL (IQR: 2.1 IU/mL) (P = 0.22), and the median overall IgE was 56.1 IU/mL (IQR: 151.6 IU/mL) (P = 0.09). CONCLUSIONS: The role of anti-gal IgE in long-term outcomes following bioprosthetic aortic valve replacement remains unclear. In addition, heparin use does appear to be safe perioperatively in this population in the absence of symptomatic alpha gal syndrome. These data suggest there is no statistically significant IgE-mediated response to alpha gal perioperatively following bioprosthetic aortic valve replacement.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103567"
+ },
+ {
+  "idx": 7,
+  "journal": "JACC Cardiovasc Interv",
+  "title": "Transcatheter Tricuspid Valve Replacement Versus Medical Therapy for Severe Secondary Tricuspid Regurgitation: The TRIPLACE Registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Severe tricuspid regurgitation (TR) carries a poor prognosis, yet comparative real-world data on transcatheter tricuspid valve replacement (TTVR) versus medical therapy remain limited. OBJECTIVES: The aim of this study was to compare clinical outcomes of TTVR versus medical therapy in patients with secondary TR. METHODS: This observational study included the TRIPLACE registry (NCT06033274; TTVR cohort, N = 395, 24 centers, 2017-2025) and the Bronx-Valve Registry (NCT05453526; medical therapy cohort, N = 784, single center, 2017-2019). A 30-covariate propensity score was used for overlap weighting, targeting the average treatment effect in the overlap population (ATO). The primary endpoint was the 2-year composite of all-cause mortality or heart failure (HF) hospitalization. RESULTS: TTVR achieved ≤ mild TR in 93.7% and ≤ moderate TR in 98.7%. In-hospital mortality was 0.8%. The most common 30-day adverse events were new permanent pacemaker implantation (14.8%) and severe bleeding (6.5%). Median follow-up was 363 days (Q1-Q3: 63-1,151 days). After ATO weighting, all covariates included in the propensity score model achieved exact mean balance (maximum standardized mean difference: 0.000). TTVR was associated with a lower 2-year primary endpoint (ATO-HR: 0.60 [95% CI: 0.40-0.89]; P = 0.012) and lower all-cause mortality (ATO-HR: 0.61 [95% CI: 0.38-0.99]; P = 0.044), whereas HF hospitalization did not differ significantly between groups (ATO-cause-specific HR: 0.69 [95% CI: 0.39-1.24]; P = 0.215). CONCLUSIONS: In this observational comparison, TTVR was associated with a lower 2-year risk of all-cause mortality or HF hospitalization compared with medical therapy in patients with secondary TR. These findings should be interpreted in the context of procedure-related risks and the nonrandomized study design. REGISTRATION: (Global Multicenter Registry on Transcatheter TRIcuspid Valve RePLACEment [TRIPLACE]; NCT06033274).",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcin.2026.10.036"
+ },
+ {
+  "idx": 8,
+  "journal": "J Am Heart Assoc",
+  "title": "Prognostic Impact of Myocarditis Compared With Dilated Cardiomyopathy and Ischemic Heart Disease in Contemporary Populations With Heart Failure.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Myocarditis is an increasing cause of heart failure (MC-HF), yet its long-term prognostic impact remains insufficiently characterized, so we aimed to compare clinical characteristics and outcomes of MC-HF with HF attributable to dilated cardiomyopathy (DCM-HF) and ischemic heart disease (IHD-HF). METHODS: Patients with HF were identified from the SwedeHF (Swedish Heart Failure Registry). Patients were categorized according to recorded primary etiology of  HF : MC-HF, DCM-HF, or IHD-HF. The primary end point was all-cause mortality, and secondary end points included cardiovascular mortality and HF rehospitalization. RESULTS: Among 54 416 patients with HF, 418 (0.8%) had MC-HF, 6871 (12.6%) had DCM-HF, and 47 127 (86.6%) had IHD-HF. Compared with both DCM-HF and IHD-HF, patients with MC-HF had shorter disease duration and fewer comorbidities, and they were older than those with DCM-HF but younger than those with IHD-HF. Compared with DCM-HF, MC-HF was associated with significantly higher risk of all-cause mortality (adjusted hazard ratio [aHR], 1.29 [95% CI, 1.07-1.55]), cardiovascular mortality (aHR, 1.40 [95% CI, 1.09-1.80]), and HF rehospitalization (aHR, 1.19 [95% CI, 1.03-1.37]) when adjusted for age, sex, heart failure duration, New York Heart Association functional classification, left ventricular ejection fraction, NT-proBNP (N-terminal pro-B-type natriuretic peptide), and estimated glomerular filtration rate, and with the excess risk most pronounced during the first year. Findings were consistent in propensity score-matched analyses, with no significant interactions. CONCLUSIONS: After multivariable adjustment, MC-HF was associated with worse outcomes than DCM-HF, particularly during the first year, and demonstrated a prognosis comparable to IHD-HF. Given the heterogeneity of myocarditis presentations, these findings support the importance of individualized risk stratification and close follow-up in patients with MC-HF.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.125.048287"
+ },
+ {
+  "idx": 9,
+  "journal": "JACC Adv",
+  "title": "Forging the Interventional Heart Failure Specialist: A JACC: Advances Expert Panel.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Interventional heart failure (IHF) integrates advanced heart failure management with catheter-based procedural expertise to address clinical scenarios that neither interventional cardiology nor advanced heart failure and transplant cardiology can optimally manage alone. Despite growing clinical need, no standardized training pathway, competency framework, or workforce infrastructure exists. This Expert Panel proposes a comprehensive framework comprising: a core-and-track taxonomy defining 5 universal competency clusters and 5 procedural track domains; 13 clinical activities structured using entrustable professional activity methodology as pathway-agnostic training endpoints; multiple training pathways evaluated against shared competency benchmarks; and implementation guidance including a three-phase pilot-to-accreditation strategy, consortium models, hybrid compensation structures, and a minimum viable registry to generate comparative effectiveness evidence. Realization requires multisociety consensus, pilot program data, and collective commitment to building the training and evidence infrastructure needed to advance interventional heart failure toward recognized subspecialty status.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103580"
+ },
+ {
+  "idx": 10,
+  "journal": "JACC Adv",
+  "title": "Associations of Physical Activity With Aortic Structure and Hemodynamics in the UK Biobank.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Intense physical training is associated with cardiac remodeling, but the relationship between habitual exercise and aortic phenotypes in the general population remains poorly characterized. OBJECTIVES: This study evaluated associations between physical activity and aortic size and function in a large population-based cohort. METHODS: We analyzed 13,289 UK Biobank participants without hypertension who underwent cardiovascular magnetic resonance and wrist accelerometry. Ascending and descending aortic area, diameter, and distensibility were modeled against device-measured moderate-to-vigorous physical activity (MVPA), mean acceleration, and self-reported MVPA. Sex-stratified generalized linear models were adjusted for demographics, comorbidities, medications, laboratory values, vitals, and accelerometer wear. Stroke volume index and systolic blood pressure were evaluated as candidate mediators. RESULTS: Higher MVPA was associated with larger ascending and descending aortic dimensions in both sexes (P < 0.001). After multivariable adjustment, each additional 60 minutes per day corresponded to 0.37 mm (95% CI: 0.25-0.49) and 0.39 mm (95% CI: 0.25-0.53) larger ascending aortic diameter in women and men, respectively, and 0.28 mm larger descending aortic diameter in both women and men. Distensibility was preserved across all segments. Higher mean acceleration and self-reported MVPA were associated with greater aortic distensibility in men. Stroke volume index accounted for 42% to 60% of the MVPA-aortic area association. Systolic blood pressure was not a mediator. CONCLUSIONS: Among adults without hypertension, MVPA was associated with larger aortic dimensions without impaired distensibility, partially mediated by greater stroke volume. These associations suggest physical activity-related aortic dilation may be distinct from vasculopathy-driven aortic enlargement. Longitudinal prospective studies incorporating exercise data are warranted to validate these findings.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103557"
+ },
+ {
+  "idx": 11,
+  "journal": "Heart Rhythm",
+  "title": "Ischemic Stroke Risk in Women with Atrial Fibrillation: A Meta-Regression Analysis of Temporal Trends.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Female sex has historically been associated with increased ischemic stroke risk in patients with atrial fibrillation (AF), but recent studies suggest that this association has weakened over time, with inconsistent findings. OBJECTIVE: To assess temporal trends in female sex-associated stroke risk in patients with AF using meta-regression. METHODS: PubMed/MEDLINE and Web of Science were searched for studies reporting adjusted estimates of sex differences in stroke risk among patients with AF. Random-effects meta-regression was performed using restricted maximum likelihood, with calendar time modeled linearly and using natural cubic splines to assess nonlinearity. Leave-one-study-out sensitivity analyses were performed. RESULTS: A total of 47 studies comprising 85 effect estimates and 5,114,440 patients (46.0% women) were included. Female sex-associated stroke risk declined significantly over time (β = -0.0091 per year; 95% confidence interval, -0.0145 to -0.0036; P = .001), with substantial between-study heterogeneity (I2 = 86.8%). The nonlinear model provided a better fit than the linear model (P = .022) and explained 15.3% of between-study heterogeneity. In the most recent observation periods, no statistically significant sex difference in stroke risk was observed. The declining trend remained significant in all leave-one-study-out analyses. CONCLUSION: The excess stroke risk associated with female sex in patients with AF has declined over time and was no longer statistically significant in the most contemporary observation periods. These findings support reconsideration of the role of female sex in contemporary stroke risk stratification.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.040"
+ },
+ {
+  "idx": 12,
+  "journal": "Nat Cardiovasc Res",
+  "title": "Contractile function maintains cardiomyocyte differentiation and inhibits cell cycle activity.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "The human heart loses regenerative capacity shortly after birth, a time at which cardiomyocytes undergo vast transcriptional changes that enhance their contractility and efficiency. This is suggested to underlie the restricted proliferative potential of cardiomyocytes. Whether the strong cardiovascular function required for the mammalian heart directly contributes to the cell cycle blockade remains to be explored. Here, we use human cardiac organoids combined with direct targeting of contraction using mavacamten and aficamten to enable exquisite control of active contraction over brief time windows. We show that transient inhibition of contraction reactivates the cell cycle. Multi-omics analyses demonstrated that the cell cycle response is mediated through a de-differentiation-like process involving rapid sarcomere remodeling and metabolic adaptations, including AKT1-mediated and PDK-mediated cell cycle activation. The de-differentiation response was swiftly reversed upon removal of the myosin inhibitors. Together these findings reveal that active contraction maintains cardiac maturity, including cell cycle arrest in cardiomyocytes.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s44161-026-00901-8"
+ },
+ {
+  "idx": 13,
+  "journal": "Nat Cardiovasc Res",
+  "title": "Contraction governs cardiomyocyte cell cycle activity.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "The heart's rhythmic contractions keep blood flowing to deliver oxygen and nutrients to sustain life. This contractile function may paradoxically contribute to one of the central challenges in cardiovascular medicine: the heart's limited capacity for regeneration. The regenerative potential is rapidly lost after birth, coinciding with increased cardiac workload. Here we tested whether contractile force acts as a barrier to regeneration. We show across human stem cell-derived cardiomyocytes, engineered heart tissue, myocardial slices and mice that inhibiting contraction disrupts sarcomere structure, followed by a significant increase in cardiomyocyte cell cycle activity and cell division. Mechanistically, this response was linked to metabolic reprogramming toward a more glycolytic state, coupling loss of contractile function to cell cycle re-entry. Conversely, restoration of contraction triggered sarcomere reassembly and promoted cell cycle exit. These findings provide evidence that sarcomere-driven contraction regulates cardiomyocyte proliferative potential, highlighting a fundamental trade-off between mechanical function, metabolism and regenerative capacity.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s44161-026-00912-5"
+ },
+ {
+  "idx": 14,
+  "journal": "J Am Heart Assoc",
+  "title": "Plasma Alpha-Defensin 1 and Prognosis of Acute Ischemic Stroke: A Prospective Cohort Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: To evaluate the association between DEFA1 (alpha-defensin 1)  levels and prognosis of acute ischemic stroke. METHODS: We measured plasma DEFA1 levels in 3424 participants from 26 hospitals across China. Study outcome data on death, major disability, and vascular events were collected at 3 months after stroke onset. The primary outcome was defined as a combination of death and major disability (modified Rankin Scale score ≥3) at 3 months after stroke onset. RESULTS: During the 3-month follow-up period, 861 participants (25.15%) experienced major disability or death. After multivariate adjustment, participants in the highest quartile of plasma DEFA1 had significantly higher odds of the primary outcome, major disability, and mortality than those in the lowest quartile, with adjusted odds ratios of 2.17 (95% CI: 1.69-2.79; P for trend <0.001), 2.00 (95% CI: 1.54-2.59; P for trend <0.001), and 3.02 (95% CI: 1.57-5.82; P for trend <0.001), respectively. Each SD increment in log-transformed DEFA1 levels was associated with 36.7%, 34.2%, and 36.8% higher odds of these respective outcomes. Multivariate-adjusted restricted cubic spline regression also revealed linear dose-response relationships between plasma DEFA1 and poor functional outcomes (all P for linearity ≤0.05). Integration of DEFA1 into the conventional model improved discrimination and stratification performance for these adverse outcomes, while enhancing model fit and calibration. CONCLUSIONS: Elevated DEFA1 levels in the acute phase of ischemic stroke were associated with higher odds of 3-month mortality and major disability, suggesting that DEFA1 may serve as a valuable prognostic biomarker in ischemic stroke.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.052985"
+ },
+ {
+  "idx": 15,
+  "journal": "JACC Cardiovasc Interv",
+  "title": "Predicting Ischemic and Bleeding Risk in Patients on DAPT After PCI: A Machine Learning Model.",
+  "ptypes": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "abstract": "BACKGROUND: Dual antiplatelet therapy after coronary stenting prevents ischemic complications but increases bleeding risk. Individualized assessment of these combined risks may inform treatment strategies. OBJECTIVES: This study sought to develop a machine learning algorithm for clinical outcomes after percutaneous coronary intervention (PCI) with potential to support clinical decisions around antiplatelet therapy. METHODS: Data from 11 clinical trials encompassing 19,106 patients who underwent PCI with everolimus-eluting stents were randomly split 3:1 to train and validate 2 separate machine learning algorithms for ischemic (cardiovascular death, myocardial infarction, stroke, or stent thrombosis) and bleeding (Bleeding Academic Research Consortium type 3 or 5) risk prediction at 1 year. The Boruta algorithm was used to select the top 11 variables (providing >80% of predictive information) for final model development. An independent cohort of 10,696 patients undergoing PCI at a tertiary-care center (Mount Sinai Hospital) was used for external validation. RESULTS: There were 594 (4.1%) ischemic and 448 (3.1%) bleeding events in the training data set. Random survival forest was selected as the best-performing model (mean time-dependent area under the curve of 0.76 for ischemic events and 0.81 for bleeding). Internal and external validation yielded a mean time-dependent area under the curve of 0.72 and 0.70 for ischemic events and 0.72 and 0.71 for bleeding, respectively. The 2 models met the prespecified performance goal in both validation cohorts. CONCLUSIONS: A machine learning-based tool exhibited good discriminative ability for the prediction of ischemic and bleeding events at 1 year post-PCI and warrants prospective evaluation in clinical decisions surrounding antithrombotic therapies.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcin.2026.07.056"
+ },
+ {
+  "idx": 16,
+  "journal": "Circulation",
+  "title": "Right Ventricular Reverse Remodeling Without Pulmonary Vascular Unloading During Sotatercept Therapy: An Invasive Pressure-Volume Loop Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Sotatercept improves hemodynamics and functional capacity in pulmonary arterial hypertension; however, its direct actions on the right ventricle (RV) remain poorly understood. We investigated whether sotatercept exerts intrinsic RV protective effects beyond pulmonary vascular unloading. METHODS: In this registry-based cohort study, 28 consecutive patients with pulmonary arterial hypertension between April 2024 and September 2025 underwent right-heart catheterization with conductance-catheter RV pressure-volume analysis and cardiac magnetic resonance imaging before sotatercept initiation and again after a median of 6.1 months of treatment. Hemodynamic nonresponse was defined as a decrease in mean pulmonary arterial pressure by <10%. Reproducibility was tested in 2 independent sotatercept-treated cohorts (SPECTRA [Sotatercept Phase 2 Exploratory Clinical Trial in Pulmonary Arterial Hypertension], n=20, cardiac magnetic resonance; Cologne, n=20, echocardiography). RESULTS: Among 28 patients (17 [61%] female; median age, 48 [IQR, 34-67] years), 21 (75%) were responders and 7 (25%) nonresponders. In responders, sotatercept significantly decreased mean pulmonary arterial pressure (52.0 [IQR, 49.0-65.0] to 39.0 [IQR, 32.0-42.0] mm Hg; P<0.001) and pulmonary vascular resistance (10.7±3.9 to 6.7±2.3 Wood units; P<0.001) without changing cardiac output, reduced RV end-diastolic volume (222 [IQR, 183-242] to 160 [IQR, 129-204] mL; P<0.001) and RV mass (42.8 [IQR, 33.6-56.0] to 33.1 [IQR, 28.2-44.4] g; P<0.001), and improved 6-minute walk distance by +64 m (95% CI, 27 to 102; P=0.002). Ventricular-arterial coupling (end-systolic/arterial elastance) improved although load-independent contractility decreased alongside the decrease in effective arterial elastance. By contrast, nonresponders demonstrated a clinical-hemodynamic disconnect. Despite persistently elevated RV afterload and unchanged end-systolic/arterial elastance, a significant reduction in RV mass (56.1 [IQR, 45.9-81.0] to 46.4 [IQR, 35.9-59.4] g; P=0.003) was observed, accompanied by a significant decrease in B-type natriuretic peptide levels, whereas 6-minute walk distance did not change significantly (+15 m [95% CI, -12 to 42]; P=0.23); the difference in 6-minute walk distance change between groups did not reach significance (P=0.10). Reduction in RV mass and chamber size was observed in the absence of pulmonary vascular unloading among hemodynamic nonresponders to sotatercept in 2 independent cohorts. CONCLUSIONS: In primary and validation cohorts, structural RV reverse remodeling after sotatercept initiation occurred independent of pulmonary vascular unloading. This pattern is not fully explained by pulmonary vascular unloading and raises the possibility of an effect of sotatercept on the myocardium itself. Improvement in exercise capacity was observed within the hemodynamic responder group only.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCULATIONAHA.126.080698"
+ }
+]
