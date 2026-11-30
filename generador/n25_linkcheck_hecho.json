@@ -1,0 +1,21 @@
+{
+ "numero": 25,
+ "fecha": "2026-11-30",
+ "metodo": "Chrome real del usuario (Control_Chrome), de 4 en 4, leyendo el <title>",
+ "total": 43,
+ "correctos_en_navegador": 36,
+ "rotos": {
+  "a4": "jacc.org JACC Adv",
+  "a5": "jacc.org JACC Adv",
+  "a13": "jacc.org JACC Adv",
+  "a19": "jacc.org JACC Adv",
+  "a21": "jacc.org JACC Heart Fail"
+ },
+ "corregidos_a": "ScienceDirect por PII (enlaces_directos.py 25 --pii a4 a5 a13 a19 a21); los 5 PII casan con su DOI en Crossref (alternative-id)",
+ "no_legibles_por_cloudflare": {
+  "a7": "ScienceDirect, 'Just a moment...' tras reabrir; PII S188558572600277X casa con el DOI en Crossref",
+  "a9": "BMJ, 'Attention Required!' tras reabrir; el DOI resuelve a bmj.com y el titulo casa en Crossref"
+ },
+ "aterrizaje_scidir_pendiente": "ScienceDirect devolvio el reto de Cloudflare a Chrome automatizado: a4, a5, a13, a19, a21 y a7 verificados por PII, no por aterrizaje. Comprobacion final: un clic humano.",
+ "borrador_gmail": "actualizado con update_draft al Top 3 nuevo (a25, a3, a30); sus 4 enlaces, verificados en navegador"
+}

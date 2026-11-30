@@ -540,6 +540,32 @@ lo decidió»: hay que ABRIR EL CORPUS y enseñarle los candidatos uno por uno. 
  iniciativa propia: la ficha mínima del PASO 2 es SOLO para documentos de inclusión
  obligatoria, o si el usuario lo autoriza expresamente para un caso concreto.
 
+🔗 DOS COSAS QUE SE QUEDARON SIN HACER EL 30/11/2026 (N25) Y QUE EL USUARIO CAZÓ.
+ 1. LA REVISIÓN DE ENLACES DEL PASO 7b NO SE CERRÓ. La nube dejó
+    `n25_linkcheck_pendiente.json` («el Mac lo cierra al abrirse») y NADIE lo cerró:
+    ni la tarea del lunes ni yo, que esa mañana estuve con el N25 resolviendo otras
+    cosas. El usuario COMPARTIÓ el número y luego preguntó si los enlaces funcionaban.
+    Al revisarlos: 5 de 43 rotos en jacc.org (a4, a5, a13, a19 de JACC Advances y
+    a21 de JACC Heart Failure; a18, de la misma revista que a21, abría bien).
+    REGLA: siempre que exista `n<n>_linkcheck_pendiente.json` SIN su
+    `n<n>_linkcheck_hecho.json`, la revisión está PENDIENTE y es lo PRIMERO que se
+    hace al tocar ese número — antes de cualquier otra edición, y desde luego antes
+    de dar el número por terminado. Al acabar, escribir `n<n>_linkcheck_hecho.json`
+    con el resultado (formato: ver el del N25).
+    Herramienta que funcionó: `mcp__Control_Chrome__open_url` / `list_tabs` /
+    `close_tab`, de 4 en 4, 20 s de espera. `get_page_content` falló («Chrome is not
+    running») aun con Chrome abierto: basta con el <title> de `list_tabs`.
+    ⚠️ ScienceDirect y BMJ devolvieron el reto de Cloudflare a Chrome automatizado
+    incluso al reabrir («Just a moment...» / «Attention Required!»). Ahí la prueba
+    es el PII contra Crossref (`alternative-id` del DOI) y, si se puede, un clic
+    humano. NUNCA intentar saltarse el reto.
+ 2. EL BORRADOR DE GMAIL NO SE ACTUALIZA SOLO CUANDO SE CAMBIA EL TOP 3 A MANO.
+    La nube creó el borrador a las 08:27 con el Top 3 original; el usuario cambió
+    el número 2 a las 09:20 y el borrador siguió con el antiguo. REGLA: cualquier
+    cambio de Destacado o Top 3 hecho a mano obliga a actualizar el borrador con
+    `update_draft` (no `create_draft` + `delete_draft`: así no hay duplicados ni
+    borrados) y a comprobarlo con `list_drafts` en vista completa.
+
 PASO 12b — COORDINACIÓN DE LA CADENA COMPLETA (regla dura del usuario, 23/11/2026:
 «cada lunes tiene que ocurrir todo, como ocurría hasta ahora»). La cadena tiene
 CUATRO eslabones y cada uno es independiente de los demás, a propósito:
