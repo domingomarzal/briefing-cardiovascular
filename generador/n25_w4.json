@@ -1,0 +1,79 @@
+[
+ {
+  "key": "a37",
+  "journal": "JACC Cardiovasc Interv",
+  "doi": "10.1016/j.jcin.2026.05.042",
+  "seccion": 9,
+  "ptype": "Documento de consenso",
+  "acr": "ELCA",
+  "prio": "Complementario",
+  "title": "Excimer Laser Coronary Atherectomy in Contemporary Percutaneous Coronary Intervention: A Position Statement",
+  "abstract": "Excimer laser coronary atherectomy (ELCA) was introduced over 4 decades ago for the modification and debulking of coronary atherosclerotic plaque. However, the adoption of ELCA has remained low, in part because of misperceptions around and limited understanding of its mechanism of action, the disappointing early experience with the device, and limited awareness of the significant body of safety and efficacy data generated after optimization of catheter design and procedural methods. The introduction of other techniques, such as rotational atherectomy, orbital atherectomy, and lately, intravascular lithotripsy, has further contributed to uncertainty regarding the optimal placement and value of ELCA within the percutaneous coronary intervention (PCI) algorithm. This document clarifies the value and role of ELCA in contemporary PCI, with new insights on its mechanism of action as well as recommendations for settings and protocols for use to help cardiologists achieve successful procedural and clinical outcomes. ELCA is a valuable tool for uncrossable and undilatable thrombotic and stent-related lesions. Lesion composition, settings, and lasing medium affect the magnitude of ELCA's photoablative effects. This study contains recommendations for ELCA setup, settings, and protocols."
+ },
+ {
+  "key": "a38",
+  "journal": "JACC Cardiovasc Interv",
+  "doi": "10.1016/j.jcin.2026.08.026",
+  "seccion": 9,
+  "ptype": "Registro",
+  "acr": "CARDIOBASE",
+  "prio": "Complementario",
+  "title": "Impact of Targeted Bleeding Source Treatment on Recurrent Bleeding Following Percutaneous Coronary Intervention",
+  "abstract": "BACKGROUND: Whether targeted treatment (TT) to potentially cure the cause of bleeding before percutaneous coronary intervention (PCI) is effective in preventing recurrent bleeding or death after PCI is unknown. OBJECTIVES: This study sought to assess whether TT affects recurrent bleeding or survival after PCI. METHODS: We included patients from the Cardiobase Bern PCI registry with Bleeding Academic Research Consortium (BARC) 2 to 4 bleeding before index PCI. TT was defined as surgical, interventional, or medical therapy targeted to cure the cause of prior bleeding. The primary endpoint was recurrent BARC 2 to 5 bleeding at the identical location; secondary endpoints were any BARC 2 to 5 bleeding and mortality throughout 1 year (median: 390 days [Q1-Q3: 371-430 days]) after PCI. We report inverse probability weight-adjusted hazard ratios (IPW-HRs) with TT as dependent variable, and as covariates we report the Academic Research Consortium for High Bleeding Risk variables associated with ≥4% 1-year BARC 3 to 5 bleeding, antithrombotic treatment, and bleeding location. RESULTS: Of 19,352 patients, 847 (4.4%) had prior bleeding, 358 of 847 (42.3%) with and 489 of 847 (57.7%) without TT. Recurrent BARC 2 to 5 bleeding at the identical location occurred in 8.9% (32/358) with TT vs 5.1% (25/489) without TT (IPW-HR: 1.88; 95% CI: 1.10-3.19; P = 0.020). There were no differences in any recurrent BARC 2 to 5 bleeding (TT 14.5% [52/358] vs no TT of 10.6% [52/489]; IPW-HR: 1.41; 95% CI: 0.95-2.08; P = 0.087) or mortality (TT 14.0% [50/358] vs no TT 12.3% [60/489]; IPW-HR: 1.16; 95% CI: 0.79-1.70; P = 0.455). CONCLUSIONS: Among patients with prior bleeding before PCI, despite TT of the bleeding source, the risk of recurrent bleeding remained significantly higher at the identical location when compared with patients without TT, without a reduction in any recurrent bleeding or mortality after PCI. (CARDIOBASE Bern PCI Registry; NCT02241291)."
+ },
+ {
+  "key": "a39",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.11.039",
+  "seccion": 10,
+  "ptype": "Metaanálisis",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Risk of Stroke and Transient Ischemic Attack After Pulsed Field Ablation Compared with Thermal Ablation for Atrial Fibrillation: A Meta-Analysis",
+  "abstract": "BACKGROUND: Whether pulsed field ablation (PFA) carries a cerebrovascular risk different from that of thermal ablation has been questioned since an adjudicated cohort reported a higher 30-day incidence of stroke or transient ischemic attack (TIA) with PFA. Previous meta-analyses addressed this question only as a secondary outcome, with pooling methods poorly suited to rare events. OBJECTIVES: To compare the incidence of stroke or TIA after PFA and thermal ablation for atrial fibrillation. METHODS: We searched PubMed, Embase and the Cochrane Library through September 2026 for studies comparing PFA with thermal ablation for atrial fibrillation (AF). The primary endpoint was the composite of stroke or TIA within 30 days; secondary endpoints were stroke and TIA within 30 days, and all endpoints over the full follow-up. Effects were pooled as random-effects Peto odds ratios (ORs). RESULTS: Twenty-eight studies comprising 21,915 patients were included. Within 30 days, stroke or TIA occurred in 24 of 6,688 patients after PFA and in 17 of 10,973 after thermal ablation (OR 2.18; 95% CI 1.13-4.22; I2 = 0%). In paroxysmal AF, the estimate was in the same direction but not significant (OR 2.76; 95% CI 0.85-8.93). Stroke (OR 1.43; 95% CI 0.36-5.73) and TIA (OR 2.09; 95% CI 0.37-11.67) did not differ, nor did any endpoint over the full follow-up. CONCLUSIONS: PFA was associated with an approximately 2-fold higher incidence of stroke or TIA within 30 days than thermal ablation. This result should be considered hypothesis-generating. Prospective studies with systematic neurological assessment are warranted."
+ },
+ {
+  "key": "a40",
+  "journal": "J Am Heart Assoc",
+  "doi": "10.1161/JAHA.126.051065",
+  "seccion": 10,
+  "ptype": "Metaanálisis",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Direct Oral Anticoagulants Versus Warfarin According to Antiplatelet Therapy Use in Atrial Fibrillation: A Patient-Level Meta-Analysis of 4 Randomized Trials From COMBINE-AF",
+  "abstract": "BACKGROUND: Combination of antiplatelet therapy (APT) and anticoagulation is common and influences the risk-benefit of anticoagulation in atrial fibrillation. METHODS: COMBINE-AF (A Collaboration Between Multiple Institutions to Better Investigate Non-Vitamin K Antagonist Oral Anticoagulant Use in Atrial Fibrillation) is an individual patient-data meta-analysis of 4 randomized trials comparing direct oral anticoagulants (DOACs) with warfarin. Baseline APT was administered at the treating physician's discretion. Primary analyses assessed the association of baseline APT and treatment-effect modification of standard-dose DOACs versus warfarin on stroke or systemic embolic events and major bleeding. RESULTS: Of 57 598 patients enrolled, 19 774 (34.3%) received APT at baseline (>90% aspirin monotherapy). Compared with non-APT users, those on APT had similar age and were more commonly men, with greater prevalence of atherosclerotic cardiovascular disease. After multivariable adjustment and irrespective of randomization arm, patients receiving APT had a higher hazard of stroke/systemic embolic events (adjusted hazard ratio [HRadj], 1.17 [95% CI, 1.07-1.29]; P<0.001) and major bleeding (HRadj, 1.38 [95% CI, 1.28-1.48]; P<0.001) versus those not treated with APT. Compared with warfarin, randomization to DOACs reduced both stroke/systemic embolic events (no APT: HR, 0.85 [95% CI, 0.76-0.95]; APT: HR, 0.77 [95% CI, 0.66-0.89]; Pint=0.27) and major bleeding (no APT: HR, 0.85 [95% CI, 0.77-0.93]; APT: HR, 0.88 [95% CI, 0.78-0.98]; Pint=0.64) to a similar degree with and without APT. Secondary analyses revealed a consistent benefit with DOACs versus warfarin for reduction of fatal and intracranial bleeding irrespective of APT use, but an increase in major gastrointestinal bleeding, particularly in older patients on APT. CONCLUSIONS: DOACs offer consistent benefits over warfarin, reducing stroke/systemic embolic events and major bleeding irrespective of baseline antiplatelet use. In patients on oral anticoagulants, APT should be restricted to those with a clear indication."
+ },
+ {
+  "key": "a41",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.11.040",
+  "seccion": 10,
+  "ptype": "Metaanálisis",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Ischemic Stroke Risk in Women with Atrial Fibrillation: A Meta-Regression Analysis of Temporal Trends",
+  "abstract": "BACKGROUND: Female sex has historically been associated with increased ischemic stroke risk in patients with atrial fibrillation (AF), but recent studies suggest that this association has weakened over time, with inconsistent findings. OBJECTIVE: To assess temporal trends in female sex-associated stroke risk in patients with AF using meta-regression. METHODS: PubMed/MEDLINE and Web of Science were searched for studies reporting adjusted estimates of sex differences in stroke risk among patients with AF. Random-effects meta-regression was performed using restricted maximum likelihood, with calendar time modeled linearly and using natural cubic splines to assess nonlinearity. Leave-one-study-out sensitivity analyses were performed. RESULTS: A total of 47 studies comprising 85 effect estimates and 5,114,440 patients (46.0% women) were included. Female sex-associated stroke risk declined significantly over time (β = -0.0091 per year; 95% confidence interval, -0.0145 to -0.0036; P = .001), with substantial between-study heterogeneity (I2 = 86.8%). The nonlinear model provided a better fit than the linear model (P = .022) and explained 15.3% of between-study heterogeneity. In the most recent observation periods, no statistically significant sex difference in stroke risk was observed. The declining trend remained significant in all leave-one-study-out analyses. CONCLUSION: The excess stroke risk associated with female sex in patients with AF has declined over time and was no longer statistically significant in the most contemporary observation periods. These findings support reconsideration of the role of female sex in contemporary stroke risk stratification."
+ },
+ {
+  "key": "a42",
+  "journal": "Europace",
+  "doi": "10.1093/europace/euag330",
+  "seccion": 10,
+  "ptype": "Análisis secundario de ensayo clínico",
+  "acr": "SINGLE-SHOT CHAMPION",
+  "prio": "Relevante",
+  "title": "When is a PVI \"successful\"? Characterising OCEAN/ALONE-AF Enrolment Criteria with Continuous Rhythm Monitoring",
+  "abstract": "BACKGROUND AND AIMS: The OCEAN/ALONE-AF trials demonstrated low stroke risk in patients deemed AF-free 12 months post-ablation using intermittent Holter monitoring. Whether these patients had true AF freedom or had undetected AF remains unknown. We characterised the rhythm phenotype selected by this enrolment strategy. METHODS: SINGLE-SHOT CHAMPION and COMPARE-CRYO are randomised trials in paroxysmal AF patients undergoing ablation, with implantable cardiac monitors (ICM) used for continuous rhythm monitoring. This post-hoc analysis included patients with no clinical atrial tachyarrhythmia (ATA) recurrence within 12 months and CHA2DS2-VA ≥1. Monte Carlo simulations (n=5,000) using individual-level ICM data replicated the OCEAN/ALONE-AF eligibility criteria (two simulated 48-hour Holter). Misclassification rates and ATA burden were quantified. RESULTS: Of 411 patients, 232 were eligible (172 cryoballoon ablation, 60 pulsed-field ablation). Simulated intermittent Holter monitoring classified as ATA-free 223 patients (96.1%; 95% simulation interval [SI] 94.4-97.8%); however, 67 patients (30.0% 95% SI 28.8-31.3%) had ATA on ICM. Among these 223 patients, ATA burden was very low (<0.1%) in 20.6%, low (0.1-1.0%) in 8.7%, and moderate (>1.0%) in 0.7%. In an exploratory analysis, misclassification was numerically higher in patients with CHA2DS2-VA≥3 (33.4% vs. 27.4%). Findings were robust across sensitivity analyses. CONCLUSIONS: Approximately one-third of patients deemed ATA-free by OCEAN/ALONE-AF criteria had undetected ATA recurrence on ICM, with very low ATA burden (<0.1%). These findings suggest that the low stroke rates in OCEAN/ALONE-AF may reflect successful arrhythmia burden suppression rather than complete arrhythmia eradication, with intermittent Holter monitoring serving as a pragmatic surrogate for a low-burden state."
+ },
+ {
+  "key": "a43",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.11.033",
+  "seccion": 10,
+  "ptype": "Registro",
+  "acr": "SENTINEL",
+  "prio": "Complementario",
+  "title": "Safety and efficacy of pulsed field ablation for atrial fibrillation in elderly patients",
+  "abstract": "BACKGROUND: Data regarding the safety and clinical efficacy of pulsed field ablation (PFA) for atrial fibrillation (AF) in older patients are limited. OBJECTIVE: To evaluate the safety, efficacy, and impact on healthcare utilization of PFA for AF in patients aged ≥75 years. METHODS: This sub-study of the multicenter SENTINEL registry included consecutive patients undergoing first-time AF ablation with a pentaspline PFA system across 13 centers in Australia and New Zealand. Outcomes were compared among patients aged <65 years, 65-74 years, and ≥75 years. Primary endpoints were major procedural complications and healthcare utilization (composite of unplanned rehospitalization for atrial arrhythmia, cardioversion and repeat catheter ablation). RESULTS: Of 1,611 patients, 769 (48%) were aged <65 years, 573 (36%) aged 65-74 years and 269 (17%) aged ≥75 years. Patients aged ≥75 years had greater comorbidity burden, and higher prevalence of non-paroxysmal AF and left atrial dilatation. Major procedural complications were uncommon and similar across age groups (0.9%, 0.2% and 0.7%, respectively; p=0.48). Over a median follow-up of 426 days, healthcare utilization (10.8%, 12.0% and 10.0%; p=0.61) and arrhythmia recurrence (17.2%, 19.5% and 19.3%; p=0.39) were comparable across age groups. Age ≥75 years was not independently associated with healthcare utilization or arrhythmia recurrence after multivariable adjustment and propensity score matching. CONCLUSION: In this large multicenter study, low procedural complication rates and comparable clinical outcomes were observed across age groups following PFA for AF, supporting individualized selection of patients for AF ablation rather than categorical exclusion based on age alone."
+ }
+]
