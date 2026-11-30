@@ -625,7 +625,8 @@ a revistas. Es decir: el visor bloquea cualquier navegación, interna o externa.
     sale la hoja «Este visor no abre enlaces» con «Copiar enlace del artículo» y
     «Copiar enlace de la versión web» (__WEBURL__ se sustituye al generar).
   · `add_audit_links.py`: lo mismo para el documento de artículos revisados.
- Recomendación al usuario: por WhatsApp, mejor el ENLACE web que el fichero.
+ ✅ VERIFICADO por el usuario en su iPhone (30/11/2026, 13:40): las secciones se despliegan.
+ El usuario COMPARTE EL FICHERO por WhatsApp (no el enlace web): así debe seguir. NO TOCAR.
 
 PASO 12b — COORDINACIÓN DE LA CADENA COMPLETA (regla dura del usuario, 23/11/2026:
 «cada lunes tiene que ocurrir todo, como ocurría hasta ahora»). La cadena tiene
