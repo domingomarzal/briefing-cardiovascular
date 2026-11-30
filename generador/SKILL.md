@@ -226,6 +226,12 @@ PASO 7b — VERIFICACIÓN DE ENLACES, OBLIGATORIA ANTES DE PUBLICAR (regla dura 
    3. AVISO AL USUARIO: `sync.py` (función `estado_enlaces`) le manda una
       notificación «No lo compartas todavía» mientras falte el `..._hecho.json`, y
       «Ya puedes compartirlo» cuando aparece. Así ya no depende de que nadie se acuerde.
+  DECISIÓN DEL USUARIO (30/11/2026), NO REABRIR SIN MOTIVO NUEVO: se le propuso
+  mandar TODA la familia JACC a ScienceDirect, con los datos delante (35 de 91
+  enlaces de jacc.org rotos en las semanas revisadas, N14-N25; fuera de JACC, 1 en
+  19 números). Eligió MANTENER jacc.org primero y pasar a ScienceDirect solo los
+  que fallen en la revisión del lunes. Por eso la revisión en Chrome (capa 2) no se
+  puede saltar NUNCA: es lo único que protege los enlaces de jacc.org.
 
 ⛔ CAUSA RAÍZ (hallada el 14-sep-2026; durante 7 números se trató el síntoma, no la causa). Desde N7 reaparecía cada pocas semanas la misma avería: artículos de la familia JACC que llevaban a «Page Not Found» (N7: 4 · N8: 2 · N9: 3 · N10: 6 · N11: 2). Se creía que afectaba «a unos artículos sí y a otros no del mismo fascículo, sin patrón deducible», y por eso el procedimiento antiguo obligaba a abrirlos A OJO uno por uno cada lunes. **Era falso.** El motivo real: el PASO 5 manda desde junio de 2026 enlazar «prefiriendo la URL DIRECTA del editor, para que abra sin saltos» (NEJM → nejm.org/doi/full/<DOI>; JACC → jacc.org/doi/<DOI>; Circulation y revistas AHA → ahajournals.org/doi/<DOI>), pero **esa regla NUNCA se implementó**: la función `jlink()` de `gen_bilingue.py` mandaba el 100 % de los enlaces a `https://doi.org/<DOI>` (en N14: 102 de 102). Y para TODO artículo alojado en Elsevier, doi.org redirige a `linkinghub.elsevier.com`, que salta por JavaScript y a veces rebota a la raíz de la revista. Confirmado con Crossref: para la familia JACC y Heart Rhythm, `resource.primary.URL` es `https://linkinghub.elsevier.com/retrieve/pii/<PII>`; para Circulation, en cambio, es exactamente `https://www.ahajournals.org/doi/<DOI>`. O sea: no había azar, había una pasarela que no debía usarse.
 
