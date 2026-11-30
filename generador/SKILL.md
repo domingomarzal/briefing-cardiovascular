@@ -213,6 +213,20 @@ PASO 9 — RESUMEN FINAL: indica (1) que el número N<n> se ha GENERADO; (2) la 
 ATRIBUCIÓN OBLIGATORIA: los datos bibliográficos proceden de PubMed. Cita "PubMed" en la metodología e incluye SIEMPRE el enlace DOI real de cada artículo (la revista-enlace cumple esta función). No omitas la atribución.
 PASO 7b — VERIFICACIÓN DE ENLACES, OBLIGATORIA ANTES DE PUBLICAR (regla dura del usuario, 27/07/2026; ⭐ RESUELTO DE RAÍZ Y AUTOMATIZADO EL 14/09/2026, N14 — lee esto entero antes de tocar nada).
 
+  ⛔ ACTUALIZACIÓN 30/11/2026 — TRES CAPAS, NINGUNA OPCIONAL («no puede ser que haya
+  enlaces que no se abran», el usuario, tras compartir el N25 con 5 rotos de 43):
+   1. NUBE y MAC: `python3 generador/verifica_enlaces.py <n>` ANTES de publicar.
+      Comprueba contra Crossref los 100 % de los enlaces: DOI registrado, título que
+      casa y, en los de ScienceDirect, que el PII corresponde al DOI. Funciona en la
+      nube (Crossref es accesible). Sale con código 1 si hay FALLO: se arregla antes
+      del push, no después.
+   2. MAC, CADA LUNES: todos los enlaces en el Chrome real (paso 2 de la lista de la
+      tarea supervisora, PASO 12). Es lo único que detecta un «Page Not Found» en la
+      web de la revista. Al acabar: `generador/n<n>_linkcheck_hecho.json`.
+   3. AVISO AL USUARIO: `sync.py` (función `estado_enlaces`) le manda una
+      notificación «No lo compartas todavía» mientras falte el `..._hecho.json`, y
+      «Ya puedes compartirlo» cuando aparece. Así ya no depende de que nadie se acuerde.
+
 ⛔ CAUSA RAÍZ (hallada el 14-sep-2026; durante 7 números se trató el síntoma, no la causa). Desde N7 reaparecía cada pocas semanas la misma avería: artículos de la familia JACC que llevaban a «Page Not Found» (N7: 4 · N8: 2 · N9: 3 · N10: 6 · N11: 2). Se creía que afectaba «a unos artículos sí y a otros no del mismo fascículo, sin patrón deducible», y por eso el procedimiento antiguo obligaba a abrirlos A OJO uno por uno cada lunes. **Era falso.** El motivo real: el PASO 5 manda desde junio de 2026 enlazar «prefiriendo la URL DIRECTA del editor, para que abra sin saltos» (NEJM → nejm.org/doi/full/<DOI>; JACC → jacc.org/doi/<DOI>; Circulation y revistas AHA → ahajournals.org/doi/<DOI>), pero **esa regla NUNCA se implementó**: la función `jlink()` de `gen_bilingue.py` mandaba el 100 % de los enlaces a `https://doi.org/<DOI>` (en N14: 102 de 102). Y para TODO artículo alojado en Elsevier, doi.org redirige a `linkinghub.elsevier.com`, que salta por JavaScript y a veces rebota a la raíz de la revista. Confirmado con Crossref: para la familia JACC y Heart Rhythm, `resource.primary.URL` es `https://linkinghub.elsevier.com/retrieve/pii/<PII>`; para Circulation, en cambio, es exactamente `https://www.ahajournals.org/doi/<DOI>`. O sea: no había azar, había una pasarela que no debía usarse.
 
 ✅ PROCEDIMIENTO ACTUAL (dos pasos, los dos automáticos, los dos ejecutables DESDE LA NUBE):
@@ -461,11 +475,34 @@ La doble pasada es el seguro por si una sesión muere al arrancar, como pasó.
  Su trabajo ahora es, por este orden:
   1. Comprobar que el agente colocó el número (mira el log y las tres rutas). Si
      por lo que sea falta algo, ejecuta `sync.py` a mano y dilo.
-  2. Comprobar el BORRADOR de Gmail (ver aviso de búsqueda más abajo).
-  3. PASO 0.0, la guardia del cambio horario. CONFIRMADO QUE FUNCIONA: los runs
+  2. ⛔ REVISAR TODOS LOS ENLACES DEL NÚMERO — OBLIGATORIO, CADA LUNES, SIN
+     EXCEPCIÓN (regla dura del usuario, 30/11/2026: «asegúrate de que todos los
+     enlaces están comprobados siempre y de que funcionan. No puede ser que haya
+     enlaces que no se abran»). Esta obligación FALTABA en esta lista desde el
+     23-nov, y por eso el N22, el N24 y el N25 salieron sin revisar: el usuario
+     compartió el N25 con 5 enlaces rotos de 43. Pasos, en este orden:
+       a. `python3 generador/verifica_enlaces.py <n>` — Crossref: DOI registrado,
+          título que casa y, en los de ScienceDirect, PII que corresponde al DOI.
+          Si sale FALLO, se arregla antes de seguir.
+       b. TODOS los enlaces en el Chrome real, de 4 en 4 (PASO 7b,
+          `revisar_enlaces.py <n>`, con `mcp__Control_Chrome__open_url` /
+          `list_tabs` / `close_tab`). Roto = <title> «Page Not Found».
+       c. Los rotos -> `enlaces_directos.py <n> --pii <claves>`, luego
+          `verifica_enlaces.py <n>` otra vez, regenerar (`gen_bilingue.py n<n>` y
+          `gen_audit_N<n>.py`), `sync.py`, commit y push.
+       d. Los que Chrome no puede leer por Cloudflare («Just a moment...»,
+          «Attention Required!») cuentan como comprobados SOLO si (a) los dio por
+          buenos. Nunca intentar saltarse el reto.
+       e. Escribir `generador/n<n>_linkcheck_hecho.json` (formato: el del N25).
+          Mientras no exista, `sync.py` avisa al usuario de que NO comparta el número.
+       f. Si se cambió algún enlace, actualizar el BORRADOR de Gmail con
+          `update_draft` si lleva alguno de los afectados.
+     NO se da el lunes por terminado sin el fichero `..._linkcheck_hecho.json`.
+  3. Comprobar el BORRADOR de Gmail (ver aviso de búsqueda más abajo).
+  4. PASO 0.0, la guardia del cambio horario. CONFIRMADO QUE FUNCIONA: los runs
      de la nube salían a las 06:0x UTC hasta el 26-oct y a las 07:0x UTC desde el
      2-nov, es decir, las 08:0x de Madrid en los dos horarios.
-  4. Red de seguridad: SOLO si la nube no publicó el número, generarlo entero.
+  5. Red de seguridad: SOLO si la nube no publicó el número, generarlo entero.
 
 📧 AVISO DE BÚSQUEDA DE BORRADORES — CAUSÓ UN DUPLICADO EL 23/11/2026.
 `list_drafts` con `query:'subject:"Cardio al día"'` devuelve **VACÍO** aunque el

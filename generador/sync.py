@@ -173,6 +173,7 @@ def main():
 
     if nuevos:
         avisa(max(nuevos))
+    estado_enlaces(nums[-1])
     if not copied_any:
         log("sin novedades")
     return 0
@@ -191,6 +192,44 @@ def avisa(n):
             capture_output=True, timeout=20)
     except Exception:
         pass
+
+def notifica(titulo, subtitulo, texto):
+    try:
+        subprocess.run(["osascript", "-e",
+            f'display notification "{texto}" with title "{titulo}" subtitle "{subtitulo}"'],
+            capture_output=True, timeout=20)
+    except Exception:
+        pass
+
+
+def estado_enlaces(n):
+    """Avisa al usuario de si los enlaces del numero mas reciente estan revisados.
+
+    Nacio el 30/11/2026: el usuario compartio el N25 con 5 enlaces rotos de 43
+    porque la revision en navegador (PASO 7b) se habia quedado sin hacer y nada se
+    lo dijo. La prueba de que se reviso es `generador/n<n>_linkcheck_hecho.json`,
+    que escribe la tarea del lunes al acabar. Mientras no exista: aviso «no lo
+    compartas todavia», como mucho una vez al dia. Cuando aparece: un aviso de
+    «ya puedes compartirlo», una sola vez.
+    """
+    gen = os.path.join(REPO, "generador")
+    base = os.path.join(HOME, "Library/Application Support/briefing-sync")
+    if os.path.exists(os.path.join(gen, f"n{n}_linkcheck_hecho.json")):
+        marca = os.path.join(base, f".enlaces_ok_N{n}")
+        if not os.path.exists(marca):
+            log(f"  N{n}: enlaces revisados -> se puede compartir")
+            notifica("Briefing Cardiovascular", f"N{n} · enlaces revisados",
+                     f"Todos los enlaces del N{n} estan comprobados. Ya puedes compartirlo.")
+            open(marca, "w").close()
+        return
+    marca = os.path.join(base, f".aviso_enlaces_N{n}_{datetime.date.today():%Y%m%d}")
+    if os.path.exists(marca):
+        return
+    log(f"  N{n}: enlaces SIN revisar todavia (falta n{n}_linkcheck_hecho.json)")
+    notifica("Briefing Cardiovascular", f"N{n} · enlaces sin revisar",
+             f"Los enlaces del N{n} aun no estan comprobados. No lo compartas todavia.")
+    open(marca, "w").close()
+
 
 if __name__ == "__main__":
     try:
