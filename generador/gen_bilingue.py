@@ -156,8 +156,17 @@ main{padding:24px 40px 0;}
 .sec-num{flex:0 0 auto;width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;}
 .sec-head h2{margin:0;font-size:17px;color:var(--navy);font-weight:800;}
 .sec-head .chev{flex:0 0 auto;margin-left:auto;font-size:30px;line-height:1;position:relative;top:-2px;transition:transform .18s ease;}
-.sec-body{display:none;} .sec:target .sec-body{display:block;} .sec:target .chev{transform:rotate(90deg);}
-body.filtering .sec-body{display:block;} body.filtering .sec .chev{transform:rotate(90deg);}
+/* 📱 30-nov-2026: SIN JavaScript (visor del iPhone al abrir desde WhatsApp/Archivos) las secciones van
+   ABIERTAS: el visor no aplica :target y no se podían desplegar. El plegado solo se activa con html.js. */
+.sec .chev{transform:rotate(90deg);} html.js .sec .chev{transform:none;}
+html.js .sec-body{display:none;} html.js .sec.open .sec-body{display:block;} html.js .sec.open .chev{transform:rotate(90deg);}
+#nolink{position:fixed;inset:0;z-index:900;background:rgba(10,30,50,.45);display:flex;align-items:flex-end;justify-content:center;padding:16px;}
+#nolink .nl-box{background:#fff;border-radius:14px;max-width:460px;width:100%;padding:18px 18px 14px;font-family:Arial,Helvetica,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3);}
+#nolink .nl-t{margin:0 0 6px;font-weight:800;font-size:16px;color:var(--navy);} #nolink .nl-s{margin:0 0 10px;font-size:14px;line-height:1.4;color:#37414f;}
+#nolink .nl-u{width:100%;box-sizing:border-box;font-size:13px;padding:8px;border:1px solid #cfd8e0;border-radius:8px;margin-bottom:10px;}
+#nolink .nl-b{display:flex;flex-direction:column;gap:8px;} #nolink button{font-size:15px;padding:11px;border-radius:9px;border:none;background:var(--navy);color:#fff;font-weight:700;}
+#nolink button.nl-x{background:#e9eef2;color:#37414f;} #nolink .nl-ok{margin:8px 0 0;font-size:13px;color:#0f9aa0;text-align:center;min-height:1em;}
+html.js body.filtering .sec-body{display:block;} html.js body.filtering .sec .chev{transform:rotate(90deg);}
 .sec-foot{padding:12px 0 2px;text-align:right;} body.filtering .sec-foot{display:none;}
 article{padding:20px 0;border-bottom:1px solid var(--linea2);} .sec-body article:last-of-type{border-bottom:none;}
 .nonews{margin:6px 0 2px;padding:14px 16px;font-size:14px;font-style:italic;color:var(--suave);background:#f5f7fa;border:1px dashed var(--linea);border-radius:8px;}
@@ -293,10 +302,10 @@ def colorcss():
 def jl(a, t3=False):
     href = jlink(a["doi"], a["title_en"], a["key"]); cls = "j t3j" if t3 else "j"
     # SIN target en el marcado (30/11/2026). El visor de documentos del iPhone (el que
-    # abre un HTML recibido por WhatsApp o desde Archivos) no tiene pestanas y no
-    # ejecuta JavaScript: un enlace con target="_blank" no hace nada al tocarlo. Sin
-    # target, el visor pasa el enlace a Safari. En un navegador de verdad, el SCRIPT
-    # vuelve a poner target="_blank" (mejora progresiva), asi que alli no cambia nada.
+    # abre un HTML recibido por WhatsApp o desde Archivos) no tiene pestanas. En un
+    # navegador de verdad, el SCRIPT vuelve a poner target="_blank". Ojo: ese visor
+    # bloquea toda navegacion; si el enlace no se abre, el SCRIPT ofrece copiarlo
+    # (hoja #nolink) o la version web.
     return '<a class="%s" href="%s">%s</a>' % (cls, href, he(a["journal"]))
 
 def ptype_span(a):
@@ -453,7 +462,7 @@ def build(variant):
     }, ensure_ascii=False) + ';</script>')
     root = ":root{"+VAR["root"]+"}"
     HTML = ('<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">'
-      '<title>%s</title><style>%s\n%s\n%s</style></head><body><div class="wrap">'
+      '<script>document.documentElement.className+=\' js\';</script><title>%s</title><style>%s\n%s\n%s</style></head><body><div class="wrap">'
       '<div class="mast"><h1 class="mast-title">%s</h1><div class="mast-bottom">'
       '<div class="langwrap"><div class="lang"><button data-l="es" class="on">ESP</button><button data-l="en">ENG</button></div>' + abtn("all") + '</div>' +
       '<div class="mast-meta"><span class="periodo" data-es="%s" data-en="%s">%s</span><span class="num">%s</span></div>'
@@ -497,6 +506,35 @@ SCRIPT = """<script>
 (function(){
  // Enlaces a revistas en pestana nueva SOLO cuando hay navegador (ver jl()).
  document.querySelectorAll('a.j').forEach(function(a){ a.setAttribute('target','_blank'); a.setAttribute('rel','noopener'); });
+ /* 📱 30-nov-2026. El visor del iPhone que abre el HTML recibido por WhatsApp SÍ ejecuta
+    JavaScript (los audios suenan) pero BLOQUEA TODA NAVEGACIÓN: ni saltos #s1 ni enlaces
+    externos. Por eso: (a) secciones e índice se abren con clases, sin tocar la URL; (b) si
+    al tocar una revista la página sigue a la vista tras 900 ms, el enlace no se abrió y
+    ofrecemos copiarlo o abrir la versión web, donde todo funciona. */
+ var WEB='__WEBURL__';
+ function hoja(url){
+  var h=document.getElementById('nolink'); if(h) h.remove();
+  h=document.createElement('div'); h.id='nolink';
+  h.innerHTML='<div class="nl-box"><p class="nl-t">Este visor no abre enlaces</p><p class="nl-s">Si lo has abierto desde WhatsApp o Archivos, copia el enlace y pégalo en Safari, o abre la versión web, donde todo funciona.</p><input class="nl-u" readonly><div class="nl-b"><button type="button" data-c="u">Copiar enlace del artículo</button><button type="button" data-c="w">Copiar enlace de la versión web</button><button type="button" data-c="x" class="nl-x">Cerrar</button></div><p class="nl-ok"></p></div>';
+  document.body.appendChild(h);
+  var inp=h.querySelector('.nl-u'); inp.value=url;
+  function copia(txt){
+   inp.value=txt; inp.focus(); inp.select(); try{inp.setSelectionRange(0,txt.length);}catch(e){}
+   var ok=false; try{ok=document.execCommand('copy');}catch(e){}
+   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){},function(){});ok=true;}
+   h.querySelector('.nl-ok').textContent=ok?'Copiado. Pégalo en Safari.':'Mantén pulsado el texto de arriba para copiarlo.';
+  }
+  h.addEventListener('click',function(e){var b=e.target.closest('button');if(!b){if(e.target===h)h.remove();return;}
+   var c=b.getAttribute('data-c'); if(c==='x'){h.remove();return;} copia(c==='w'?WEB:url);});
+ }
+ var nlT=null; function nlNo(){ if(nlT){clearTimeout(nlT);nlT=null;} }
+ window.addEventListener('pagehide',nlNo); window.addEventListener('blur',nlNo);
+ document.addEventListener('visibilitychange',function(){if(document.visibilityState!=='visible')nlNo();});
+ document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a.j'); if(!a||e.defaultPrevented) return;
+  if(e.metaKey||e.ctrlKey||e.shiftKey) return;
+  nlNo(); var u=a.href; nlT=setTimeout(function(){nlT=null; if(document.visibilityState==='visible') hoja(u);},900);
+ });
  function setLang(l){
   document.querySelectorAll('[data-es]').forEach(function(e){var v=e.getAttribute('data-'+l); if(v!==null) e.textContent=v;});
   document.documentElement.setAttribute('lang', l==='en'?'en':'es');
@@ -506,11 +544,18 @@ SCRIPT = """<script>
  var body=document.body, btns=document.querySelectorAll('.filtro');
  function setActive(f){btns.forEach(function(x){x.classList.toggle('on',x.getAttribute('data-f')===f);});}
  function clearFilter(){body.classList.remove('filtering');document.querySelectorAll('article[data-impact]').forEach(function(a){a.style.display='';});document.querySelectorAll('section.sec').forEach(function(s){s.style.display='';});}
- function collapse(){if(location.hash!=='#_')location.hash='_';}
+ var SECS=document.querySelectorAll('section.sec');
+ function abre(sec){SECS.forEach(function(x){x.classList.toggle('open',x===sec);});}
+ function ve(el){if(!el)return; try{el.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){el.scrollIntoView(true);}}
+ function collapse(){abre(null);}
+ (function(){var m=(location.hash||'').match(/^#s(\d+)$/); if(m){var s=document.getElementById('s'+m[1]); if(s){abre(s);setTimeout(function(){ve(s);},60);}}})();
  btns.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');setActive(f);if(f==='all'){clearFilter();collapse();return;}body.classList.add('filtering');document.querySelectorAll('article[data-impact]').forEach(function(a){a.style.display=(a.getAttribute('data-impact')===f)?'':'none';});document.querySelectorAll('section.sec').forEach(function(s){var any=false;s.querySelectorAll('article[data-impact]').forEach(function(a){if(a.style.display!=='none')any=true;});s.style.display=any?'':'none';});});});
- document.querySelectorAll('.indice .ix').forEach(function(a){a.addEventListener('click',function(){clearFilter();setActive('all');});});
- document.querySelectorAll('.sec-head').forEach(function(a){a.addEventListener('click',function(e){if(location.hash===a.getAttribute('href')&&!body.classList.contains('filtering')){e.preventDefault();clearFilter();setActive('all');location.hash='indice';return;}clearFilter();setActive('all');});});
- document.querySelectorAll('.toindex, .backtop').forEach(function(a){a.addEventListener('click',function(){clearFilter();setActive('all');});});
+ function destino(a){var h=a.getAttribute('href')||''; return h.charAt(0)==='#'&&h.length>1?document.getElementById(h.slice(1)):null;}
+ document.querySelectorAll('.indice .ix').forEach(function(a){a.addEventListener('click',function(e){var s=destino(a); if(!s)return; e.preventDefault();clearFilter();setActive('all');abre(s);ve(s);});});
+ document.querySelectorAll('.sec-head, .chevlink').forEach(function(a){a.addEventListener('click',function(e){var s=destino(a); if(!s)return; e.preventDefault();
+   if(s.classList.contains('open')&&!body.classList.contains('filtering')){clearFilter();setActive('all');abre(null);ve(document.getElementById('indice'));return;}
+   clearFilter();setActive('all');abre(s);ve(s);});});
+ document.querySelectorAll('.toindex, .backtop').forEach(function(a){a.addEventListener('click',function(e){var d=destino(a); e.preventDefault();clearFilter();setActive('all'); if(d)ve(d); else window.scrollTo(0,0);});});
 
  /* ================= AUDIO (Web Speech API) — mejora progresiva ================= */
  (function(){
@@ -1038,6 +1083,7 @@ for cfg in CONFIGS:
     os.makedirs(LOCALBASE+"/"+cfg["local"], exist_ok=True)
     for variant in ("briefing","ciencia"):
         h = build(variant); fn = VARIANTS[variant]["fname"]
+        h = h.replace("__WEBURL__", "https://domingomarzal.github.io/briefing-cardiovascular/%s/%s.html" % (cfg["n"], fn))
         io.open(BASE+"/"+cfg["n"]+"/"+fn+".html","w",encoding="utf-8").write(h)
         if variant=="briefing":
             io.open(LOCALBASE+"/"+cfg["local"]+"/"+cfg["local"]+".html","w",encoding="utf-8").write(h)

@@ -44,9 +44,22 @@ def process(path):
     # Quitar target="_blank" de enlaces que ya existieran de una pasada anterior.
     t=t.replace('class="artlink" href="', 'class="artlink" href="')
     t=re.sub(r'(<a class="artlink" href="[^"]*") target="_blank" rel="noopener"', r'\1', t)
+    t=re.sub(r'<script data-artlink-js>.*?</script>', '', t, flags=re.S)
     if 'data-artlink-js' not in t:
-        js=('<script data-artlink-js>document.querySelectorAll("a.artlink").forEach(function(a){'
-            'a.setAttribute("target","_blank");a.setAttribute("rel","noopener");});</script>')
+        # 📱 El visor del iPhone (WhatsApp/Archivos) ejecuta JS pero bloquea la navegación:
+        # si tras 900 ms la página sigue a la vista, el enlace no se abrió y se ofrece copiarlo.
+        js=('<script data-artlink-js>(function(){document.querySelectorAll("a.artlink").forEach(function(a){'
+            'a.setAttribute("target","_blank");a.setAttribute("rel","noopener");});'
+            'var T=null;function no(){if(T){clearTimeout(T);T=null;}}'
+            'window.addEventListener("pagehide",no);window.addEventListener("blur",no);'
+            'document.addEventListener("visibilitychange",function(){if(document.visibilityState!=="visible")no();});'
+            'document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.artlink");if(!a||e.metaKey||e.ctrlKey)return;no();var u=a.href;'
+            'T=setTimeout(function(){T=null;if(document.visibilityState!=="visible")return;var o=document.getElementById("nolink");if(o)o.remove();'
+            'var d=document.createElement("div");d.id="nolink";d.setAttribute("style","position:fixed;inset:0;z-index:900;background:rgba(10,30,50,.45);display:flex;align-items:flex-end;justify-content:center;padding:16px");'
+            'd.innerHTML=\'<div style="background:#fff;border-radius:14px;max-width:460px;width:100%;padding:18px;font-family:Arial,sans-serif"><p style="margin:0 0 6px;font-weight:800;font-size:16px">Este visor no abre enlaces</p><p style="margin:0 0 10px;font-size:14px;color:#37414f">Copia el enlace y pégalo en Safari.</p><input readonly style="width:100%;box-sizing:border-box;font-size:13px;padding:8px;margin-bottom:10px"><button type="button" style="width:100%;font-size:15px;padding:11px;border:none;border-radius:9px;background:#0a3d62;color:#fff;font-weight:700;margin-bottom:8px">Copiar enlace</button><button type="button" style="width:100%;font-size:15px;padding:11px;border:none;border-radius:9px;background:#e9eef2">Cerrar</button></div>\';'
+            'document.body.appendChild(d);var i=d.querySelector("input"),b=d.querySelectorAll("button");i.value=u;'
+            'b[0].onclick=function(){i.focus();i.select();try{i.setSelectionRange(0,u.length);document.execCommand("copy");}catch(x){}if(navigator.clipboard)navigator.clipboard.writeText(u).catch(function(){});b[0].textContent="Copiado";};'
+            'b[1].onclick=function(){d.remove();};},900);});})();</script>')
         k=t.rfind('</body>')
         t=(t[:k]+js+t[k:]) if k>=0 else (t+js)
     io.open(path,"w",encoding="utf-8").write(t)

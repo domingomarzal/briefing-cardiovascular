@@ -609,17 +609,23 @@ lo decidió»: hay que ABRIR EL CORPUS y enseñarle los candidatos uno por uno. 
     `update_draft` (no `create_draft` + `delete_draft`: así no hay duplicados ni
     borrados) y a comprobarlo con `list_drafts` en vista completa.
 
-📱 ENLACES QUE SE TOCAN EN EL iPHONE: NUNCA target="_blank" EN EL MARCADO (30/11/2026).
-Todo el mundo recibe el número por WhatsApp y lo abre en el iPhone. WhatsApp (y la app
-Archivos) lo muestran en el VISOR DE DOCUMENTOS de iOS, que no tiene pestañas ni ejecuta
-JavaScript: al tocar un enlace con target="_blank" NO PASABA NADA. En Safari, con la web,
-sí funcionaba, y por eso parecía que «unas veces sí y otras no».
+📱 EL VISOR DEL iPHONE (WhatsApp / Archivos) BLOQUEA TODA NAVEGACIÓN (30/11/2026).
+Todo el mundo recibe el número por WhatsApp y lo abre en el iPhone, en el visor de
+documentos de iOS. Comprobado por el usuario ese día: los AUDIOS suenan y los pop-ups de
+los títulos se abren (luego SÍ ejecuta JavaScript y SÍ responde a label/checkbox), pero
+NO se despliegan las secciones (eran saltos #s1 + CSS :target) y NO se abren los enlaces
+a revistas. Es decir: el visor bloquea cualquier navegación, interna o externa. En la web
+(GitHub Pages, abierta en Safari) todo funciona.
  ARREGLO (en el generador, aplica a todos los números desde el N25):
-  · `gen_bilingue.py`, `jl()`: los enlaces de revista van SIN target.
-  · `add_audit_links.py`: los del documento de artículos revisados, igual.
-  · Un script (mejora progresiva) les pone target="_blank" SOLO si hay navegador.
- NO reintroduzcas target="_blank" en el HTML estático, ni aquí ni en ningún otro
- entregable que vaya a abrirse en el iPhone.
+  · Secciones e índice: se abren con una clase `.open` por JS, SIN tocar la URL
+    (`gen_bilingue.py`, SCRIPT: abre()/ve()). Sin JS, las secciones salen ABIERTAS
+    (el plegado solo existe con html.js). NUNCA vuelvas a :target ni a location.hash.
+  · Enlaces a revistas sin target en el marcado; el SCRIPT lo pone en navegador.
+  · Si tras tocar una revista la página sigue a la vista 900 ms, el enlace no se abrió:
+    sale la hoja «Este visor no abre enlaces» con «Copiar enlace del artículo» y
+    «Copiar enlace de la versión web» (__WEBURL__ se sustituye al generar).
+  · `add_audit_links.py`: lo mismo para el documento de artículos revisados.
+ Recomendación al usuario: por WhatsApp, mejor el ENLACE web que el fichero.
 
 PASO 12b — COORDINACIÓN DE LA CADENA COMPLETA (regla dura del usuario, 23/11/2026:
 «cada lunes tiene que ocurrir todo, como ocurría hasta ahora»). La cadena tiene
