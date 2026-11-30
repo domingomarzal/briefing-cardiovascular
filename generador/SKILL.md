@@ -492,6 +492,27 @@ había vuelto a desaparecer, sin que nadie lo tocara; (5) lo rehíce otra vez.
     delante un borrador que no era su objetivo.
   · La segunda pasada de la tarea (14:00) existe también para esto: vuelve a mirar.
 
+📡 EL MAC DESPIERTA ANTES QUE SU WI-FI. FALLO REAL DEL 30/11/2026 (N25).
+La nube publicó el N25 a tiempo y dejó su borrador. El usuario abrió el Mac, vio el
+borrador en Gmail y NO vio ni la carpeta `Briefing Cardiovascular_N25/`, ni el
+Cardio al día en UICAR, ni la copia del Escritorio. Causa: el agente arrancó a las
+08:37, cuando el Wi-Fi todavía no estaba levantado, y el `git pull` murió con
+«Could not resolve host: github.com». El número existía en GitHub pero NO en el
+repo local, así que no había nada que colocar y el log dijo «sin novedades» — que
+parece normalidad y no lo era. Hasta la pasada siguiente (15 min) no se arreglaba.
+ LO QUE SE ARREGLÓ (no lo revierta):
+  · `sync.py` → `reintenta_sin_red()`: si el pull falla por red/DNS, espera DENTRO
+    de la misma pasada (8 intentos × 20 s ≈ 2,5 min) y reintenta. Si el error pasa
+    a ser otro, lo cede a `recupera_pull()`.
+  · El `plist` añade `WatchPaths` sobre `/etc/resolv.conf`: el agente se dispara
+    también en cuanto la red cambia, que es justo el instante en que el Wi-Fi sube.
+  · El log ya NO escribe «git pull: ok» justo después de avisar de que el pull
+    falló (pasaba porque `out` venía vacío, y despistaba al diagnosticar).
+ ⚠️ AL DIAGNOSTICAR UN LUNES «NO HA SALIDO NADA»: mira SIEMPRE si el número está en
+ `origin/main` antes de pensar que la nube falló. `git -C <repo> fetch && git log
+ --oneline -3 origin/main`. Que no esté en local NO significa que no se generara.
+ El arreglo manual es `git pull --ff-only` + ejecutar `sync.py`: 20 segundos.
+
 PASO 12b — COORDINACIÓN DE LA CADENA COMPLETA (regla dura del usuario, 23/11/2026:
 «cada lunes tiene que ocurrir todo, como ocurría hasta ahora»). La cadena tiene
 CUATRO eslabones y cada uno es independiente de los demás, a propósito:

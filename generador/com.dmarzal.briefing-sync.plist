@@ -13,6 +13,14 @@
 	<true/>
 	<key>StartInterval</key>
 	<integer>900</integer>
+	<!-- Dispara tambien cuando la red cambia (el Wi-Fi reescribe resolv.conf al
+	     levantarse). El 30/11/2026 el Mac desperto sin red, el pull fallo y el
+	     numero no llego hasta la pasada siguiente. sync.py es idempotente, asi que
+	     disparar de mas no cuesta nada: si no hay nada que hacer, dice "sin novedades". -->
+	<key>WatchPaths</key>
+	<array>
+		<string>/etc/resolv.conf</string>
+	</array>
 	<key>StandardOutPath</key>
 	<string>/Users/dmarzal/Library/Logs/briefing-sync-agent.log</string>
 	<key>StandardErrorPath</key>

@@ -14,7 +14,7 @@ hace git pull y coloca los ficheros donde el usuario los espera:
 Es idempotente: solo copia lo que falta o ha cambiado. No borra nada del Escritorio (el usuario
 lo gestiona a mano) y nunca escribe en el repo.
 """
-import os, re, shutil, subprocess, sys, datetime, filecmp
+import os, re, shutil, subprocess, sys, time, datetime, filecmp
 
 HOME = os.path.expanduser("~")
 PROJ = os.path.join(HOME, "Documents/Claude/Briefing Cardiovascular")
@@ -42,6 +42,39 @@ def copy_if_new(src, dst):
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     shutil.copy2(src, dst)
     return True
+
+SIN_RED = ("could not resolve host", "could not resolve proxy", "failed to connect",
+           "connection timed out", "network is unreachable", "operation timed out",
+           "temporary failure in name resolution", "could not read from remote repository")
+
+
+def reintenta_sin_red(rc, out, err, intentos=8, espera=20):
+    """Espera a que haya red DENTRO de esta misma pasada y reintenta el pull.
+
+    Paso el 30/11/2026: el Mac desperto a las 08:37 con el Wi-Fi sin levantar, el
+    pull murio con 'Could not resolve host: github.com' y, como el agente solo
+    vuelve cada 15 minutos, el usuario abrio el Mac y NO encontro su numero: el N25
+    estaba publicado en GitHub desde las 08:30 pero el repo local no lo tenia.
+    Esperar aqui (hasta ~2,5 min) convierte ese agujero en unos segundos.
+    """
+    def es_red(t):
+        t = (t or "").lower()
+        return any(p in t for p in SIN_RED)
+
+    if not es_red((err or "") + (out or "")):
+        return rc, out, err
+    for i in range(1, intentos + 1):
+        log(f"  aun sin red; reintento {i}/{intentos} del pull dentro de {espera}s")
+        time.sleep(espera)
+        rc, out, err = run(["git", "pull", "--ff-only"], cwd=REPO)
+        if rc == 0:
+            log("  ya hay red: pull hecho")
+            return rc, out, err
+        if not es_red((err or "") + (out or "")):
+            return rc, out, err          # falla por otra cosa: lo trata recupera_pull
+    log("  NO hubo red en toda la espera")
+    return rc, out, err
+
 
 def recupera_pull(rc, out, err):
     """Intenta desbloquear un `git pull` que choca con ficheros sin seguimiento.
@@ -79,6 +112,8 @@ def main():
 
     rc, out, err = run(["git", "pull", "--ff-only"], cwd=REPO)
     if rc != 0:
+        rc, out, err = reintenta_sin_red(rc, out, err)
+    if rc != 0:
         rc, out, err = recupera_pull(rc, out, err)
     if rc != 0:
         # NO abortar. Un pull fallido (sin red, ficheros sin seguimiento que
@@ -87,7 +122,7 @@ def main():
         # ficheros pese a tener el numero en local. Se avisa y se sigue.
         log(f"AVISO: git pull fallo (rc={rc}): {(err or out).splitlines()[-1] if (err or out) else '?'}")
         log("  -> se continua con lo que ya hay en el repo local")
-    if "Already up to date" not in out and "Ya está actualizado" not in out:
+    elif "Already up to date" not in out and "Ya está actualizado" not in out:
         log(f"git pull: {out.splitlines()[-1] if out else 'ok'}")
 
     nums = sorted(int(m.group(1)) for d in os.listdir(REPO)
