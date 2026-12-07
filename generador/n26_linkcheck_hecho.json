@@ -36,5 +36,32 @@
   },
   "enlaces_nuevos": "5/5 abren en Chrome (a37, a38, a39, a40, a41); verifica_enlaces 40/40",
   "descartado_por_duplicado": "Aortic stenosis in FH meta-analysis: ya publicado en N24"
+ },
+ "ampliacion_7dic_oxford": {
+  "fecha": "2026-12-07",
+  "metodo": "Oxford Academic leído en el Chrome del usuario (extensión Claude in Chrome) tras un clic del usuario en el captcha; PDF de acceso abierto leído dentro del navegador",
+  "anadidos": {
+   "a42": "10.1093/europace/euag352",
+   "a43": "10.1093/ehjci/jeag340",
+   "a44": "10.1093/eurheartj/ehag746"
+  },
+  "retirado": {
+   "a36": "Heart Rhythm, PFA fatal adverse events (5,07) superado por a42 (5,27)"
+  },
+  "enlaces": "los 3 doi.org resuelven a la página del artículo en academic.oup.com (comprobado en Chrome); Crossref 42/42",
+  "no_incluidos": {
+   "ehag833": "TAVI Francia, EHJ: de pago, solo introducción y métodos visibles",
+   "xuag357": "ATTR-CM vida real, EJHF: de pago (solo PDF del manuscrito)",
+   "zwag599": "Lp(a) repetida, EJPC: de pago (solo PDF); ya estaba en el corpus del N25",
+   "zwag606": "depresión e inflamación en ERC, EJPC: de pago",
+   "xuag356": "calidad de vida en win ratio TOPCAT, EJHF: de pago",
+   "jeag296": "editorial; el estudio que comenta (Meucci, jeag258) ya es a17",
+   "euag338": "línea mitral anterior con PFA: 4,55, no supera al 5.º de Arritmias",
+   "euag334": "FARAPOINT, serie de 14 casos: puntuación baja",
+   "euag351": "NDAT V6–V8 en TRC, 45 pacientes, metodológico: puntuación baja",
+   "ehag975": "réplica en Discussion Forum: excluida por tipo",
+   "jamacardio.2026.4910": "DANFLU-2, JAMA Cardiol: comentario de pago, solo el primer párrafo visible"
+  },
+  "total": 42
  }
 }
