@@ -541,6 +541,23 @@ La doble pasada es el seguro por si una sesión muere al arrancar, como pasó.
        d. Si el texto completo es de pago o la web pide captcha / reto de Cloudflare
           que no pasa solo, NO se salta: se anota en el resumen con título y enlace
           para que el usuario decida (puede pasar el PDF).
+          ⛔ OXFORD ACADEMIC (EHJ, Europace, EJHF, EJPC, EHJCI…) — causa del agujero del
+          N26: Oxford manda a PubMed los «advance articles» SIN abstract (llega días
+          después), Crossref y OpenAlex tampoco lo tienen, y la web exige un captcha
+          («Validate User»). En el N26 eso dejó fuera 13 artículos de una semana.
+          Claude NO marca captchas (regla fija, aunque el usuario dé permiso). Por eso:
+            1. Los de Oxford sin abstract NUNCA se descartan: van a la lista
+               «pendientes de lectura» del resumen del lunes, con título, sección
+               probable y enlace.
+            2. El Mac los abre en el Chrome del usuario con la extensión Claude in
+               Chrome (`mcp__claude-in-chrome__*`, conectada desde el 7/12/2026), en
+               una sola pestaña, y PIDE AL USUARIO UN ÚNICO CLIC en el captcha. Ese
+               clic deja pasar al resto de Oxford: se leen todos seguidos, sin
+               recargar, con `get_page_text` / `javascript_tool`.
+            3. RESCATE la semana siguiente: antes del cribado se vuelven a pedir a
+               PubMed los PMIDs de la lista de pendientes del número anterior que
+               sigan sin leer. Si ya tienen abstract, entran al cribado del número
+               nuevo como candidatos (con su fecha real indicada).
        e. Tras añadir: `gen_bilingue.py n<n>`, `gen_audit_N<n>.py`, enlaces nuevos al
           paso 2 (Crossref + Chrome), `sync.py`, commit y push; borrador de Gmail con
           `update_draft` solo si cambian el Destacado o el Top 3.
