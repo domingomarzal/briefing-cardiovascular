@@ -1,0 +1,207 @@
+{
+ "numero": 26,
+ "generado": "2026-12-07",
+ "motivo": "nube",
+ "explicacion": "PASO 7b. La revision enlace a enlace exige un navegador REAL: curl y Chrome headless reciben el muro de Cloudflare identico para un enlace bueno y para uno roto, y Crossref solo confirma que el DOI existe, no que la pagina aterrice en el articulo. Ademas, la red de este entorno solo alcanza api.crossref.org, eutils.ncbi.nlm.nih.gov y domingomarzal.github.io, asi que jacc.org, sciencedirect.com, ahajournals.org, heartrhythmjournal.com, pcronline.com y doi.org ni siquiera resuelven por DNS. LO QUE SI SE EJECUTO AQUI: (1) verifica_enlaces.py 26 -> los 36 enlaces superan la comprobacion de Crossref (DOI registrado, titulo que casa y, en los de PII, PII que corresponde al DOI); (2) check_links.py n26 -> 4 avisos de 'DOI NO REGISTRADO' (a3, a6, a10, a19) que se comprobaron UNO A UNO contra api.crossref.org/works/<doi>: los cuatro devuelven HTTP 200 con el titulo correcto, es decir son los falsos positivos por rate-limiting que describe la SKILL. Por tanto NO hizo falta ningun linkfix (n26_linkfix.json = {}). PENDIENTE PARA EL MAC: abrir los 36 enlaces de 4 en 4 en el Chrome real (python3 generador/revisar_enlaces.py 26), anotar los que den <title> 'Page Not Found' ('Just a moment...' NO es fallo: reabrir y releer) y redirigirlos con python3 generador/enlaces_directos.py 26 --pii <clave> <clave> ..., despues regenerar con python3 generador/gen_bilingue.py n26 y python3 generador/gen_audit_N26.py, ejecutar sync.py, republicar y escribir n26_linkcheck_hecho.json. Si cambia algun enlace del Destacado (a32) o del Top 3 (a1, a11, a33), actualizar el borrador de Gmail con update_draft. Subconjunto de MAYOR riesgo historico (familia JACC y Elsevier, donde han aparecido todos los rotos de N7 a N25): a3, a4, a7, a10, a11, a16, a23, a24, a25, a26, a28, a29, a31, a36. Aun asi la regla dura del usuario (14/09/2026) es revisar TODOS los enlaces, uno por uno: no hay atajo fiable (en N14 a37 abria y a39 no, con DOI consecutivos del mismo fasciculo).",
+ "verifica_enlaces_crossref": "36/36 OK",
+ "linkfix_aplicados": {},
+ "total": 36,
+ "riesgo_alto": [
+  "a3",
+  "a4",
+  "a7",
+  "a10",
+  "a11",
+  "a16",
+  "a23",
+  "a24",
+  "a25",
+  "a26",
+  "a28",
+  "a29",
+  "a31",
+  "a36"
+ ],
+ "pendientes": [
+  {
+   "key": "a1",
+   "journal": "Circulation",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001494"
+  },
+  {
+   "key": "a2",
+   "journal": "Ann Intern Med",
+   "url": "https://doi.org/10.7326/ANNALS-26-01509"
+  },
+  {
+   "key": "a3",
+   "journal": "JACC Adv",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103538"
+  },
+  {
+   "key": "a4",
+   "journal": "JACC Adv",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103571"
+  },
+  {
+   "key": "a5",
+   "journal": "Eur J Prev Cardiol",
+   "url": "https://doi.org/10.1093/eurjpc/zwag607"
+  },
+  {
+   "key": "a6",
+   "journal": "Eur J Heart Fail",
+   "url": "https://doi.org/10.1093/ejhf/xuag256"
+  },
+  {
+   "key": "a7",
+   "journal": "JACC Cardiovasc Imaging",
+   "url": "https://www.jacc.org/doi/10.1016/j.jcmg.2026.10.017"
+  },
+  {
+   "key": "a8",
+   "journal": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag989"
+  },
+  {
+   "key": "a9",
+   "journal": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag891"
+  },
+  {
+   "key": "a10",
+   "journal": "JACC Adv",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103585"
+  },
+  {
+   "key": "a11",
+   "journal": "J Am Coll Cardiol",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.09.003"
+  },
+  {
+   "key": "a12",
+   "journal": "Eur J Heart Fail",
+   "url": "https://doi.org/10.1093/ejhf/xuag321"
+  },
+  {
+   "key": "a13",
+   "journal": "Eur J Heart Fail",
+   "url": "https://doi.org/10.1093/ejhf/xuag355"
+  },
+  {
+   "key": "a14",
+   "journal": "Circ Heart Fail",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCHEARTFAILURE.126.014729"
+  },
+  {
+   "key": "a15",
+   "journal": "Circulation",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.126.081089"
+  },
+  {
+   "key": "a16",
+   "journal": "JACC Clin Electrophysiol",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacep.2026.10.023"
+  },
+  {
+   "key": "a17",
+   "journal": "Eur Heart J Cardiovasc Imaging",
+   "url": "https://doi.org/10.1093/ehjci/jeag258"
+  },
+  {
+   "key": "a18",
+   "journal": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag870"
+  },
+  {
+   "key": "a19",
+   "journal": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag953"
+  },
+  {
+   "key": "a20",
+   "journal": "Europace",
+   "url": "https://doi.org/10.1093/europace/euag339"
+  },
+  {
+   "key": "a21",
+   "journal": "JAMA Cardiol",
+   "url": "https://doi.org/10.1001/jamacardio.2026.5399"
+  },
+  {
+   "key": "a22",
+   "journal": "Circ Cardiovasc Interv",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.126.017185"
+  },
+  {
+   "key": "a23",
+   "journal": "JACC Cardiovasc Imaging",
+   "url": "https://www.jacc.org/doi/10.1016/j.jcmg.2026.09.018"
+  },
+  {
+   "key": "a24",
+   "journal": "Atherosclerosis",
+   "url": "https://www.atherosclerosis-journal.com/article/S0021-9150(26)01342-0/fulltext"
+  },
+  {
+   "key": "a25",
+   "journal": "JACC Adv",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103577"
+  },
+  {
+   "key": "a26",
+   "journal": "JACC Adv",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103579"
+  },
+  {
+   "key": "a27",
+   "journal": "Eur Heart J Cardiovasc Imaging",
+   "url": "https://doi.org/10.1093/ehjci/jeag337"
+  },
+  {
+   "key": "a28",
+   "journal": "JACC Cardiovasc Imaging",
+   "url": "https://www.jacc.org/doi/10.1016/j.jcmg.2026.09.020"
+  },
+  {
+   "key": "a29",
+   "journal": "JACC Cardiovasc Interv",
+   "url": "https://www.jacc.org/doi/10.1016/j.jcin.2026.09.029"
+  },
+  {
+   "key": "a30",
+   "journal": "Circ Cardiovasc Interv",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.126.017309"
+  },
+  {
+   "key": "a31",
+   "journal": "EuroIntervention",
+   "url": "https://eurointervention.pcronline.com/doi/10.4244/EIJ-D-26-00702"
+  },
+  {
+   "key": "a32",
+   "journal": "BMJ",
+   "url": "https://doi.org/10.1136/bmj-2026-091648"
+  },
+  {
+   "key": "a33",
+   "journal": "Europace",
+   "url": "https://doi.org/10.1093/europace/euag346"
+  },
+  {
+   "key": "a34",
+   "journal": "Europace",
+   "url": "https://doi.org/10.1093/europace/euag316"
+  },
+  {
+   "key": "a35",
+   "journal": "Europace",
+   "url": "https://doi.org/10.1093/europace/euag332"
+  },
+  {
+   "key": "a36",
+   "journal": "Heart Rhythm",
+   "url": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03031-6/fulltext"
+  }
+ ]
+}
