@@ -554,6 +554,16 @@ La doble pasada es el seguro por si una sesión muere al arrancar, como pasó.
                una sola pestaña, y PIDE AL USUARIO UN ÚNICO CLIC en el captcha. Ese
                clic deja pasar al resto de Oxford: se leen todos seguidos, sin
                recargar, con `get_page_text` / `javascript_tool`.
+               Si el texto completo es de pago pero hay ilustración central (graphical
+               abstract), se puede leer como imagen (captura en Chrome) y la ficha se hace
+               de ella, diciéndolo (así entró el editorial de Kunadian en el N26).
+               Los manuscritos aceptados que Oxford publica SOLO en PDF (Europace, EHJCI…)
+               se leen DENTRO de Chrome, sin descargar, con `generador/leer_pdf_navegador.js`.
+               Si el editorial comenta un estudio original, buscar el estudio y cruzarlo
+               por DOI con todos los números (en el N26 el de Meucci ya era a17 y el de
+               Larsen ya había salido en el N10).
+            2bis. ANTES de decir que la extensión de Chrome no está, reintentar
+               `tabs_context_mcp` (el 7/12 dio «no conectada» y minutos después funcionaba).
             3. RESCATE la semana siguiente: antes del cribado se vuelven a pedir a
                PubMed los PMIDs de la lista de pendientes del número anterior que
                sigan sin leer. Si ya tienen abstract, entran al cribado del número
