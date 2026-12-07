@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico de voz 2 · iPhone</title>
+<style>
+body{font:17px -apple-system,system-ui,sans-serif;margin:0;padding:16px;background:#f4f6f9;color:#16202e}
+h1{font-size:21px;margin:0 0 6px} h2{font-size:17px;margin:18px 0 4px} p{margin:6px 0 12px;line-height:1.4}
+.r{display:flex;align-items:center;gap:10px;margin:8px 0}
+.r button{flex:0 0 auto;min-width:56px;padding:12px;font:700 17px -apple-system,system-ui,sans-serif;border:0;border-radius:10px;background:#1f4e8c;color:#fff}
+.r .t{flex:1;font-size:15px;line-height:1.3} .r .s{display:block;font-size:13px;color:#5a6676}
+.ok{color:#2e7d4f!important;font-weight:700} .ko{color:#b3123a!important;font-weight:700}
+#info{background:#fff;border:1px solid #d5dbe4;border-radius:10px;padding:10px;font:13px ui-monospace,Menlo,monospace;white-space:pre-wrap}
+</style></head><body>
+<h1>Diagnóstico de voz 2</h1>
+<p>En <b>Safari</b>. Toca los botones <b>de uno en uno</b> y dime <b>qué letras suenan</b>. Al lado de cada botón aparecerá qué ha pasado; una captura de pantalla también me sirve.</p>
+<div id="info">Cargando…</div>
+<h2>Sin elegir voz</h2>
+<div id="base"></div>
+<h2>Voces en español de este iPhone</h2>
+<div id="voces"><p>Esperando a que el iPhone cargue sus voces…</p></div>
+<script>
+(function(){
+  var SS=window.speechSynthesis, info=document.getElementById('info');
+  var ua=navigator.userAgent;
+  function linea(t){ info.textContent+= '\n'+t; }
+  info.textContent=(/CriOS/.test(ua)?'Chrome iOS':(/Safari\//.test(ua)?'Safari':'visor'))+' · iOS '+((ua.match(/OS (\d+_\d+)/)||[])[1]||'?')+' · voz web: '+(SS?'sí':'NO');
+  if(!SS) return;
+  var letras='ABCDEFGHIJKLMNOPQRSTUVWXYZ', li=0;
+  function fila(cont, titulo, sub, conf){
+    var L=letras[li++]||('#'+li), r=document.createElement('div'); r.className='r';
+    r.innerHTML='<button type="button">'+L+'</button><div class="t">'+titulo+(sub?'<span class="s">'+sub+'</span>':'')+'<span class="s res"></span></div>';
+    var res=r.querySelector('.res');
+    r.querySelector('button').onclick=function(){
+      res.className='s res'; res.textContent='enviando…';
+      var u=new SpeechSynthesisUtterance(conf.texto||('Prueba '+L+'. Esto es Cardio al día.'));
+      if(conf.lang) u.lang=conf.lang; if(conf.voice) u.voice=conf.voice; u.rate=conf.rate||1;
+      var empezo=false, t0=Date.now();
+      u.onstart=function(){ empezo=true; res.className='s res ok'; res.textContent='empezó a hablar ('+(Date.now()-t0)+' ms)'; };
+      u.onend=function(){ res.textContent+=' · terminó'; };
+      u.onerror=function(e){ res.className='s res ko'; res.textContent='error: '+(e.error||'?'); };
+      try{ if(SS.speaking||SS.pending) SS.cancel(); SS.speak(u); }catch(e){ res.className='s res ko'; res.textContent='excepción: '+e.message; }
+      setTimeout(function(){ if(!empezo && res.textContent==='enviando…'){ res.className='s res ko'; res.textContent='no hizo nada (hablando='+SS.speaking+', pendiente='+SS.pending+', pausa='+SS.paused+')'; } },3000);
+    };
+    cont.appendChild(r);
+  }
+  var base=document.getElementById('base');
+  fila(base,'Sin voz ni idioma','lo que el iPhone tenga por defecto',{});
+  fila(base,'Idioma español, sin voz concreta','lang = es-ES',{lang:'es-ES'});
+  fila(base,'Idioma inglés, sin voz concreta','lang = en-US',{lang:'en-US',texto:'Test. This is Cardio al día.'});
+  fila(base,'Español, velocidad del Briefing','lang = es-ES · ritmo 0,94',{lang:'es-ES',rate:0.94});
+  var hechas=false;
+  function montaVoces(){
+    var vs=SS.getVoices()||[]; if(!vs.length) return;
+    var es=vs.filter(function(v){return /^es/i.test(v.lang)});
+    linea('voces totales: '+vs.length+' · en español: '+es.length+' · predeterminada: '+((vs.filter(function(v){return v.default})[0]||{}).name||'—'));
+    if(hechas) return; hechas=true;
+    var c=document.getElementById('voces'); c.innerHTML='';
+    if(!es.length){ c.innerHTML='<p class="ko">Este iPhone no ofrece ninguna voz en español a las webs.</p>'; return; }
+    es.slice(0,14).forEach(function(v){ fila(c, v.name, v.lang+(v.localService?' · local':' · en red')+(v.default?' · predeterminada':''), {lang:v.lang, voice:v}); });
+  }
+  montaVoces(); setTimeout(montaVoces,800); setTimeout(montaVoces,2000);
+  if(SS.addEventListener) SS.addEventListener('voiceschanged',montaVoces);
+})();
+</script>
+</body></html>
