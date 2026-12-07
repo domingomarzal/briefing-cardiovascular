@@ -8,7 +8,7 @@ Numeración: la semana 8-14 jun 2026 = N1; cada semana +1. N0 fue la prueba (3-1
 Pasos:
 1. `python3 generador/fetch_pubmed.py` → genera `corpus.json` (PubMed E-utilities, 25 revistas, semana anterior).
    (Requiere que la red permita eutils.ncbi.nlm.nih.gov.)
-2. CRIBADO: descarta sin abstract y tipos no elegibles (editorial, carta, comentario, corrección, caso,
+2. CRIBADO (⛔ desde el 7/12/2026 la falta de abstract YA NO descarta: si el artículo se puede leer en la web de la revista y es relevante, entra con ficha hecha del texto completo; cartas de investigación y reportes breves con datos originales son elegibles; lo hace el Mac, ver SKILL «paso 2b». Una sección con 0–1 artículos obliga a revisar a fondo antes de dejarla vacía). Descarta tipos no elegibles (editorial, carta, comentario, corrección, caso,
    noticia, reporte breve, ciencia básica/animal/in vitro). Los criterios completos están en `metodologia.html`.
 3. CLASIFICA cada elegible en una de las 10 secciones (reglas en metodologia.html) y PUNTÚA los 6 ejes
    (REL 20 · CAMBIO 25 · EVID 20 · EFECTO 15 · REP 12 · FI 8) con las 3 anulaciones. Descarta lo no cardiovascular.

@@ -85,6 +85,14 @@ PASO 1b — RED DE SEGURIDAD POR CROSSREF PARA NEJM, LANCET Y EUROINTERVENTION (
     · La propia página declara el TIPO en un rótulo de cabecera («CONSENSUS DOCUMENT», «ORIGINAL RESEARCH», «EDITORIAL»): úsalo para cribar — los editoriales que acompañan a cada original se descartan por tipo, como en NEJM.
   NOTA sobre `check_links.py`: sus avisos de «DOI NO REGISTRADO» al validar el número entero son **falsos positivos por rate-limiting de Crossref** — señalan un artículo distinto en cada pasada. Antes de tocar nada, comprueba ese DOI SUELTO (`curl` a `api.crossref.org/works/<doi>`): si da HTTP 200, el enlace es bueno y no hay que hacer linkfix.
 
+⛔⛔ REGLA QUE PREVALECE SOBRE LO QUE SIGUE (usuario, 7/12/2026): «si un artículo no tiene
+abstract pero tú puedes leerlo y puedes hacer un resumen, tiene que entrar». La falta de
+abstract en PubMed YA NO descarta, y las CARTAS DE INVESTIGACIÓN y los REPORTES BREVES con
+datos originales YA SON ELEGIBLES. Siguen fuera: erratas, réplicas/correspondencia,
+noticias, perfiles/homenajes y casos clínicos aislados; los editoriales solo entran si son
+una revisión de fondo de un tema clínico y se pueden leer enteros. Como la nube no llega a
+las webs de las revistas, deja la lista de estos candidatos en `n<n>_sin_abstract.json` y el
+MAC los lee y los añade (lista supervisora, paso 2b). Fichas SIEMPRE fieles al texto leído.
 PASO 2 — FILTRADO POR TIPO Y REGLA DEL ABSTRACT (regla dura del usuario, 12/06/2026). SOLO son ELEGIBLES: ensayos clínicos, metaanálisis, revisiones sistemáticas y narrativas, investigación original, registros y estudios de cohorte/observacionales/diagnósticos, y guías/documentos de consenso o posición (incl. Scientific Statement). DESCARTA SIEMPRE por tipo: editoriales, CARTAS DE INVESTIGACIÓN (research letters), comentarios/respuestas, PUNTOS DE VISTA (viewpoint), correcciones/erratas, perfiles, imágenes clínicas, casos aislados, REPORTES BREVES y ciencia básica sin traslación. REGLA DEL ABSTRACT: si un artículo que por relevancia debería entrar NO tiene abstract en PubMed, se DESCARTA (la ausencia de abstract = no es un artículo de peso para el briefing; NO se rellenan fichas sin fuente). Verifica el tipo con article_types de get_article_metadata.
   ⛔ EXCEPCIÓN CRÍTICA A LA REGLA DEL ABSTRACT — DOCUMENTOS DE INCLUSIÓN OBLIGATORIA (regla dura del usuario, 31/08/2026; nació porque en la semana del congreso ESC 2026 las «2026 ESC Guidelines for the management of heart failure», las de enfermedad renal crónica, las de rehabilitación cardiaca y la «Fifth Universal Definition of Myocardial Infarction» figuraban en PubMed SIN abstract y la regla anterior las habría DESCARTADO — habría sido un fallo editorial gravísimo): los documentos de INCLUSIÓN OBLIGATORIA (ver PASO 2 «INCLUSIÓN OBLIGATORIA») NUNCA se descartan por falta de abstract. Las guías, consensos y statements muchas veces se indexan sin abstract por su formato. En ese caso NO inventes NADA: obtén el contenido de la FUENTE REAL con WebFetch/WebSearch sobre el DOI (o la web de la sociedad) y redacta la ficha con lo que diga el documento — mensajes clave, recomendaciones nuevas y cambios frente a la versión anterior —, citando siempre el enlace. Si tras intentarlo NO logras contenido verificable, incluye igualmente el documento con una ficha mínima y honesta (título exacto, revista/sociedad, tipo y enlace) indicando que el detalle debe consultarse en el documento original; JAMÁS rellenes con contenido inventado ni supuesto. En la AUDITORÍA estos casos se marcan como «sin abstract en PubMed · contenido verificado en la fuente».
   📄 CÓMO SE REDACTA LA FICHA DE UNA GUÍA/CONSENSO/STATEMENT (regla dura del usuario, 31/08/2026): el resumen lo GENERAS TÚ a partir de lo publicado en el propio documento (las guías casi nunca traen abstract: es lo normal, NO es motivo de descarte). El EJE de la ficha son las NOVEDADES: qué dice de nuevo esta guía frente a la versión anterior; y si es la PRIMERA vez que se publica una guía de ese tema, cuáles son sus puntos más novedosos y por qué importa que exista. Busca en el propio documento los apartados donde la guía enumera sus novedades («What is new», «New recommendations», «Major changes since the previous version», tablas de recomendaciones nuevas/modificadas, el mensaje de los «Key messages»/«Take-home figures») y apóyate además en la cobertura de la sociedad (escardio.org) y de Medscape/TCTMD. FORMATO DE LAS NOVEDADES — VIÑETAS, NO LADRILLO (regla dura del usuario, 31/08/2026): el apartado «Novedades» de una guía/consenso/statement se escribe como una LISTA de puntos, no como un párrafo corrido: un texto largo y denso no se lee. En el JSON del número, el campo `resultados` de esos documentos es una LISTA de cadenas (es y en); `gen_bilingue.py` la renderiza como `<ul class="mnov">` con un `<li>` por punto, cada uno con su propio span bilingüe. SELECCIONA lo esencial (orientativo 6-9 puntos, los cambios que de verdad mueven la práctica), en vez de volcarlo todo. Cada punto: una idea, autosuficiente, con su clase y nivel entre paréntesis SOLO si está verificada. ⛔ PROHIBIDO REMITIR A TABLAS O FIGURAS del documento original (nada de «ver Tabla 1», «34 tablas de recomendaciones», «según la Figura 2»): el lector NO tiene delante esas tablas ni figuras, así que la referencia es inútil y frustrante. Si el dato importa, se escribe; si no, se omite. Escribe los símbolos tal cual (`<50%`, `≥50%`), NUNCA entidades HTML (`&lt;`), porque el generador ya escapa. ESTRUCTURA del pop-up para estos documentos, sustituyendo la de estudio (De qué va / Resultados / Conclusiones): «<b>De qué va.</b>» = alcance del documento, a quién va dirigido y a quién sustituye (versión previa y año); «<b>Novedades.</b>» = las recomendaciones NUEVAS o MODIFICADAS, concretas, con su clase de recomendación y nivel de evidencia cuando consten (I/IIa/IIb/III · A/B/C), y lo que ENTRA o SALE respecto a la versión anterior; «<b>Qué cambia en la práctica.</b>» = implicación para el cardiólogo clínico general. Mantén la misma exigencia de fidelidad que con un abstract: NADA inventado, todo trazable al documento o a la fuente citada. Prioriza ECA, metaanálisis, guías/consensos, registros grandes y subanálisis relevantes.
@@ -504,6 +512,38 @@ La doble pasada es el seguro por si una sesión muere al arrancar, como pasó.
        f. Si se cambió algún enlace, actualizar el BORRADOR de Gmail con
           `update_draft` si lleva alguno de los afectados.
      NO se da el lunes por terminado sin el fichero `..._linkcheck_hecho.json`.
+  2b. ⛔ REVISIÓN EN PROFUNDIDAD DEL CONTENIDO — OBLIGATORIA CADA LUNES (regla dura
+     del usuario, 7/12/2026: «tienes que revisar cada semana en profundidad todas las
+     revistas … si hay una sección en la que no hay ningún artículo, te tienes que
+     plantear por qué y revisar en profundidad»). Nació en el N26: Dislipemia y
+     Cardiopatía isquémica salieron vacías y el usuario encontró artículos buenos
+     (REDUCE-AMI, estatinas en Heart) descartados solo por no tener abstract.
+     La nube NO puede leer las webs de las revistas (solo alcanza Crossref, eutils y
+     github.io), así que esto lo hace el MAC, con el panel del navegador o Chrome:
+       a. SIN ABSTRACT YA NO ES MOTIVO DE DESCARTE (ver el bloque ⛔⛔ del PASO 2).
+          Lista los artículos de la ventana sin abstract cuyo tipo no sea errata,
+          réplica, noticia, perfil/homenaje o caso clínico aislado, y ábrelos en la
+          web de la revista. Si se pueden leer (texto completo, o abstract en la web
+          aunque PubMed no lo tenga) y son relevantes, se puntúan con los 6 ejes y
+          entran si superan al 5º de su sección. La ficha se redacta del TEXTO
+          COMPLETO, fiel a él, y en «Por qué importa» se dice que es una carta sin
+          resumen o que el resumen viene de la web de la revista.
+       b. SECCIÓN CON 0–1 ARTÍCULOS = ALARMA. Antes de dejar «Sin novedades»:
+          (1) los sin abstract de la sección (punto a); (2) los «huérfanos»: artículos
+          con ArticleDate anterior a la ventana que PubMed indexó esta semana y que NO
+          están en el corpus de ningún número anterior (`n<n-1>_corpus.json`,
+          `n<n-2>_corpus.json`); (3) reclasificaciones defendibles (un artículo de la
+          semana que encaje también en la sección vacía), CONSULTÁNDOLO al usuario.
+          Si al final queda vacía, explica por escrito el porqué en el resumen.
+       c. DUPLICADOS: todo artículo que se añada se cruza por DOI con TODOS los
+          `n*_data.json` (en el N26 el metaanálisis de estenosis aórtica en HF ya
+          había salido en el N24).
+       d. Si el texto completo es de pago o la web pide captcha / reto de Cloudflare
+          que no pasa solo, NO se salta: se anota en el resumen con título y enlace
+          para que el usuario decida (puede pasar el PDF).
+       e. Tras añadir: `gen_bilingue.py n<n>`, `gen_audit_N<n>.py`, enlaces nuevos al
+          paso 2 (Crossref + Chrome), `sync.py`, commit y push; borrador de Gmail con
+          `update_draft` solo si cambian el Destacado o el Top 3.
   3. Comprobar el BORRADOR de Gmail (ver aviso de búsqueda más abajo).
   4. PASO 0.0, la guardia del cambio horario. CONFIRMADO QUE FUNCIONA: los runs
      de la nube salían a las 06:0x UTC hasta el 26-oct y a las 07:0x UTC desde el
