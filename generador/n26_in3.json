@@ -1,0 +1,224 @@
+[
+ {
+  "idx": 51,
+  "journal": "JACC Adv",
+  "title": "Restoring Physiological Flow, an Emerging Measure of Valve Performance Following Aortic Valve Interventions.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Although transcatheter or surgical aortic valve replacement reduces transvalvular gradients, abnormal flow can persist, which may increase energetic inefficiency, and theoretically may limit afterload reduction and left ventricular reverse remodeling. Echocardiography is first-line for evaluating valve function, whereas four-dimensional flow cardiovascular magnetic resonance allows superior quantification of aortic flow. Near-normal flow restoration is an emerging imaging measure for evaluating prosthetic valve performance. Some clinical trials already use near-normal flow restoration to compare valve platforms. Before clinical application, semiautomated analysis and standardization are essential, and physiologically meaningful prognostic thresholds for flow metrics are needed. Strategies aiming to restore physiological flow involve procedural optimization and biomimetic designs, mimicking native leaflet geometry. Further research is crucial to determine whether restoring physiological flow positively affects left ventricular reverse remodeling and clinical outcomes. This review discusses the growing significance of aortic flow dynamics in evaluating prosthetic valve performance and in guiding the design of next-generation valves.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103577",
+  "rec": ""
+ },
+ {
+  "idx": 52,
+  "journal": "Circ Heart Fail",
+  "title": "Discordance Between Local and Core Echocardiographic Assessment of Donor Hearts and Its Association With Transplant Acceptance.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Donor heart utilization remains limited, and variability between local and expert interpretation may contribute to underutilization. We compared local and core laboratory echocardiographic assessment of left ventricular ejection fraction (LVEF) and left ventricular hypertrophy with donor heart acceptance. METHODS: We analyzed transthoracic echocardiograms from 3864 potential donor hearts in the Donor Heart Study. Local interpretations were compared with blinded core laboratory assessments using paired analyses and Bland-Altman plots. Associations between discordant LVEF or left ventricular hypertrophy assessment and transplant acceptance were evaluated using propensity score matching and logistic regression, with subgroup analyses across local LVEF categories and by regional wall motion abnormality patterns. RESULTS: Local LVEF values were systematically lower than core laboratory values and demonstrated nonlinear bias with greater discrepancies at low and high values. Overall, core LVEF was higher by 3.8 percentage points (95% CI, 3.47-4.11; P<0.001), and among hearts with local LVEF <50%, core LVEF was on average higher by 8.3 percentage points (95% CI, 7.2-9.3; P<0.001). 37.2% of hearts declined for low LVEF were reclassified as normal on core review. In propensity-matched analysis of hearts with preserved core LVEF, underestimated local reads were associated with lower transplant acceptance rates (52.0% versus 77.3%; odds ratio, 0.31 [95% CI, 0.2-0.49]; P<0.001). Transplant rates increased sharply at a local LVEF threshold of 50%, with lower utilization for 45% to 49% versus 50% to 54% after controlling for core LVEF. Discrepancies were greatest for echocardiograms with focal basal septal regional wall motion abnormalities. Structurally, locally derived left ventricular m ass was lower than core-derived left ventricular mass, and hearts classified as having left ventricular hypertrophy locally but not on core review had lower transplant rates than hearts without left ventricular hypertrophy by either assessment. CONCLUSIONS: Discordance between local and core echocardiographic assessment is associated with donor heart utilization across functional and structural parameters. Standardizing echocardiographic evaluation may improve donor heart acceptance.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCHEARTFAILURE.126.014729",
+  "rec": ""
+ },
+ {
+  "idx": 53,
+  "journal": "Heart Rhythm",
+  "title": "Interpatient Variability of Cardiac Conduction System Anatomy and Cardiac Orientation: A Computed Tomography Mapping Study of 1,323 Patients.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The cardiac conduction system is invisible on fluoroscopy, yet valve replacement must avoid it and conduction system pacing must reach it. Accurate localization depends on the patient's conduction system size, orientation, and the correlated fluoroscopic reference points from which operators determine device positioning. OBJECTIVE: To quantify cardiac CT-based estimation of conduction system variability (size and orientation) relative to the atrioventricular node (Point A), and the additional variability of standard fluoroscopy working views relative to their clinical reference points. METHODS: 1,398 cardiac CT studies were analyzed. Anatomical variability was expressed as 5th-95th percentile spans relative to Point A (per-axis 90% search boxes), decomposed into orientation and size. Landmarks were projected into standard working views (validated C-arm model), yielding per-axis 90% boxes relative to each view's reference. Demographic contributions were tested. RESULTS: Anatomical search boxes of the His-left bundle axis measured 0.9 cm3 (Point B, His bundle course), 2.0 cm3 (Point C, left bundle origin), and roughly 50 cm3 (distal left bundle fascicle annotations). Orientation explained 60% of anatomical variance, size 15%, residual shape the remainder. Fluoroscopy added more: optimal views varied by 38°-44°, His-axis landmarks required 9-10 mm boxes, only 54%-58% of patients fit the pooled box, and 95% containment required 26×35 mm. Demographics explained at most 16.6% of any measure and changed search boxes by less than 2%. CONCLUSION: Three sources of conduction system variability-size, orientation, and reference fidelity-suggest population-based guidance is inadequate, with roughly every second patient falling outside such guidance. Future studies are required to investigate the potential benefits towards patient-specific navigation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.044",
+  "rec": ""
+ },
+ {
+  "idx": 54,
+  "journal": "Hypertension",
+  "title": "Interactions Between Brain and Cardiovascular System in Hypertension.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "The brain plays a crucial role in blood pressure homeostasis, and disruptions to finely tuned brain-body communication can lead to autonomic dysregulation driving the onset of hypertension. Specifically, modulations of sensory pathways, central signal integration, or peripheral autonomic response collectively contribute to blood pressure elevation. Conversely, hypertension affects the brain by inducing structural and functional damage associated with cognitive impairment. Importantly, hypertension-induced brain injury can also impair cardiovascular regulatory centers, establishing a pathological feedback loop that might sustain and amplify hypertension itself.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/HYPERTENSIONAHA.126.28092",
+  "rec": ""
+ },
+ {
+  "idx": 55,
+  "journal": "Heart Rhythm",
+  "title": "Benchmarking Ventricular Fibrillation Detection Across Implantable Cardioverter Defibrillators Using Human Signal Injection.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Undersensing of true ventricular fibrillation (VF) is rarely observable clinically and remains poorly characterized. OBJECTIVE: We developed a standardized human-signal injection benchmark to compare VF detection performance across contemporary implantable cardioverter-defibrillators (ICDs). METHODS: VF electrograms (≥10 s) from 45 patients were recorded from endocardial catheters during ventricular ablation and injected into ICDs from Abbott, Biotronik, Boston Scientific, Medtronic, and MicroPort using a CompactDAQ interface. Each signal was replayed at three amplitudes (100%, 50%, 10%) under two programming schemes: a comparable VF zone (185-188 bpm) and guideline-recommended settings. Outcomes included VF detection, corrected time-to-diagnosis (Adj-TTD), undersensed cycles per second (US/s), and long cycles per second (LC/s). Across 1350 injections (45 patients x 5 vendors x 3 gains x 2 VF zones), VF detection was 100% at physiologic signal amplitudes (100% and 50%) but declined at 10%. RESULTS: MicroPort achieved the shortest Adj-TTD across gains and programming modes (global p<0.001) and maintained stable performance as signal amplitude decreased. Medtronic showed low undersensing and long-cycle burden at full amplitude, whereas Abbott and Biotronik exhibited intermediate performance. Boston Scientific demonstrated prolonged detection under duration-based programming, particularly at higher VF thresholds. Between-vendor differences widened markedly at low amplitudes, identifying sensing robustness as the dominant determinant of VF detection. CONCLUSION: Using real human VF electrograms injected under identical conditions, this benchmark reveals cross-vendor variability in VF detection. All devices detected VF at physiological amplitudes; MicroPort maintained robust VF recognition during low-amplitude stress testing.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.10.073",
+  "rec": ""
+ },
+ {
+  "idx": 56,
+  "journal": "Europace",
+  "title": "ALKBH5 Promotes Atrial Fibrillation by Stabilizing CAMK2D mRNA.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: AlkB homolog 5 (ALKBH5) plays a crucial role in cardiovascular diseases, whereas its role in atrial fibrillation (AF) remains unclear. This study aims to investigate the association between ALKBH5 and AF in atrial myocytes. METHODS AND RESULTS: The expression level of ALKBH5 was evaluated in left atrial appendages (LAAs) from patients with persistent AF and in left atrial tissues from experimental AF animal models. CaCl2-acetylcholine (ACh)-injected mice were used as AF animal models. AAV9-mediated specific knockdown of ALKBH5 in the myocardium of mice was performed in vivo to assess its role in AF. Patch-clamp recordings were used to examine action potentials, L-type calcium currents and delayed afterdepolarizations (DADs) in primary atrial cardiomyocytes isolated from mice. RNA sequencing was performed to explore the major pathways through which ALKBH5 regulates AF. Methylated RNA immunoprecipitation and RNA immunoprecipitation were conducted to validate the downstream target genes of ALKBH5. We observed significant upregulation of ALKBH5 expression in left atrial appendage tissues from AF patients, as well as in left atrial tissues from mouse models of AF. Functional studies demonstrated that knockdown of ALKBH5 markedly attenuated AF inducibility and duration time in mice. Mechanistically, ALKBH5 promotes AF by affecting intracellular calcium homeostasis. This is through directly regulation of CAMK2D expression in an m6A-dependent manner. CONCLUSION: Our findings suggest that ALKBH5 contributes to AF pathogenesis and may be explored as a candidate target for therapeutic intervention.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/europace/euag341",
+  "rec": ""
+ },
+ {
+  "idx": 57,
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "title": "Knowledge-Enhanced Deep Learning for Identification of Septal Flash in Patients with Complete Left Bundle Branch Block.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Septal flash (SF) is a characteristic echocardiographic finding in patients with complete left bundle branch block (CLBBB) and has important predictive value for selecting patients for cardiac resynchronization therapy, yet its identification remains operator-dependent. This study aimed to develop a knowledge-enhanced model for semi-automatic SF detection on PLAX M-mode echocardiography. METHODS AND RESULTS: We retrospectively enrolled patients with CLBBB at the First Affiliated Hospital of Fujian Medical University and acquired PLAX M-mode images. Segmented motion trajectories of the interventricular septum (IVS) and left ventricular posterior wall were used to construct multidimensional time-series features, which were fed into a one-dimensional convolutional neural network integrated with self-attention and a systolic prior bias. Model performance was assessed via 5-fold cross-validation, with ablation experiments and attention heatmaps used for component contribution and temporal visualization. The training and validation cohorts included 128 patients (Chating Campus) and 80 patients (Binhai Campus), respectively. The model achieved excellent discrimination (training: AUC = 0.950; validation: AUC = 0.969), outperforming the purely data-driven model (AUC = 0.644). Wall motion concordance (ΔAUC = -0.097) and IVS directional encoding (ΔAUC = -0.094) were identified as core contributing channels. Attention weights were concentrated on systole-related periods in positive cases but diffusely distributed in negative cases. Abnormal IVS motion throughout the cardiac cycle and a small SF amplitude were the main causes of misclassification. CONCLUSION: This framework enables interpretable detection of SF visible on the PLAX M-mode view in patients with CLBBB. Further large-scale prospective studies are warranted to facilitate its clinical translation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ehjci/jeag337",
+  "rec": ""
+ },
+ {
+  "idx": 58,
+  "journal": "JACC Cardiovasc Interv",
+  "title": "Continuous Aspiration Thrombectomy With Blood Return for Intermediate-Risk Pulmonary Embolism: ENGULF Study Results.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Continuous aspiration thrombectomy systems can result in substantial blood loss. The Hēlo continuous aspiration system incorporates an orbital agitator for thrombus disaggregation and integrated blood return capability. Autologous blood return during continuous aspiration has not previously been reported. OBJECTIVES: This study aimed to evaluate the safety and efficacy of continuous aspiration thrombectomy with integrated blood return for intermediate-risk pulmonary embolism (PE). METHODS: The prospective, multicenter ENGULF (A Safety and Feasibility Single-Arm Study of a Novel Catheter Thrombectomy Device for the Treatment of Pulmonary Embolism) study enrolled 130 patients with intermediate-risk PE at 19 U.S. CENTERS: 90 without blood return (non-blood return system [BRS] cohort) and 40 with integrated blood return (BRS cohort). Primary endpoints were reduction in RV/LV ratio at 48 hours and major adverse events at 48 hours. Bench testing in 5 healthy donors compared blood quality between BRS and a comparator device under worst-case conditions. RESULTS: Mean age of patients was 62 ±15.61 years, and 44% were female. Mean baseline RV/LV ratio was 1.5 ± 0.4. RV/LV ratio decreased to 1.1 ± 0.2 (mean reduction 0.43; 26%). Device-related major adverse events occurred in 0.8% at 48 hours. In a substudy of 11 patients, histopathologic analysis demonstrated that 91% of clot specimens contained organized thrombus despite acute presentation. BRS reduced median procedural blood loss from 340 mL (IQR: 250-425) to 10 mL (IQR: 0-30) (97% reduction; P < 0.001) while maintaining comparable efficacy. Bench testing demonstrated significantly lower plasma-free hemoglobin with BRS vs comparator (P = 0.006) with no platelet or coagulation cascade activation. Clinical validation in 40 patients in BRS cohort showed no hemolysis-related complications. CONCLUSIONS: Continuous aspiration thrombectomy with autologous blood return was safe and effective for intermediate-risk PE. Blood return substantially reduced procedural blood loss without compromising efficacy or inducing hemolytic complications.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcin.2026.09.029",
+  "rec": ""
+ },
+ {
+  "idx": 59,
+  "journal": "JACC Adv",
+  "title": "Association of Interleukin-6 With Kidney-Related Outcomes After Heart Failure Hospitalization.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Interleukin (IL)-6 is an upstream inflammatory cytokine associated with adverse prognosis in heart failure (HF), but its relationship with postdischarge kidney function decline remains unclear. OBJECTIVES: This study aims to determine the associations of discharge IL-6 with mortality and subsequent kidney-related outcomes after hospitalization for HF. METHODS: We analyzed 3,160 patients hospitalized for acute decompensated HF in the JROADHF-NEXT (Japanese Registry of Acute Decompensated Heart Failure-Next) registry with serum IL-6 measured before discharge. The primary kidney outcome was 1-year change in estimated glomerular filtration rate (eGFR). Secondary kidney analyses included 1-year kidney deterioration, defined as ≥40% eGFR decline or progression to kidney failure, and an exploratory 2-year hard kidney outcome of maintenance dialysis or kidney-related death. RESULTS: Median IL-6 was 3.8 pg/mL, and higher IL-6 quartiles were associated with older age, more advanced HF, lower eGFR, and greater albuminuria. The risk of 2-year mortality increased progressively across IL-6 quartiles, reaching an HR of 2.63 (95% CI: 2.00-3.46) in Q4 vs Q1. Restricted cubic spline analysis showed a significant nonlinear association between discharge IL-6 and 1-year eGFR change, which persisted after adjustment for high-sensitivity C-reactive protein. One-year kidney deterioration occurred in 155 of 2,585 patients, and each doubling of IL-6 was associated with a higher adjusted risk (risk ratio: 1.18; 95% CI: 1.08-1.29; P < 0.001). CONCLUSIONS: Among Japanese patients who survived to discharge after HF hospitalization, higher discharge IL-6 was associated with mortality and subsequent kidney-function decline. External validation is needed in contemporary and more diverse HF populations.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103585",
+  "rec": ""
+ },
+ {
+  "idx": 60,
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "title": "Cardiac power output in transthyretin amyloid cardiomyopathy: association with all-cause mortality.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Cardiac power output (CPO) is a novel echocardiographic parameter of cardiac performance that integrates flow and pressure components. Its prognostic significance has been shown in different phenotypes of heart failure but has never been explored in the setting of transthyretin amyloid cardiomyopathy (ATTR-CM). Thus, we aimed to evaluate the association of CPO and outcomes in ATTR-CM, comparing its prognostic value to conventional echocardiographic parameters. METHODS AND RESULTS: CPO was assessed in a multicentre, international cohort of patients with ATTR-CM, diagnosed between 2015 and 2024. The study endpoint was long-term all-cause mortality. Reduced CPO was defined as values <0.32 W/100 g, based on receiver operating characteristic curve analysis for 4-year mortality.A total of 495 patients with ATTR-CM (76% wild-type and 24% hereditary) were included. Of them, 202 patients (41%) showed reduced CPO. Reduced CPO was associated with older age, higher prevalence of wild-type disease, and clinical and echocardiographic features of more advanced cardiomyopathy. During a median follow-up of 20 months, 127 patients (26%) died. Patients with reduced CPO showed significantly lower survival rates (32.9% vs. 74.2% at 4 years; P < 0.001). In multivariable models, reduced CPO was independently associated with the study endpoint (adjusted HR: 2.914, 95%CI: 1.673-5.073, P < 0.001). CPO showed incremental prognostic value over established prognostic markers in ATTR-CM, including stroke volume index. CONCLUSION: In patients with ATTR-CM, reduced CPO correlates with features of advanced disease and is independently associated with all-cause mortality. Its prognostic significance is incremental over conventional prognostic markers and flow-based metrics.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ehjci/jeag258",
+  "rec": ""
+ },
+ {
+  "idx": 61,
+  "journal": "Atherosclerosis",
+  "title": "Plasma proteomic biomarker-assisted diagnosis and prognosis of acute aortic dissection.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Acute aortic dissection (AAD) is a life-threatening cardiovascular emergency with high mortality. Rapid and accurate diagnostic and prognostic biomarkers are needed. We aimed to identify and validate plasma protein signatures for AAD and examine their pathophysiological context. METHODS: Using data-independent acquisition proteomics, we profiled plasma from 62 patients with AAD (27 in-hospital deaths and 35 favorable outcomes) and 36 healthy controls. We used machine learning to construct diagnostic and prognostic models and validated selected findings in an independent multicenter cohort (n = 202) by enzyme-linked immunosorbent assay (ELISA). Key pathways and proteins were also examined in a mouse model of AAD and in human endothelial cells. RESULTS: We identified a 3-protein diagnostic signature (RCN1, SERPINA3 and CPN1) that distinguished AAD from controls (AUC, 0.964). A separate 7-protein signature, including B2M, LYVE1 and TTR, predicted in-hospital death (AUC, 0.863). RCN1 was upregulated in dissected tissue, and B2M was upregulated in tissue from fatal cases. In exploratory in vitro experiments, RCN1 and B2M expression was increased in angiotensin II (Ang II)-stimulated endothelial cells. Complement and coagulation pathway activation was observed mainly in patients with favorable outcomes. In the independent cohort, C3 and factor V were elevated in patients with AAD. In mice, pharmacological inhibition of these pathways was associated with greater AAD severity. CONCLUSIONS: This study identifies clinically relevant plasma protein signatures for AAD diagnosis and risk stratification and links AAD outcomes to complement/coagulation dysregulation and altered RCN1/B2M expression.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.atherosclerosis.2026.121976",
+  "rec": ""
+ },
+ {
+  "idx": 62,
+  "journal": "JACC Clin Electrophysiol",
+  "title": "Long-Term Outcome and Arrhythmic Risk Stratification in Genotyped Patients With Left Ventricular Ring-Like Scar: Data From the Fellowship of the Ring Network.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Left ventricular ring-like (RL) scar on cardiac magnetic resonance is a distinctive nonischemic fibrotic pattern associated with life-threatening ventricular arrhythmias. It remains unknown which clinical markers identify patients at highest risk and whether genetic background further refines prognosis. OBJECTIVES: This study aimed to identify independent clinical, electrocardiographic, and imaging predictors of major arrhythmic events (MAEs) and assess the prognostic impact of genotype in patients with RL scar. METHODS: In this multicenter, retrospective study, patients with RL scar at cardiac magnetic resonance submitted to genetic testing were enrolled from 15 European referral centers. The primary endpoint was a composite of MAEs, including sustained ventricular tachycardia, ventricular fibrillation, appropriate implantable cardioverter-defibrillator therapy, and cardiac arrest. Cox models identified independent predictors. RESULTS: Among 523 patients, 298 (57%) carried pathogenic or likely pathogenic variants, including 222 (42%) in high-risk genes. Over a median follow-up of 30 months, 96 patients (18.4%) experienced MAEs (5.2 per 100 patient-years). At multivariable analysis, independent predictors of MAEs included right axis deviation (HR: 2.76; 95% CI: 1.45-5.28), left ventricular ejection fraction <45% (HR: 1.81; 95% CI: 1.11-2.96), right ventricular ejection fraction <40% (HR: 2.23; 95% CI: 1.26-3.94), polymorphic premature ventricular complexes (HR: 1.88; 95% CI: 1.17-3.04), nonsustained ventricular tachycardia (HR: 1.72; 95% CI: 1.07-2.77). No statistically significant independent association between genetic status and MAEs was observed in the multivariable model. CONCLUSIONS: In the largest cohort of genotyped patients with RL scar, genotype did not provide incremental prognostic value beyond clinical phenotype. Readily available electrocardiographic, imaging, and arrhythmic markers identified patients at highest risk, supporting phenotype-driven risk stratification and informing preventive implantable cardioverter-defibrillator decision-making.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacep.2026.10.023",
+  "rec": ""
+ },
+ {
+  "idx": 63,
+  "journal": "Circ Cardiovasc Interv",
+  "title": "Impact of Revascularization on the Fractional Flow Reserve of Adjacent, Parallel Coronary Arteries in Multivessel Disease: The ABC-FFR Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The hemodynamic relevance of coronary artery stenoses may be influenced by obstructive lesions in adjacent vessels. The study sought to investigate the impact of coronary artery revascularization on fractional flow reserve (FFR) measurements of adjacent, parallel bystander stenoses. METHODS: This multicenter, prospective study enrolled patients scheduled for percutaneous coronary intervention of an index stenosis who had at least 1 additional stenosis in an adjacent, parallel vessel. The study investigated the change in FFR in adjacent lesions with the revascularization of the index lesion. Physiological assessments were performed immediately before and after percutaneous coronary intervention of the index lesion. RESULTS: A total of 160 patients (median age, 70 years, 21% female) were enrolled, and 170 adjacent lesions were evaluated. Median diameter stenosis was 90% (interquartile range, 80%-90%) for index lesions and 70% (interquartile range, 60%-80%) for adjacent lesions. FFR in the adjacent lesion shifted from a median of 0.85 (interquartile range, 0.78-0.90) at baseline to 0.84 (interquartile range, 0.77-0.90) after percutaneous coronary intervention of the index lesion (P<0.001). This estimated decrease of -0.01 (95% CI, -0.02 to 0.00) resulted in the hemodynamic reclassification of 11.2% of adjacent lesions. CONCLUSIONS: Revascularization of coronary stenoses induces a significant, but only modest decrease in the FFR of adjacent, parallel lesions. However, the effect size is too limited to be of relevance in clinical practice. (ABC-FFR [Impact of Interventional Revascularization on the Physiological Assessment of Bystander Coronary Lesions by FFR]). REGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT07314879.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCINTERVENTIONS.126.017309",
+  "rec": ""
+ },
+ {
+  "idx": 64,
+  "journal": "Eur Heart J",
+  "title": "Gestational weight gain and long-term cardiovascular risk.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: The long-term cardiovascular implications of gestational weight gain (GWG) remain unclear. This study investigated associations between GWG and subsequent cardiovascular disease (CVD) and the role of shared familial factors. METHODS: This nationwide Swedish cohort study included 540 498 nulliparous women with a live singleton birth during 1982-2014, followed through 2023. GWG was calculated from early-pregnancy and delivery weights and standardized for gestational age using the Swedish GWG chart. Hazard ratios (HRs) and 95% confidence intervals (CI) for overall and specific CVD were estimated using Cox models. Full sibling analyses were conducted to consider the role of shared familial factors. RESULTS: During a median follow-up of 24.7 years, 129 607 women (24.0%) developed CVD. Compared with GWG z-scores -1 to 1, higher GWG was associated with increased CVD risks; HRs were 1.17 (95% CI 1.15-1.19) for z-scores >1 to <2 and 1.40 (95% CI 1.34-1.45) for z-scores ≥2. The associations persisted in full sibling analyses and across CVD subtypes. Compared with normal pre-pregnancy body mass index (BMI) and GWG z-scores -1 to 1, obesity combined with GWG z-scores >1 to <2 and ≥2 was associated with HR of 1.85 (95% CI 1.74-1.98) and 2.18 (95% CI 1.83-2.60), respectively. High GWG in the first pregnancy was more closely related to CVD risk than high GWG in the second pregnancy. Low GWG was also associated with several CVD subtypes. CONCLUSIONS: High GWG is associated with increased subsequent CVD risk, independent of pre-pregnancy BMI and shared familial factors, highlighting its potential value in identifying women at elevated long-term CVD risk.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag989",
+  "rec": ""
+ },
+ {
+  "idx": 65,
+  "journal": "Eur J Heart Fail",
+  "title": "Finerenone vs spironolactone in non-diabetic chronic kidney disease: a target trial emulation of incident heart failure and cardiovascular outcomes.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Finerenone improves cardiorenal outcomes in patients with diabetic kidney disease, but direct comparative effectiveness data between finerenone and traditional steroidal mineralocorticoid receptor antagonists in non-diabetic chronic kidney disease are limited. We aimed to compare the effectiveness and safety of finerenone vs spironolactone in this population. METHODS: We conducted a target trial emulation using electronic health record data. Adults with non-diabetic chronic kidney disease who newly initiated finerenone or spironolactone between January 2019 and April 2025 were identified using a new-user, intention-to-treat design. Propensity score matching was applied, and time-to-event analyses were used to compare risks of cardiovascular outcomes, mortality, and hyperkalaemia. RESULTS: Among 58 327 patients identified, 926 patients initiating finerenone (mean age 67.6 ± 12.4 years; 52.6% male) were propensity-score matched to 926 initiating spironolactone. Over a median follow-up of 1.8 years, new-onset heart failure occurred less frequently in the finerenone users than in the spironolactone users (9.2% vs 16.3%; adjusted hazard ratio [aHR] .58, 95% confidence interval [CI] .44-.75). Finerenone was associated with lower risks of all-cause mortality (3.1% vs 7.7%; aHR .45, 95% CI .29-.70) and arrhythmia (4.5% vs 7.4%; aHR .65, 95% CI .43-.98). Hyperkalaemia occurred less frequently with finerenone than spironolactone (4.8% vs 8.0%; aHR .63, 95% CI .43-.92) users. CONCLUSION: In patients with non-diabetic chronic kidney disease, finerenone initiation was associated with lower risks of incident heart failure, arrhythmias, mortality, and hyperkalaemia compared with spironolactone. These findings suggest a potential cardiorenal and electrolyte safety advantage of finerenone.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ejhf/xuag256",
+  "rec": ""
+ },
+ {
+  "idx": 66,
+  "journal": "Eur J Heart Fail",
+  "title": "\"Safety, Tolerability and Efficacy of Up-titration of Guideline-Directed Medical Therapies for Acute Heart Failure by Body Mass Index; A sub-analysis of the STRONG-HF\".",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Whether in acute heart failure (AHF) settings, body mass index (BMI) influences the feasibility, safety, and efficacy of rapid up-titration of HF therapies remains uncertain. We evaluated the impact of BMI on outcomes in a post-hoc analysis of the STRONG-HF trial. METHODS: BMI was available in 1069 STRONG-HF patients who were stratified into BMI tertiles (<25.2, 25.2-29.9, and >29.9 kg/m2). Baseline characteristics, achievement of target doses of HF therapies (beta-blockers, renin-angiotensin-system inhibitors, and mineralocorticoid receptor antagonists), biomarker trajectories, clinical outcomes, and adverse events were compared across BMI tertiles and according to randomized treatment with high-intensity care (HIC) or usual care (UC). RESULTS: Baseline characteristics differed substantially across BMI tertiles, but the HIC group achieved similarly high optimization of HF therapies irrespective of BMI. The primary endpoint of 180-day all-cause death or HF readmission was comparable across BMI tertiles (19.5%, 20.9%, and 17.9%; adjusted p=0.438). Compared with UC, HIC reduced the primary endpoint from 27.0% to 12.1% in the lowest BMI tertile (adjusted HR 0.43, 95% CI 0.23-0.78) and from 22.7% to 13.1% in the highest tertile (adjusted HR 0.50, 95% CI 0.28-0.91), whereas event rates were similar in the intermediate tertile (20.9% vs 20.8%; adjusted HR 0.99, 95% CI 0.58-1.70). No significant treatment-by-BMI interaction was observed (p=0.562). Serious adverse events were similar across BMI groups. CONCLUSIONS: In STRONG-HF, baseline BMI did not independently predict 180-day outcomes after AHF, and the feasibility, safety, and efficacy of HIC was preserved across the BMI spectrum, supporting intensive post-discharge management irrespective of BMI.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ejhf/xuag355",
+  "rec": ""
+ },
+ {
+  "idx": 67,
+  "journal": "Ann Intern Med",
+  "title": "In adults with cardiovascular-kidney-metabolic disease, semaglutide reduced a composite kidney outcome vs. placebo at mean 40 to 48 mo.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "GIM/FP/GP: [Formula: see text] Nephrology: [Formula: see text].",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.7326/ANNALS-26-04460-JC",
+  "rec": ""
+ }
+]

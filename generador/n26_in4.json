@@ -1,0 +1,172 @@
+[
+ {
+  "idx": 68,
+  "journal": "JACC Heart Fail",
+  "title": "Transcriptomic Molecular Activation Is Associated With Adverse Outcomes in Histology-Negative Heart Transplant Biopsies.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Histologic assessment of endomyocardial biopsy (EMB) samples may miss early alloimmune activity after heart transplantation. OBJECTIVES: This study aimed to determine whether molecular activation in EMB samples without histologic rejection is associated with concurrent biomarkers and subsequent adverse clinical outcomes. METHODS: A total of 405 EMB samples from 267 recipients with acute cellular rejection grade 0 and pathologic antibody-mediated rejection grade 0 were included, with paired MMDx (Molecular Microscope Diagnostic System) and donor-derived cell-free DNA (dd-cfDNA) testing. A molecular activation score (MAS) was derived using principal-component analysis of standardized MMDx principal components with higher values reflecting greater molecular activation. Associations with concurrent biomarkers and clinical outcomes were assessed using generalized estimating equations and Cox proportional hazards models, respectively, accounting for patient-level clustering. The primary endpoint was a 90-day composite of rejection, graft dysfunction, and death or retransplantation, with secondary analyses extending follow-up to 180 and 365 days. RESULTS: MAS was associated with concurrent log-transformed dd-cfDNA (β = 0.26; 95% CI: 0.11-0.41; P = 0.001) and gene expression profiling (β = 1.89; 95% CI: 0.56-3.22; P = 0.005) but not donor-specific antibodies or graft dysfunction. Higher MAS was associated with an increased risk of the composite endpoint at 90 days (HR per 1 SD: 1.77 [95% CI: 1.30-2.41; P < 0.001]; HR for Q4 vs Q1-Q3: 5.22 [95% CI: 1.86-14.66; P = 0.002]) and 180 days (HR per 1 SD: 1.55 [95% CI: 1.14-2.12; P = 0.006]; HR for Q4 vs Q1-Q3: 3.54 [95% CI: 1.57-7.97; P = 0.002]), with attenuation by 365 days. Injury-related molecular activity showed the strongest association with adverse outcomes at both 90 days (HR: 1.61; 95% CI: 1.29-2.02; P < 0.001) and 180 days (HR: 1.43; 95% CI: 1.14-1.80; P = 0.002). CONCLUSIONS: In histology-negative EMB samples, molecular activation was associated with concurrent noninvasive biomarkers and with an increased risk of near-term adverse clinical outcomes, identifying a subgroup of patients with underlying biological activity not captured by conventional histopathologic assessment. Interventional studies should be conducted to determine whether molecularly informed management improves outcomes.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jchf.2026.103505",
+  "rec": ""
+ },
+ {
+  "idx": 69,
+  "journal": "Europace",
+  "title": "Age-Specific Outcomes of Edoxaban Monotherapy Versus Dual Antithrombotic Therapy in Patients with Atrial Fibrillation and Stable Coronary Artery Disease: A Secondary Analysis of the EPIC-CAD Randomized Controlled Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Selecting an appropriate antithrombotic regimen for older patients with atrial fibrillation (AF) and coronary artery disease (CAD) is challenging owing to an increased risk of bleeding. To assess age-related differences in clinical outcomes between edoxaban monotherapy and dual antithrombotic therapy in patients with AF and stable CAD. METHODS AND RESULTS: This secondary analysis of the EPIC-CAD randomized clinical trial compared edoxaban monotherapy with dual antithrombotic therapy in patients with AF and stable CAD according to age category. The trial was conducted at 18 centers across South Korea between May 2019 and September 2022. Participants were stratified by age (< 65 years, 65-74 years, and ≥ 75 years), and outcomes were evaluated within each age group. Standard-dose edoxaban monotherapy (60 mg once daily or 30 mg with dose-reduction criteria) vs dual antithrombotic therapy (standard-dose edoxaban plus a single antiplatelet agent, either aspirin or a P2Y12 inhibitor). The primary outcome was net adverse clinical events, defined as a composite of all-cause death, myocardial infarction, stroke, systemic embolism, unplanned urgent revascularization, and major or clinically relevant nonmajor bleeding at 12 months. A total of 1,040 patients (mean [SD] age, 72.1 [8.2] years; 238 women [22.9%]; mean CHA₂DS₂-VASc score, 4.3) were included. The risk of the primary outcome with edoxaban monotherapy compared with dual therapy was lower across all age subgroups, with a trend toward greater risk reduction in older patients: adjusted hazard ratio (aHR), 0.79 (95% confidence interval [CI], 0.31-2.00) for patients younger than 65 years, 0.51 (95% CI, 0.29-0.90) among those aged 65-- to 74 years, and 0.30 (95% CI, 0.16-0.57) among those aged 75 years or older (P for interaction = .21). This association was primarily driven by lower bleeding rates with increasing age, whereas ischemic event rates were similar between treatment groups across age strata. CONCLUSIONS: Among patients with AF and stable CAD, edoxaban monotherapy was associated with a lower risk of net adverse clinical events than dual antithrombotic therapy regardless of age. These findings underscore the importance of age-specific risk-benefit considerations when selecting optimal antithrombotic strategies in elderly patients.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/europace/euag332",
+  "rec": ""
+ },
+ {
+  "idx": 70,
+  "journal": "Heart Rhythm",
+  "title": "Fatal Adverse Events and Arrhythmia-Related Deaths Following Pulsed Field Ablation Compared to Thermal Ablation for Atrial Fibrillation: Insights from the TiFFANY Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Data on fatal adverse events associated with catheter ablation for atrial fibrillation (AF) using different energy sources remain limited. OBJECTIVE: The present study aims to evaluate fatal adverse events following catheter ablation for AF, as reported in the worldwide FDA MAUDE database. METHODS: The MAUDE database was searched for reports of death following catheter ablation for AF between 2014 and 2025. Procedural volumes were obtained from public sources or manufacturers. RESULTS: A total of 422 fatal events were identified. Following the introduction of pulsed field ablation (PFA) in 2021, 287 fatal cases were reported, 36.6% after radiofrequency, 25.4% after cryoenergy ablation, and 38.0% after PFA. Approximately 1,548,500 cryoballoon procedures and 622,000 PFA procedures were performed during the study period, leading to an estimated reported death rate per procedural exposure of 0.0085% following cryoballoon ablation and 0.0174% following PFA. Cardiac tamponade was the leading death cause following radiofrequency (38.2%) and cryothermal ablation (41.4%), followed by esophageal complications, whereas arrhythmic events were the most common cause of death following PFA (32.4%), followed by cardiac tamponade. Arrhythmic deaths were disproportionately reported following PFA compared with other energy sources (ROR 9.77, 95% CI 3.60-26.50). CONCLUSIONS: Since its introduction in 2021, PFA has accounted for the largest number of reported fatal cases following AF ablation. Cardiac tamponade was the leading cause of death after thermal ablation, and arrhythmia after PFA. These findings highlight the need for standardized post-market surveillance to monitor rare but life-threatening complications of novel ablation technologies.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.047",
+  "rec": ""
+ },
+ {
+  "idx": 71,
+  "journal": "Eur Heart J",
+  "title": "Heart failure incidence and prognosis in adults with congenital heart disease: a French nationwide study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Heart failure (HF) is a major cause of mortality in adults with congenital heart disease (ACHD), yet contemporary population-level data remain scarce. This study characterized incident HF hospitalizations in ACHD and subsequent outcomes. METHODS: The French National Hospitalization Database was used to identify adults with a first observed HF hospitalization between 2016 and 2022, after a 2-year washout, with follow-up through 31 December 2025. RESULTS: Among 1 770 262 adults hospitalized with incident HF, 2637 (.15%) had ACHD. In ACHD, the first observed HF hospitalization accounted for 22.5% of index admissions and exceeded 25% after age 40. Compared with ACHD patients without HF, ACHD-HF patients had more comorbidities. They were younger than non-ACHD-HF patients (median 52 vs 69 years, P < .001), lived farther from the treating hospital (33 vs 20 km, P < .001), and only 33% were managed in centres with a dedicated ACHD service. Following the first observed HF hospitalization, 680 ACHD-HF patients died in-hospital (25.8%) at a younger age than non-ACHD-HF patients (61 vs 72 years, P < .001). After matching, the early survival advantage observed in ACHD-HF was attenuated; beyond 3 months, mortality was higher than in non-ACHD-HF (stratified log-rank P < .001). Older age, diabetes, cancer, chronic renal insufficiency, HF readmission, and alcohol-related disorder independently predicted 1-year mortality, whereas dedicated ACHD care was associated with lower mortality (adjusted odds ratio .69, 95% confidence interval .55-.86). CONCLUSIONS: Heart failure in ACHD occurs earlier and carries substantial mortality. Excess mortality emerges beyond 3 months, supporting early referral to specialized ACHD care and post-discharge follow-up.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag870",
+  "rec": ""
+ },
+ {
+  "idx": 72,
+  "journal": "Circulation",
+  "title": "Virtual, Remote, and Hybrid Cardiac Rehabilitation: A Scientific Statement From the American Heart Association.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Since the publication of the 2019 scientific statement on home-based cardiac rehabilitation (CR), CR delivery has evolved. Home-based CR is now recommended as an alternative to in-person CR for people who cannot fully participate in a facility-based program. Terminology has shifted from home-based to virtual, remote, and hybrid CR. Virtual CR involves synchronous interaction using real-time audio and video communication technology. Remote CR involves asynchronous data exchange and communication, with exercise performed independently. For the purposes of this scientific statement, audio-only telephone sessions are categorized as remote CR, despite involving synchronous communication. Hybrid CR combines different delivery strategies, such as in-person and virtual CR sessions. Recent studies addressed previous gaps in knowledge with respect to virtual, remote, and hybrid CR delivery by including higher-risk patients (eg, patients with heart failure) and more diverse patients and measuring longer-term outcomes. Studies varied with regard to program structure and delivery, and few used telemetry. In aggregate, studies show that virtual, remote, and hybrid CR, when delivered as part of a medically supervised program, are safe and improve functional capacity and quality of life to an extent comparable to that of in-person CR, and that virtual, remote, and hybrid CR are superior to no CR. Remaining knowledge gaps include the long-term efficacy of different CR delivery models for outcomes such as cardiovascular health, functional capacity, quality of life, patient satisfaction, and cost-effectiveness; identification of patients most likely to benefit from each of the delivery models; optimal program characteristics (eg, number of sessions, program duration, staffing ratios); and high-quality randomized controlled trials evaluating emerging technologies and delivery models.",
+  "oblig": true,
+  "noabs": false,
+  "doi": "10.1161/CIR.0000000000001494",
+  "rec": ""
+ },
+ {
+  "idx": 73,
+  "journal": "Europace",
+  "title": "Effects of lifestyle and risk factor management on new-onset or recurrent atrial fibrillation - A Meta-analysis by the EHRA Scientific Initiatives Committee.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Lifestyle and risk-factor management (LRFM) has emerged as an important pillar of atrial fibrillation (AF) management. However, the impact of their collective effect has not been quantified. OBJECTIVES: To quantify the effect of LRFM on new-onset and recurrent AF (primary outcome), and on cardiovascular outcomes, quality of life, and the targeted risk-factors (secondary outcomes). METHODS: We systematically searched PubMed and Embase for randomised controlled trials (RCTs) targeting the HEAD2TOES risk-factors (heart failure, exercise, arterial hypertension, diabetes, tobacco, obesity, ethanol, sleep apnoea) for the primary or secondary prevention of AF. Secondary prevention studies were further stratified by the presence of catheter ablation in the study design. Hazard ratios (HR) were pooled using random effects models with restricted maximum likelihood estimation and Knapp-Hartung adjustment (PROSPERO CRD420261450670). RESULTS: Sixty-one trials comprising 153,210 patients were included, of which 53 contributed to the quantitative synthesis. In primary prevention, LRFM reduced new-onset AF (HR 0.85, 95%-CI 0.77-0.94), driven by pharmacological treatment of heart failure and arterial hypertension. In secondary prevention, AF recurrence was reduced in non-ablation RCTs (HR 0.84, 95%-CI 0.73-0.96) and when LRFM was added to ablation (HR 0.66, 95%-CI 0.59-0.75; I² = 0%), with both lifestyle/comprehensive and pharmacological/device-based interventions being effective. Stroke or transient ischaemic attack was unaffected (HR 0.92, 95%-CI 0.70-1.22). CONCLUSION: LRFM reduced both new-onset and recurrent AF, and further reduced AF recurrence beyond catheter ablation alone. Whether LRFM affects cardiovascular endpoints requires further investigation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/europace/euag346",
+  "rec": ""
+ },
+ {
+  "idx": 74,
+  "journal": "EuroIntervention",
+  "title": "Crystalline versus amorphous paclitaxel-coated balloons for de novo coronary artery disease: a network meta-analysis of randomised trials",
+  "ptypes": [
+   "journal-article"
+  ],
+  "abstract": "",
+  "oblig": false,
+  "noabs": true,
+  "doi": "10.4244/EIJ-D-26-00915",
+  "rec": "[recuperado por Crossref]"
+ },
+ {
+  "idx": 75,
+  "journal": "EuroIntervention",
+  "title": "Percutaneous treatment of ostial circumflex lesions: the 20th consensus document from the European Bifurcation Club",
+  "ptypes": [
+   "journal-article"
+  ],
+  "abstract": "",
+  "oblig": false,
+  "noabs": true,
+  "doi": "10.4244/EIJ-D-26-00593",
+  "rec": "[recuperado por Crossref]"
+ },
+ {
+  "idx": 76,
+  "journal": "EuroIntervention",
+  "title": "Combined ischaemia and vulnerable plaque percutaneous coronary intervention to reduce cardiovascular events: design and rationale of the COMBINE-INTERVENE Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Fractional flow reserve (FFR) assessment represents the most widely used revascularisation strategy of the last two decades. However, many FFR (+) lesions, particularly those in the grey zone, can be safely treated medically, while other lesions carrying vulnerable plaque (VP) features can cause future events despite the absence of ischaemia. Optical coherence tomography (OCT) can identify lesions with VP morphology. The objective of this study is to determine whether a combined revascularisation strategy - targeting only severely ischaemic lesions (FFR ≤0.75) and extending treatment to OCT-assessed VP, even in the absence of ischaemia (FFR>0.80) - could reduce future adverse events compared with the current revascularisation practice based exclusively on the presence of ischaemia (FFR ≤0.80). The COMBINE-INTERVENE Trial is a global, prospective, randomised, single-blinded, sham-controlled, superiority trial. A total of 1,223 all-comer patients with multivessel disease (≥2 lesions with a diameter of stenosis ≥50%) will be randomised 1:1 to revascularisation if the FFR is ≤0.75 or a VP is present (experimental arm) versus FFR ≤0.80 in the comparative arm. The primary endpoint is a composite of cardiac death, any myocardial infarction, or any clinically driven revascularisation within 24 months. The trial has already completed enrolment in 50 centres worldwide. COMBINE-INTERVENE is the first trial evaluating the impact of a revascularisation strategy that targets lesions that are either severely ischaemic or carry an OCT-assessed VP versus revascularisation based on ischaemia alone. The trial is powered for superiority. (ClinicalTrials.gov: NCT05333068).",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.4244/EIJ-D-26-00702",
+  "rec": "[recuperado por Crossref]"
+ },
+ {
+  "idx": 77,
+  "journal": "EuroIntervention",
+  "title": "Microvascular resistance reserve and myocardial mass",
+  "ptypes": [
+   "journal-article"
+  ],
+  "abstract": "",
+  "oblig": false,
+  "noabs": true,
+  "doi": "10.4244/EIJ-D-26-00813",
+  "rec": "[recuperado por Crossref]"
+ },
+ {
+  "idx": 78,
+  "journal": "EuroIntervention",
+  "title": "Clinical evaluation of a combined optical coherence tomography and near-infrared autofluorescence imaging catheter",
+  "ptypes": [
+   "journal-article"
+  ],
+  "abstract": "",
+  "oblig": false,
+  "noabs": true,
+  "doi": "10.4244/EIJ-D-26-00249",
+  "rec": "[recuperado por Crossref]"
+ },
+ {
+  "idx": 79,
+  "journal": "Atherosclerosis",
+  "title": "Persistence of Endothelial Inflammation in Atherosclerosis: Metabolic–Epigenetic Mechanisms and Implications for Residual Cardiovascular Risk",
+  "ptypes": [
+   "journal-article"
+  ],
+  "abstract": "",
+  "oblig": false,
+  "noabs": true,
+  "doi": "10.1016/j.atherosclerosis.2026.121979",
+  "rec": "[recuperado por Crossref]"
+ },
+ {
+  "idx": 80,
+  "journal": "JACC Adv",
+  "title": "Clinical Trajectory and Cardiovascular Magnetic Resonance Predictors of Heart Failure Progression in Non-Obstructive Hypertrophic Cardiomyopathy",
+  "ptypes": [
+   "journal-article"
+  ],
+  "abstract": "",
+  "oblig": false,
+  "noabs": true,
+  "doi": "10.1016/j.jacadv.2026.103535",
+  "rec": "[recuperado por Crossref]"
+ }
+]

@@ -1,0 +1,225 @@
+[
+ {
+  "idx": 34,
+  "journal": "BMJ",
+  "title": "Rethinking trial design to evaluate digital interventions for multimorbidity.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Traditional randomised controlled trials to assess effectiveness are poorly suited to dynamic, adaptive, and rapidly evolving digital interventions and the heterogeneity of people with multimorbidity, write Laura J Gray and colleagues, proposing alternative study designs",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1136/bmj-2026-101405",
+  "rec": ""
+ },
+ {
+  "idx": 35,
+  "journal": "Circulation",
+  "title": "Trial Eligibility Associates With Survival but Not Other Treatment Responses in Pulmonary Arterial Hypertension.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Over the prior 3 decades, treatments for pulmonary arterial hypertension (PAH) have evolved to now include vasodilator and activin signaling inhibitor therapies. The key trials used to justify licensing of these therapies have strict patient enrollment criteria. Here, we investigate whether treatment outcomes differ by clinical eligibility for patients with PAH when analyzed using three large international cohorts. METHODS: We interrogated the UK National Cohort Study of Idiopathic and Heritable PAH, UK ASPIRE (Assessing the Spectrum of Pulmonary Hypertension in a Referral Centre), and French pulmonary hypertension registries. We investigated a population of 4689 patients with PAH for eligibility from 6 major PAH drug trials (SERAPHIN [Study With an Endothelin Receptor Antagonist in Pulmonary Arterial Hypertension to Improve Clinical Outcome], GRIPHON [A multicenter, double-blind, placebo-controlled Phase 3 study to demonstrate the efficacy and safety of ACT-293987 (Selexipag) in patients with pulmonary arterial hypertension], AMBITION [A Study of First-Line Ambrisentan and Tadalafil Combination Therapy in Subjects With Pulmonary Arterial Hypertension (PAH)], TRITON [Efficacy and Safety of Initial Triple Versus Initial Dual Oral Combination Therapy in Patients With Newly Diagnosed Pulmonary Arterial Hypertension], PULSAR [A Phase 2 Study of Sotatercept for the Treatment of Pulmonary Arterial Hypertension], and STELLAR [A Study of Sotatercept for the Treatment of Pulmonary Arterial Hypertension (MK-7962-003/A011-11)]). Subsequently, we investigated differences in short-term and long-term outcomes between eligible and noneligible patients. RESULTS: From a total of 4689 patients with PAH, 49% (range, 28%- 85%) of registry patients enrolled would not have been eligible to participate in clinical trials. Reasons for exclusion from trials varied, but a 6-minute walk distance out of range for trial enrollment was most common. Trial eligibility did not associate with significant differences in clinical worsening in any analysis or differences in 6-minute walk distance except in the GRIPHON analysis (eligible, 42 m versus ineligible 26 m; false discovery rate: 0.0005). Trial-eligible populations, however, had significantly better long-term survival than trial-ineligible populations across the 3 cohorts: the UK Cohort, ASPIRE registry, and French pulmonary hypertension registry. CONCLUSIONS: In 3 large PAH registries, many patients receiving approved, commissioned treatments would not have been eligible for the corresponding foundational licensing studies. The preservation of treatment response as measured by regulatory approved end points, 6-minute walk distance, and time to clinical worsening strongly supports less restrictive trial entry criteria. The implications for the observed differences in long-term mortality between trial-eligible and trial-ineligible populations need further consideration.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCULATIONAHA.126.081089",
+  "rec": ""
+ },
+ {
+  "idx": 36,
+  "journal": "Heart Rhythm",
+  "title": "In Vivo Lesion Formation With a Next-Generation Variable-Loop Pulsed Field Ablation System: Effects of Tissue Contact and Repeat Dosing.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Catheter-tissue contact influences pulsed field ablation (PFA), but its relationship with chronic lesion completeness requires characterization with shortened pulse sequences. OBJECTIVE: To evaluate contact-dependent chronic atrial lesion formation and explore repeat dosing and interval effects on acute ventricular geometry with Sequence 2 (Seq2). METHODS: Six swine underwent PFA; five completed three-week follow-up. Each ablation comprised four applications over approximately 3.8 seconds. Global contact was classified intraprocedurally; electrode-level coverage was assessed retrospectively using predefined grades. A terminal ventricular experiment compared one ablation, two consecutive ablations, and two separated by ten minutes, with assessment approximately two hours later. RESULTS: Thirty-five chronic atrial lesions were analyzed. Transmurality was 63.6%, 100%, and 100% across no/minimum-contact, consistent-contact, and tissue-tenting groups (P=.013); gap-free rates were 40.0%, 61.5%, and 100% (P=.007). Adequate-contact coverage was higher in transmural and gap-free lesions. All 29 lesions with coverage ≥30% were transmural, and all 10 with coverage ≥70% were gap-free. Ventricular depth was evaluable in 16 lesions; width and length in 13. Median maximum widths were 9.0, 14.0, and 13.0 mm after single, consecutive repeat, and delayed repeat ablation, respectively (P=.022). Maximum depth did not differ significantly (P=.258), whereas exploratory serial-depth analysis suggested greater depth with repeat dosing (estimated difference, 0.74 mm; P=.041). No clear difference was detected between repeat schedules. CONCLUSION: Electrode-level contact coverage was associated with chronic atrial lesion completeness with Seq2. Repeat dosing was associated with greater acute ventricular width and a possible increase in depth, with no clear difference detected between consecutive and 10-minute-delayed delivery.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.045",
+  "rec": ""
+ },
+ {
+  "idx": 37,
+  "journal": "Nat Cardiovasc Res",
+  "title": "TM6SF2 is a cholesterol-bound homomultimeric ER membrane protein that binds apoB and is required for bulk lipidation of VLDL.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "A missense variant in TM6SF2 (transmembrane 6 superfamily member 2, TM6SF2E167K) is a major risk factor for steatotic liver disease, while protecting against coronary artery disease. TM6SF2 is a polytopic resident protein of the smooth endoplasmic reticulum and endoplasmic reticulum-Golgi intermediate compartment that promotes lipidation of hepatic apolipoprotein B (apoB)-containing lipoproteins before secretion into the circulation. Here we used cryo-electron microscopy to determine the structures of mouse TM6SF2 and TM6SF2E167K. TM6SF2 comprises ten transmembrane helices that bind a single cholesterol molecule within a transmembrane cavity. The protein assembles into homodimers and homotetramers that interact with apoB. Structural and biochemical analyses show that the E167K substitution reduces cholesterol binding and apoB interaction without disrupting overall protein structure. Expression of wild-type, but not mutant, TM6SF2 restores very low-density lipoprotein-triglyceride secretion in TM6SF2-deficient hepatocytes. Together, these findings establish the structural framework for the bulk lipidation step in hepatic very low-density lipoprotein biogenesis, the principal pathway for hepatic triglyceride export into the circulation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s44161-026-00913-4",
+  "rec": ""
+ },
+ {
+  "idx": 38,
+  "journal": "JACC Cardiovasc Imaging",
+  "title": "Coronary Calcium Risk Equivalence in Diabetes: The MESA Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Coronary artery calcium (CAC) and diabetes independently predict cardiovascular events. In individuals without diabetes, a CAC score ≥300 Agatston Units (AU) identifies a high-risk state; the CAC burden conferring an equivalent absolute risk in diabetes is undefined. OBJECTIVES: The aim of this study was to estimate the CAC score at which the covariate-standardized absolute cardiovascular risk in diabetes equals that of nondiabetic individuals with CAC scores ≥300 AU. METHODS: A total of 6,772 participants in MESA (Multi-Ethnic Study of Atherosclerosis) without clinical cardiovascular disease (CVD) were studied at baseline (2000-2002) and followed until December 2021. Covariate-standardized 10-year cumulative incidence was estimated by g-computation from cause-specific hazard models accounting for the competing risk for noncardiovascular death. The risk-equivalence threshold was derived on the absolute-risk scale, with 2-sided CIs from bootstrapping the full estimation pipeline across 20 imputed data sets. RESULTS: Standardized 10-year hard CVD risk was 11.1% (95% CI: 9.4-13.0) in nondiabetic participants with CAC scores ≥300 AU. Participants with diabetes reached this risk at a CAC score of 46 AU (95% CI: 8-146 AU); for hard coronary heart disease, the threshold was ~104 AU (95% CI: 25-301 AU). Diabetes with a CAC score of 1 to 99 AU did not reach the anchor (10.3%; 95% CI: 7.9%-13.3%). Diabetes conferred an approximately constant absolute risk increment across CAC strata (hard CVD: 2.7%-7.1%; heterogeneity P = 0.434). Findings remained unchanged when nondiabetic participants were censored at the incidence of diabetes. CONCLUSIONS: On the absolute-risk scale, diabetes substantially lowered the CAC burden, with risk reaching that of nondiabetic individuals with CAC scores ≥300 AU, to ~100 AU for hard coronary heart disease and lower for hard CVD, suggesting that high-risk CAC strata in diabetes occur at substantially lower calcium burdens than the CAC ≥300 AU threshold applied to the general population. A CAC score of 0 AU continued to identify a comparatively lower risk subgroup within diabetes.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcmg.2026.10.017",
+  "rec": ""
+ },
+ {
+  "idx": 39,
+  "journal": "Heart Rhythm",
+  "title": "Amplified P-Wave Duration Identifies PVI-Only Responders Across Sex-Specific Atrial Remodeling Phenotypes.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Outcomes after pulmonary vein isolation(PVI) differ between women and men with atrial fibrillation(AF), reflecting sex-specific patterns of left atrial(LA) remodeling. However, invasive substrate characterization is not routinely available before ablation. Amplified P-wave duration(APWD), a non-invasive marker of atrial conduction delay, may integrate the functional consequences of atrial dilation and low-voltage substrate and identify patients likely to respond to PVI-only. OBJECTIVES: To determine whether APWD predicts arrhythmia recurrence after PVI alone and reflects sex-specific left atrial (LA) remodeling phenotypes. METHODS: We studied 278 patients (100 women, 178 men) undergoing first-time circumferential PVI without additional substrate modification. High-density LA voltage mapping was performed during sinus rhythm. CARTO-derived LA volume(LAV), global mean bipolar voltage(GMV), and low-voltage substrate(LVS) were quantified. APWD was measured from digitally amplified 12-lead electrocardiograms before PVI. RESULTS: Men had larger LAV, whereas women had larger LVS and lower GMV. APWD was similar between sexes. At 24 months, arrhythmia-free survival was lower in women. APWD predicted recurrence in both sexes. In men, APWD values of 140-150, 160-170, and 180-190 ms corresponded to approximately 75%, 50%, and 25% estimated arrhythmia-free survival. In women, corresponding APWD ranges were 130-140, 160-170, and 180-190 ms. These APWD-based risk gradients were observed alongside different sex-stratified invasive remodeling patterns, with greater prognostic relevance of atrial dilation in men and low-voltage substrate in women. CONCLUSIONS: APWD non-invasively predicts recurrence after PVI-only in both sexes. Although invasive remodeling differs by sex, APWD provides a shared marker for individualized estimation of post-PVI rhythm outcome and may help identify PVI-only responders.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.043",
+  "rec": ""
+ },
+ {
+  "idx": 40,
+  "journal": "J Am Heart Assoc",
+  "title": "Reduced Left Ventricular Ejection Fraction on Outcomes After Left Atrial Appendage Closure.",
+  "ptypes": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "abstract": "BACKGROUND: Patients with reduced left ventricular ejection fraction (LVEF) have been underrepresented in randomized trials of left atrial appendage closure (LAAC). This study evaluated clinical outcomes after LAAC according to baseline LVEF. METHODS: This retrospective analysis used data from the multicenter OCEAN (Optimized Catheter Valvular Intervention)-LAAC registry. A total of 2064 patients who underwent LAAC and had available baseline echocardiographic LVEF were analyzed. Of these, 131 patients (6.3%) had LVEF<40% and 1933 (93.7%) had LVEF ≥40%. Procedural and follow-up clinical outcomes were compared between the 2 LVEF groups. RESULTS: Device implantation success was similarly high in the LVEF<40% and LVEF ≥40% groups (97.7% versus 97.9%, P=0.751), and device and technical success were comparable. However, procedural success was lower in patients with LVEF<40% (90.8% versus 96.0%, P=0.009), mainly because of more frequent early complications, particularly in-hospital bleeding (4.6% versus 1.2%, P=0.001). During follow-up, patients with LVEF<40% had significantly higher incidences of all-cause death and heart failure hospitalization, whereas device-related thrombus, stroke, and bleeding outcomes did not differ significantly between groups. Restricted cubic spline analyses showed that lower LVEF was associated with higher hazards of death and heart failure hospitalization, but not stroke, bleeding, or device-related thrombus. LVEF per 10% increase was independently associated with lower risks of all-cause death (P=0.011) and heart failure hospitalization (P=0.005), whereas stroke, bleeding, and device-related thrombus showed no significant association across the full LVEF spectrum. CONCLUSIONS: Reduced LVEF identified a high-risk phenotype after contemporary LAAC, characterized by excess death, heart failure hospitalization, and early bleeding events despite preserved procedural feasibility and no apparent excess in stroke or device-related thrombus.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.052572",
+  "rec": ""
+ },
+ {
+  "idx": 41,
+  "journal": "Eur Heart J",
+  "title": "Heart failure: 30-year evolving trends from the Italian Network of Heart Failure registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Heart failure (HF) management has evolved dramatically over the past three decades, showing diverging mortality trends. This article described the 30-year temporal trajectories of clinical characteristics, therapeutic strategies, and outcomes in an unselected cohort of HF patients in Italy. METHODS: A total of 37 523 patients were enrolled in the prospective, multicentre Italian Network of HF registry between 1995 and 2025. Patients were stratified into three clinical eras: 1995-2000, 2001-2015, and 2016-2025. Temporal outcome trends were evaluated using sequential multivariable Cox proportional hazards models and Poisson regression to calculate adjusted average annual percent change (AAPC). RESULTS: Over the 30-year period, the HF population grew older and accumulated a significantly higher burden of metabolic and non-cardiovascular comorbidities, with obesity and diabetes nearly doubling. Patients in recent eras shifted proportionally towards HF with preserved ejection fraction. There was successful adoption of guideline-directed medical therapies, including a rapid uptake of sacubitril/valsartan and sodium-glucose co-transporter type 2 inhibitors. All-cause death risk was lower over time (AAPC -1.23%, P < .001), driven by a marked annual lower risk in cardiovascular death (AAPC -2.42%, P < .001), while non-cardiovascular death showed no significant association (AAPC -0.05, P = .938). Although HF hospitalization risk was lower over time (AAPC -1.91%, P < .001), the risk of all-cause hospitalization remained stable (AAPC +0.10%, P = .619) due to a significantly higher risk in non-HF hospitalizations (AAPC +0.73%, P = .003). CONCLUSIONS: Over the past 30 years, the Italian HF population has aged and become clinically more complex. Despite this heightened baseline risk, significantly lower risk in cardiovascular and all-cause mortality has been observed. This extended survival likely led to a significant rise in the risk of non-HF-related hospitalizations.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag888",
+  "rec": ""
+ },
+ {
+  "idx": 42,
+  "journal": "Eur Heart J",
+  "title": "Clinical, genetic, and methodological considerations in the design and conduct of interventional studies in rare cardiovascular diseases.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Development of novel therapies for rare cardiovascular diseases faces unique challenges due to small patient populations and disease heterogeneity. This scientific statement discusses the design and conduct of interventional studies in these conditions, with a focus on adaptations needed across all trial phases, from preclinical models to post-marketing surveillance. Particular emphasis is given to the use of alternative and innovative trial designs, alternative endpoints, use of data from harmonized natural history registries, and genotype-phenotype-integrated patient selection. The scientific statement also reviews regulatory frameworks, ethical considerations in paediatric populations, and the integration of digital technologies, model-informed drug development, and in silico approaches to improve trial efficiency and evidence generation. The document highlights the importance of collaboration between academia, industry, regulators, and patients in developing coherent frameworks that enable feasible, ethical, and scientifically rigorous trials to propel the discovery and implementation of new therapies for patients with rare and inherited cardiovascular diseases.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag953",
+  "rec": ""
+ },
+ {
+  "idx": 43,
+  "journal": "Europace",
+  "title": "Diagnosis-to-Ablation Time and Outcomes After Atrial Fibrillation Ablation: A Systematic Review and Meta-Analysis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Diagnosis-to-ablation time (DAT) may influence outcomes after catheter ablation for atrial fibrillation (AF), but relevant thresholds and effects across clinical endpoints remain uncertain. METHODS: Major databases were systematically searched through February 10, 2026, for studies of adults undergoing first AF catheter ablation reporting outcomes by DAT categories. The primary outcome was AF or atrial tachyarrhythmia (ATA) recurrence after the blanking period. Secondary outcomes included all-cause mortality, cardiovascular mortality, stroke, heart failure hospitalization, cardiovascular hospitalization, and all-cause hospitalization. Hazard ratios and odds ratios for longer versus shorter DAT were pooled using inverse variance methods. RESULTS: Forty-one studies including 78,880 patients were analyzed. Longer DAT groups had greater AF burden and duration. Longer DAT was associated with higher AF/ATA recurrence across all thresholds: beyond 6 months vs within 6 months (HR 1.63, 95% CI 1.22-2.17), beyond 1 year vs within 1 year (HR 1.46, 95% CI 1.33-1.61; OR 1.76, 95% CI 1.54-2.02), beyond 2 years vs within 2 years (HR 1.38, 95% CI 1.14-1.67), beyond 3 years vs within 1 year (HR 1.38, 95% CI 1.29-1.49; OR 1.68, 95% CI 1.37-2.07), and beyond 5 years vs within 1 year (HR 1.38, 95% CI 1.24-1.55). Longer DAT was associated with increased all-cause mortality, stroke, heart failure hospitalization, and cardiovascular hospitalization. CONCLUSION: Longer DAT is associated with higher risks of arrhythmia recurrence, heart failure hospitalization, stroke, and all-cause mortality. These findings support timely consideration of ablation, while further evidence is needed to define the optimal DAT threshold.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/europace/euag316",
+  "rec": ""
+ },
+ {
+  "idx": 44,
+  "journal": "Eur J Prev Cardiol",
+  "title": "The Cardiovascular Prevention Gap in Systemic Lupus Erythematosus: Real-World Evidence from a Large Health System Registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Patients with Systemic Lupus Erythematosus (SLE) have an increased risk of cardiovascular disease due to both traditional risk factors and chronic immune-mediated inflammation. We aimed to evaluate the prevalence of cardiovascular risk factors and atherosclerotic cardiovascular disease (ASCVD) in patients with SLE compared with individuals without rheumatologic disease (RD), and to assess statin use for secondary prevention in both groups. METHODS: Using a large electronic medical record-linked registry from 2016-2022, adult patients with SLE and a comparator group without RD were identified. Cardiovascular risk factors and ASCVD were determined using diagnostic codes. Multivariable logistic regression was performed to evaluate associations. Among patients with established ASCVD, statin use and intensity were analyzed and stratified by age, sex, and race. RESULTS: Patients with SLE demonstrated a higher prevalence of hypertension, diabetes mellitus, hyperlipidemia, obesity, and ASCVD compared with individuals without RD. Hypertension was the most prominent cardiovascular risk factor. Coronary artery disease, peripheral artery disease, and stroke were all more prevalent in the SLE cohort. Despite this elevated cardiovascular burden, patients with SLE and established ASCVD were less likely to receive statin therapy for secondary prevention compared with the no-RD group. This treatment gap persisted across age and sex subgroups without significant racial differences. CONCLUSIONS: Patients with SLE have a substantially greater burden of cardiovascular risk factors and ASCVD yet remain undertreated with statins for secondary prevention. These findings highlight an important gap in cardiovascular preventive care and underscore the need for improved adherence to guideline-directed lipid management in this high-risk population.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag586",
+  "rec": ""
+ },
+ {
+  "idx": 45,
+  "journal": "Circ Res",
+  "title": "Jak2VFClonal Hematopoiesis Worsens Ischemic Stroke Via NETs and Inflammasomes.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: JAK2V617F (JAK2VF) clonal hematopoiesis (CH) is strongly associated with ischemic stroke, but its causal relationship and the underlying mechanisms remain unclear. We aimed to determine whether and how murine JAK2VF CH exacerbates ischemic stroke, the influence of cholesterol, clonal burden, and sex, and concordance with human plasma proteomics. METHODS: Ldlr-/- competitive bone marrow chimeras carrying wild-type or JAK2VF hematopoietic cells were fed chow or a Western-type diet and subjected to photothrombotic stroke. Infarct volume, behavioral outcomes, neutrophil extracellular trap formation, blood-brain barrier disruption, vascular length density, and inflammasome activation were assessed 24 hours after stroke. DNase I and anakinra were used to test the therapeutic relevance of extracellular DNA degradation and IL (interleukin)-1 receptor blockade. An exploratory analysis of 34 prespecified baseline UK Biobank plasma proteins compared 22 JAK2VF carriers with 44 118 no-CHIP controls using multivariable models. RESULTS: In male mice, 20% JAK2VF CH increased infarct volume on Western diet but not on chow. Male mice with 5% JAK2VF CH and female mice with 20% JAK2VF CH also developed larger infarcts on Western diet. JAK2VF ischemic cortex showed increased neutrophil extracellular trap formation, Aim2 and Nlrp3 mRNA, caspase-1 and IL-1β cleavage, and blood-brain barrier disruption, together with reduced vascular length density. DNase I or anakinra reduced infarct volume, improved behavioral outcomes, and reduced neutrophil extracellular trap burden, blood-brain barrier disruption, and inflammasome activation in JAK2VF CH mice. DNase I also restored vascular length density. In humans, JAK2VF carriers had higher relative levels of neutrophil/neutrophil extracellular trap-associated, inflammasome-related, and endothelial activation proteins. CONCLUSIONS: Hematopoietic JAK2VF CH aggravates acute photothrombotic stroke in hypercholesterolemic mice, and intervention studies implicate extracellular chromatin and IL-1 signaling in this response. The human proteomic signature provides exploratory translational concordance. Together, the findings support further investigation of extracellular chromatin degradation and IL-1 blockade as potential therapeutic approaches for acute ischemic stroke in individuals with JAK2VF CH.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCRESAHA.126.329491",
+  "rec": ""
+ },
+ {
+  "idx": 46,
+  "journal": "JACC Adv",
+  "title": "Trends in Atrial Fibrillation Emergency Care in a Large Electronic Health Record Network, 2016-2025.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Atrial fibrillation (AF) is a growing cause of emergency care in the United States, yet contemporary data integrating trends in utilization, patient characteristics, treatment, and disposition are limited. OBJECTIVES: The purpose of this study was to characterize contemporary trends in AF-related emergency department (ED) encounters within a large U.S. electronic health record network. METHODS: This serial cross-sectional study used Epic Cosmos data from adult U.S. ED encounters between 2016 and 2025. Encounters with AF as the primary diagnosis were identified. Annual crude, age-adjusted, and age-specific rates were evaluated using joinpoint regression. Changes in comorbidities, disposition, and selected rate- and rhythm-control therapies were assessed descriptively. RESULTS: Among 378,337,579 eligible adult ED encounters, 1,761,676 had AF as the primary diagnosis. The crude rate increased from 36.9 to 52.5 per 10,000 encounters (annual percentage change: 3.78%; 95% CI: 3.26%-4.30%). After age adjustment, rates also increased (annual percentage change: 1.73%; 95% CI: 1.37%-2.09%). Obesity and all measured cardiovascular, kidney, and metabolic comorbidities became more prevalent over time. Hospital admission declined from 57.4% to 48.6%, while discharge increased from 34.7% to 40.7%. Use of intravenous atrioventricular nodal agents decreased from 67.5% to 64.7%, whereas electrical cardioversion increased from 11.6% to 16.8% and selected antiarrhythmic use increased from 10.7% to 14.8%. CONCLUSIONS: The challenge of AF in the ED increasingly extends beyond rising volume to caring for a more complex population within an evolving acute-care model. These findings provide a contemporary benchmark for efforts to improve care delivery, disposition, and outcomes.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103593",
+  "rec": ""
+ },
+ {
+  "idx": 47,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Clinical Trajectories of Stroke, Major Bleeding, and Death in Patients With Atrial Fibrillation: A Multi-state Analysis From the GLORIA-AF Registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: To characterize clinical trajectories involving stroke, major bleeding and all-cause death, and quantify mortality by preceding state among patients with newly diagnosed atrial fibrillation (AF). METHODS: We specified a five-state multi-state model: State 0, event-free AF; State 1, stroke only; State 2, major bleeding only; State 3, both stroke and major bleeding; and State 4, all-cause death using prospectively collected GLORIA-AF Phase II/III. We quantified state entry, clinical pathways, transition-specific incidence rates, Aalen-Johansen state occupation probabilities, and mortality by preceding state. Patients were followed prospectively for a maximum of 3 years. RESULTS: Among 26,046 patients (70.1 [10.3] years; 11,667 [44.8%] women), 494 (1.90%), 695 (2.67%), 174 (0.67%), and 2,237 (8.59%) entered the stroke-only, major-bleeding-only, combined-event, and death states, respectively. The most frequent first transition was all-cause death (1,820 [6.99%]) while most patients remained alive and event-free until censoring (22,920 [88.00%]). At 3 years, state occupation probabilities were 87.21% for event-free AF, 1.23% for stroke only, 1.96% for major bleeding only, 0.41% for both events, and 9.18% for death. Mortality differed substantially by preceding clinical state: 6.99% from event-free AF, 33.60% after stroke, 25.18% after major bleeding, and 43.68% after both events. CONCLUSIONS: Among patients with newly diagnosed AF, all-cause death was the leading first transition, major bleeding occurred more frequently than stroke, and subsequent all-cause death was highest after both events. The multi-state framework captures competing and sequential stroke and major bleeding with death as the terminal outcome, providing empirical real-world insights into sequential risk trajectories and highlighting the higher mortality observed in post-event clinical states.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag600",
+  "rec": ""
+ },
+ {
+  "idx": 48,
+  "journal": "Circ Heart Fail",
+  "title": "Hepatic Fibrosis Scores in Heart Failure With Preserved Ejection Fraction: Prognostic Significance and Proteomic Pathways.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Multiple organ morbidity is a key determinant of prognosis in heart failure (HF) with preserved ejection fraction (HFpEF). Although many risk factors for HFpEF also increase the risk of hepatic steatosis/fibrosis, cardio-hepatic interactions remain unclear. We therefore compared the prognostic significance of commonly used hepatic steatosis/fibrosis indices and explored their associated proteomic signatures in HFpEF. METHODS: We evaluated the prognostic relevance of 3 indices of hepatic steatosis/fibrosis (fibrosis-4 index, NAFLD fibrosis score [NFS], and hepatic steatosis index) among 3222 participants with HFpEF enrolled in the TOPCAT trial (Treatment of Preserved Cardiac Function Heart Failure With an Aldosterone Antagonist). In a subset of 214 participants, we evaluated associations between NFS and plasma proteins quantified using SomaScan v4 and performed pathway analyses. We derived a proteomic score to predict NFS using penalized regression and examined its association with HF outcomes in the TOPCAT and external HFpEF cohorts (n=560). RESULTS: Among the 3 indices, NFS consistently showed prognostic value for all-cause death (standardized hazard ratio, 1.23 [95% CI, 1.05-1.45]; P=0.013) and death or HF admission (standardized hazard ratio, 1.32 [95% CI, 1.17-1.49]; P<0.001). We identified 70 plasma proteins significantly associated with NFS, including leptin (β=0.467, P<0.001), fatty acid-binding protein 3 (β=0.372; P<0.001), and apolipoprotein M (β=-0.365; P<0.001). Pathway analysis indicated that the NFS is associated with extracellular matrix remodeling, lipid and energy metabolism, and IGF (insulin-like growth factor) axis signaling. The NFS proteomic score showed consistent associations with adverse outcomes across cohorts. CONCLUSIONS: In HFpEF, higher NFS was consistently associated with adverse outcomes and linked to a plasma proteomic profile reflecting lipid metabolism, extracellular matrix remodeling/fibrosis, and altered IGF-related signaling. These findings suggest that a higher NFS in HFpEF is not merely a clinical score but may reflect an underlying molecular phenotype in which systemic metabolic stress and fibrotic remodeling converge, potentially involving the liver and adipose tissue in addition to the myocardium.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCHEARTFAILURE.126.014643",
+  "rec": ""
+ },
+ {
+  "idx": 49,
+  "journal": "JACC Adv",
+  "title": "A Digital Remote Monitoring Pathway Post-Percutaneous Coronary Intervention Improves Risk-Factor Control: A Quasirandomized Controlled Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Post-percutaneous coronary intervention (PCI) care is often undermined by poor medication adherence, inconsistent risk-factor monitoring, and low cardiac rehabilitation (CR) participation, contributing to readmissions and recurrent major adverse cardiovascular events (MACE). OBJECTIVES: The objective of the study was to evaluate whether a digital care pathway combining remote blood pressure (BP) and weight monitoring with 2-way text messaging improves risk-factor control, engagement, and outcomes compared with standard of care after PCI. METHODS: This single-center, quasirandomized controlled trial enrolled 200 adults undergoing elective or emergent PCI between February 2024 and February 2025. Device-group patients received a cellular-hub BP/weight monitor, automated text messaging, and navigator-led triage of abnormal readings. Primary outcomes were 3-month BP and weight changes, 30-day follow-up, and medication adherence; secondary outcomes included 30-day readmission, CR enrollment, low-density lipoprotein (LDL), and MACE. RESULTS: At 3 months, the device group had greater reductions in office systolic BP (-11.1 vs -2.5 mm Hg; P < 0.001), with concordant home readings, and LDL (-37.7 vs -10.4 mg/dL; P < 0.001); weight change was similar. Dual antiplatelet therapy adherence was higher (98.7% vs 78.8%; P < 0.001), and 30-day follow-up trended higher (84.8% vs 75.6%; P = 0.056). Readmission and CR enrollment did not differ. One-year MACE was 17.5% vs 19.5% (P = 0.679). Exploratory post hoc analysis showed fewer deaths with the device (1 vs 5; P = 0.040). Of 178 abnormal-vital alerts, 5.1% required physician escalation; satisfaction was high (4.5/5.0). CONCLUSIONS: In this open-label, quasirandomized study, a digital post-PCI pathway was associated with lower systolic blood pressure and LDL cholesterol and better dual antiplatelet therapy adherence, without differences in follow-up, readmission, or MACE.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103571",
+  "rec": ""
+ },
+ {
+  "idx": 50,
+  "journal": "Heart Rhythm",
+  "title": "Testosterone Attenuates Neural and Electrophysiological Remodeling in Heart Failure with Preserved Ejection Fraction.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: High-cholesterol (HC) diet feeding induces heart failure with preserved ejection fraction (HFpEF) in female but not male rabbits. OBJECTIVES: To test the hypothesis that testosterone supplementation can attenuate neural and electrophysiological remodeling in female rabbits with HFpEF. METHODS: Thirteen adult female rabbits were fed an HC diet for 8 weeks. Among them, 7 received subcutaneous testosterone pellet implantation immediately before the commencement of the HC diet (HC+T). Transthoracic echocardiography, serum biomarkers, optical mapping, histological examination of the stellate ganglion (SG), and neuECG recordings were performed. RESULTS: HC rabbits developed significant diastolic dysfunction, with increased E/e' ratio and N-terminal pro-B-type natriuretic peptide (NT-proBNP) plasma concentrations, whereas testosterone supplementation attenuated these changes (E/e': p<0.001; ΔNT-proBNP: p=0.008). Optical mapping demonstrated a faster global ventricular conduction velocity in HC+T than in HC (p<0.001). HC+T hearts demonstrated shorter action potential duration (APD80, p=0.042) and shorter intracellular calcium transient duration (CaᵢTD80, p<0.001), as well as less apamin-induced APD80 and CaᵢTD80 prolongation than HC hearts. During induced ventricular fibrillation, HC+T exhibited fewer phase singularities than HC (p=0.012). The percentage of damaged neurons was significantly less in HC+T than in HC (p = 0.016). neuECG recording in the HC+T group showed significantly lower heart rate and skin sympathetic nerve activity (SKNA) burst frequency at week 8 than baseline, but no change in average SKNA. CONCLUSIONS: Female rabbits developed an HFpEF-like phenotype after 8 weeks of HC diet feeding. Testosterone supplementation attenuated HC diet-induced diastolic dysfunction, NT-proBNP elevation, neural and electrophysiological remodeling.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.048",
+  "rec": ""
+ }
+]
