@@ -527,6 +527,41 @@ SCRIPT = """<script>
   h.addEventListener('click',function(e){var b=e.target.closest('button');if(!b){if(e.target===h)h.remove();return;}
    var c=b.getAttribute('data-c'); if(c==='x'){h.remove();return;} copia(c==='w'?WEB:url);});
  }
+ /* AVISO SOLO PARA EL VISOR DE WHATSAPP/ARCHIVOS DEL iPHONE (7/12/2026). Ese visor no suena
+    (ni voz ni audio grabado: «error 4») y no abre enlaces. Se detecta por iOS sin «Safari/» en
+    el userAgent y archivo local (no http): en Safari, Chrome, el Mac y los ordenadores NO sale. */
+ (function(){
+  var ua=navigator.userAgent;
+  var visor=/iPhone|iPad|iPod/.test(ua)&&!/Safari\//.test(ua)&&!/CriOS|FxiOS|EdgiOS/.test(ua)&&!/^https?:/.test(location.protocol);
+  if(!visor) return;
+  var en=(document.documentElement.getAttribute('lang')||'es')==='en';
+  var st=document.createElement('style');
+  st.textContent='#visorwa{background:#fff4d6;border-bottom:2px solid #e0a800;padding:12px 14px;font-family:Arial,Helvetica,sans-serif;color:#3a2e00;}'
+   +'#visorwa p{margin:0 0 8px;font-size:15px;line-height:1.4;} #visorwa b{color:#16202e;}'
+   +'#visorwa .vu{display:block;width:100%;box-sizing:border-box;font-size:13px;padding:8px;border:1px solid #e0c56a;border-radius:8px;margin:0 0 8px;background:#fff;color:#16202e;-webkit-user-select:all;user-select:all;}'
+   +'#visorwa button{font-size:15px;padding:10px 14px;border-radius:9px;border:none;background:#16202e;color:#fff;font-weight:700;width:100%;}'
+   +'#visorwa .vok{margin:6px 0 0;font-size:13px;color:#0f7a4f;text-align:center;min-height:1em;}';
+  document.head.appendChild(st);
+  var b=document.createElement('div'); b.id='visorwa';
+  b.innerHTML='<p><b>'+(en?'Open it in Safari to listen to the audio and open the links.':'Ábrelo en Safari para escuchar el audio y abrir los enlaces.')+'</b> '
+   +(en?'This WhatsApp viewer plays no sound and blocks links. Copy the address and paste it into Safari:':'Este visor de WhatsApp no reproduce sonido ni abre enlaces. Copia la dirección y pégala en Safari:')+'</p>'
+   +'<input class="vu" readonly><button type="button">'+(en?'Copy the address for Safari':'Copiar la dirección para Safari')+'</button><p class="vok"></p>';
+  document.body.insertBefore(b,document.body.firstChild);
+  var inp=b.querySelector('.vu'); inp.value=WEB;
+  b.querySelector('button').addEventListener('click',function(){
+   inp.focus(); inp.select(); try{inp.setSelectionRange(0,WEB.length);}catch(e){}
+   var ok=false; try{ok=document.execCommand('copy');}catch(e){}
+   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(WEB).then(function(){},function(){});ok=true;}
+   b.querySelector('.vok').textContent=ok?(en?'Copied. Open Safari and paste it in the address bar.':'Copiada. Abre Safari y pégala en la barra de direcciones.'):(en?'Press and hold the address above to copy it.':'Mantén pulsada la dirección de arriba para copiarla.');
+  });
+  /* un toque en cualquier botón de audio lleva al aviso en vez de quedarse mudo */
+  window.addEventListener('click',function(e){
+   var a=e.target.closest&&e.target.closest('.abtn'); if(!a) return;
+   e.preventDefault(); e.stopPropagation(); if(e.stopImmediatePropagation) e.stopImmediatePropagation();
+   try{b.scrollIntoView({behavior:'smooth',block:'start'});}catch(x){window.scrollTo(0,0);}
+   b.style.outline='3px solid #e0a800'; setTimeout(function(){b.style.outline='';},1600);
+  },true);
+ })();
  var nlT=null; function nlNo(){ if(nlT){clearTimeout(nlT);nlT=null;} }
  window.addEventListener('pagehide',nlNo); window.addEventListener('blur',nlNo);
  document.addEventListener('visibilitychange',function(){if(document.visibilityState!=='visible')nlNo();});
