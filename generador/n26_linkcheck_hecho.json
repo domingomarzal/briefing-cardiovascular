@@ -1,0 +1,15 @@
+{
+ "numero": 26,
+ "revisado": "2026-12-07 09:30 (Mac, Chrome real)",
+ "total": 36,
+ "abren_en_navegador": 26,
+ "rotos_y_corregidos": {
+  "a3": "S2772963X26009609", "a4": "S2772963X26009932", "a7": "S1936878X2600639X",
+  "a10": "S2772963X26010070", "a16": "S2405500X26010443", "a23": "S1936878X26005772",
+  "a25": "S2772963X26009993", "a26": "S2772963X2601001X", "a29": "S1936879826029286"
+ },
+ "nota_rotos": "9 enlaces de jacc.org daban 'Page Not Found'; pasados a ScienceDirect por PII (enlaces_directos.py 26 --pii). PII comprobado contra Crossref (verifica_enlaces.py 26: 36/36).",
+ "cloudflare_verificado_por_pii": {"a24": "Atherosclerosis, PII S0021915026013420 = alternative-id en Crossref"},
+ "destacado_o_top3_afectados": false,
+ "borrador_gmail": "sin cambios (ningún enlace corregido está en el Destacado a32 ni en el Top 3 a1, a11, a33)"
+}
