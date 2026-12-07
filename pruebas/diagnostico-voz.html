@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico de voz · iPhone</title>
+<style>
+body{font:17px -apple-system,system-ui,sans-serif;margin:0;padding:16px;background:#f4f6f9;color:#16202e}
+h1{font-size:21px;margin:0 0 6px} p{margin:6px 0 12px;line-height:1.4}
+button{display:block;width:100%;margin:9px 0;padding:14px;font:600 17px -apple-system,system-ui,sans-serif;border:0;border-radius:12px;background:#1f4e8c;color:#fff;text-align:left}
+button b{display:inline-block;min-width:26px}
+button.g{background:#2e7d4f}
+#log{background:#fff;border:1px solid #d5dbe4;border-radius:10px;padding:10px;font:13px ui-monospace,Menlo,monospace;white-space:pre-wrap;min-height:90px;margin-top:12px}
+</style></head><body>
+<h1>Diagnóstico de voz</h1>
+<p>Ábrela en <b>Safari</b>. Toca los botones <b>de uno en uno</b>, esperando unos segundos entre uno y otro, y dime <b>qué números suenan</b>. Después, una captura de la caja blanca de abajo.</p>
+<button id="b1"><b>1</b> Voz, como la usa el Briefing</button>
+<button id="b2"><b>2</b> Voz en «modo reproducción»</button>
+<button id="b3"><b>3</b> Voz, desbloqueando antes el sonido</button>
+<button id="b4" class="g"><b>4</b> Pitido (motor de sonido web)</button>
+<button id="b5" class="g"><b>5</b> Pitido en «modo reproducción»</button>
+<button id="b6" class="g"><b>6</b> Pitido (reproductor normal)</button>
+<div id="log">Si esta caja no cambia, el JavaScript no se está ejecutando.</div>
+<script>
+(function(){
+  var L=document.getElementById('log'); L.textContent='';
+  function log(t){ L.textContent += t + '\n'; }
+  var ua=navigator.userAgent, SS=window.speechSynthesis;
+  log((/CriOS/.test(ua)?'Chrome iOS':(/Safari\//.test(ua)?'Safari':'visor integrado'))+' · iOS '+((ua.match(/OS (\d+_\d+)/)||[])[1]||'?'));
+  log('voz web: '+(SS?'sí':'NO')+' · modo reproducción: '+(navigator.audioSession?('sí ('+navigator.audioSession.type+')'):'no disponible'));
+  function nv(){ try{ var v=SS.getVoices()||[]; return v.length+' voces, '+v.filter(function(x){return /^es/i.test(x.lang)}).length+' en español'; }catch(e){ return 'error'; } }
+  if(SS){ log('al cargar: '+nv()); setTimeout(function(){ log('a los 1,5 s: '+nv()); },1500); }
+  function vozES(){ var v=(SS.getVoices()||[]).filter(function(x){return /^es/i.test(x.lang)});
+    var m=v.filter(function(x){return /m[oó]nica/i.test(x.name)})[0]; return m||v[0]||null; }
+  function habla(n){
+    if(!SS){ log(n+': no hay voz web'); return; }
+    var u=new SpeechSynthesisUtterance('Prueba número '+n+' del Briefing Cardiovascular.');
+    u.lang='es-ES'; u.rate=0.94; var v=vozES(); if(v) u.voice=v;
+    var t0=Date.now();
+    u.onstart=function(){ log(n+': empieza ('+(Date.now()-t0)+' ms)'+(v?' · '+v.name:'')); };
+    u.onend=function(){ log(n+': termina'); };
+    u.onerror=function(e){ log(n+': ERROR '+(e.error||'?')); };
+    if(SS.speaking||SS.pending) SS.cancel();
+    SS.speak(u);
+    setTimeout(function(){ log(n+': a los 2 s hablando='+SS.speaking+' pendiente='+SS.pending+' pausa='+SS.paused); },2000);
+  }
+  function modo(){ try{ if(navigator.audioSession){ navigator.audioSession.type='playback'; log('modo reproducción → '+navigator.audioSession.type); } else log('modo reproducción no disponible en este iPhone'); }catch(e){ log('modo reproducción: '+e.message); } }
+  function wav(sec,freq,vol){ var sr=8000,n=Math.round(sr*sec),buf=new ArrayBuffer(44+n*2),d=new DataView(buf);
+    function w(o,s){for(var i=0;i<s.length;i++)d.setUint8(o+i,s.charCodeAt(i));}
+    w(0,'RIFF');d.setUint32(4,36+n*2,true);w(8,'WAVE');w(12,'fmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,1,true);
+    d.setUint32(24,sr,true);d.setUint32(28,sr*2,true);d.setUint16(32,2,true);d.setUint16(34,16,true);w(36,'data');d.setUint32(40,n*2,true);
+    for(var i=0;i<n;i++)d.setInt16(44+i*2,Math.sin(2*Math.PI*freq*i/sr)*vol,true);
+    return URL.createObjectURL(new Blob([buf],{type:'audio/wav'})); }
+  var ctx=null;
+  function pitidoWeb(n){ try{ var C=window.AudioContext||window.webkitAudioContext; if(!C){ log(n+': no hay motor de sonido web'); return; }
+      if(!ctx) ctx=new C(); if(ctx.resume) ctx.resume();
+      var o=ctx.createOscillator(), g=ctx.createGain(); o.frequency.value=660; g.gain.value=0.25; o.connect(g); g.connect(ctx.destination);
+      o.start(); o.stop(ctx.currentTime+0.6); log(n+': pitido enviado (estado '+ctx.state+')'); }catch(e){ log(n+': ERROR '+e.message); } }
+  document.getElementById('b1').onclick=function(){ habla(1); };
+  document.getElementById('b2').onclick=function(){ modo(); habla(2); };
+  document.getElementById('b3').onclick=function(){
+    try{ var a=new Audio(wav(0.3,440,1)); a.play().then(function(){ log('3: desbloqueo hecho'); },function(e){ log('3: desbloqueo falló '+e.name); }); }catch(e){ log('3: '+e.message); }
+    habla(3); };
+  document.getElementById('b4').onclick=function(){ pitidoWeb(4); };
+  document.getElementById('b5').onclick=function(){ modo(); pitidoWeb(5); };
+  document.getElementById('b6').onclick=function(){ try{ var a=new Audio(wav(0.6,660,12000));
+      a.onplaying=function(){ log('6: suena'); }; a.onerror=function(){ log('6: error '+(a.error&&a.error.code)); };
+      a.play().catch(function(e){ log('6: BLOQUEADO '+e.name); }); }catch(e){ log('6: '+e.message); } };
+})();
+</script>
+</body></html>
