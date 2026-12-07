@@ -826,7 +826,8 @@ SCRIPT = """<script>
     /* cada audio empieza con el reproductor REPLEGADO: si no, basta desplegarlo
        una vez (para elegir voz) para que aparezca abierto en todos los demás */
     if (bar) bar.classList.remove('open');
-    SS.cancel(); Q = cola(m, r); qi = 0; mode = m; ref = r; btn = b; st = 'playing';
+    if (SS.speaking || SS.pending) SS.cancel();   /* en WebKit, cancel()+speak() seguidos puede quedar mudo */
+    Q = cola(m, r); qi = 0; mode = m; ref = r; btn = b; st = 'playing';
     if (!Q.length){ parar(); return; }
     siguiente(sesion);
   }
@@ -851,7 +852,12 @@ SCRIPT = """<script>
     try { visto = sessionStorage.getItem('brief-chrome-ok') === '1'; } catch(e){}
     /* El criterio NO es la marca del navegador sino si hay voces de Google: hay
        navegadores integrados que se identifican como Chrome y no las traen. */
-    if (visto || hayVozBuena()){ fn(); return; }
+    /* Visor integrado de iOS (WhatsApp, Archivos, Mail): su navegador no lleva «Safari/» en
+       el userAgent y BLOQUEA cualquier salto, también a googlechrome://. Ofrecer Chrome ahí
+       deja el audio mudo (7/12/2026, N26 en WhatsApp): se habla aquí, dentro del mismo toque. */
+    var ua0 = navigator.userAgent;
+    var visorIOS = /iPhone|iPad|iPod/.test(ua0) && !/Safari\//.test(ua0) && !/CriOS|FxiOS|EdgiOS/.test(ua0);
+    if (visto || hayVozBuena() || visorIOS){ fn(); return; }
     pend = fn; document.body.classList.add('ask-chrome');
   }
   document.addEventListener('click', function(ev){
@@ -869,7 +875,22 @@ SCRIPT = """<script>
         if (esIOS){
           /* En iOS Chrome SÍ registra el esquema googlechrome:// */
           window.location.href = 'googlechrome://' + destino.replace(/^https?:\/\//, '');
-          setTimeout(function(){ if (pend) pend(); pend = null; }, 1500);
+          /* Si Chrome no se abre (no está instalado o el visor bloquea el salto), seguimos
+             aquí. iOS solo deja hablar dentro de un toque: un speak() desde un temporizador
+             se descarta en silencio, así que se ofrece un botón «Pulsa para escuchar». */
+          var fnp = pend; pend = null;
+          setTimeout(function(){
+            if (document.hidden || !fnp) return;
+            var es = lang() === 'es', w = document.createElement('div');
+            w.className = 'gesto';
+            w.innerHTML = '<button type="button"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">'
+              + '<path d="M8 5v14l11-7z" fill="currentColor"></path></svg><span>'
+              + (es ? 'Pulsa para escuchar aquí' : 'Tap to listen here') + '</span></button>';
+            document.body.appendChild(w);
+            w.querySelector('button').addEventListener('click', function(e){
+              e.stopPropagation(); if (w.parentNode) w.parentNode.removeChild(w); fnp();
+            });
+          }, 1500);
         } else {
           /* En macOS y Windows NINGÚN navegador puede abrir otro navegador: está
              prohibido por seguridad (Chrome no registra googlechrome:// fuera de iOS,
@@ -951,7 +972,7 @@ SCRIPT = """<script>
     sv.addEventListener('change', function(){
       vel = parseFloat(sv.value) || velDef();
       try { localStorage.setItem(velKey(), String(vel)); } catch(e){}
-      if (st !== 'idle'){ SS.cancel(); st = 'playing'; siguiente(); }   /* re-lee al ritmo nuevo */
+      if (st !== 'idle'){ SS.cancel(); st = 'playing'; siguiente(sesion); }   /* re-lee al ritmo nuevo */
     });
   }
   montaVel();
@@ -973,7 +994,7 @@ SCRIPT = """<script>
     sel.addEventListener('change', function(){
       voz = vs.filter(function(v){ return v.name === sel.value; })[0] || null;
       try { localStorage.setItem('brief-voz-' + lang(), sel.value); } catch(e){}
-      if (st !== 'idle'){ SS.cancel(); st = 'playing'; siguiente(); }   /* re-lee con la voz nueva */
+      if (st !== 'idle'){ SS.cancel(); st = 'playing'; siguiente(sesion); }   /* re-lee con la voz nueva */
     });
     bar.insertBefore(sel, bar.firstChild);
   }
