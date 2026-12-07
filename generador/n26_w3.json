@@ -1,0 +1,90 @@
+[
+ {
+  "key": "a25",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103577",
+  "seccion": "Valvulopatias",
+  "ptype": "Artículo de revisión",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Restoring Physiological Flow, an Emerging Measure of Valve Performance Following Aortic Valve Interventions",
+  "abstract": "Although transcatheter or surgical aortic valve replacement reduces transvalvular gradients, abnormal flow can persist, which may increase energetic inefficiency, and theoretically may limit afterload reduction and left ventricular reverse remodeling. Echocardiography is first-line for evaluating valve function, whereas four-dimensional flow cardiovascular magnetic resonance allows superior quantification of aortic flow. Near-normal flow restoration is an emerging imaging measure for evaluating prosthetic valve performance. Some clinical trials already use near-normal flow restoration to compare valve platforms. Before clinical application, semiautomated analysis and standardization are essential, and physiologically meaningful prognostic thresholds for flow metrics are needed. Strategies aiming to restore physiological flow involve procedural optimization and biomimetic designs, mimicking native leaflet geometry. Further research is crucial to determine whether restoring physiological flow positively affects left ventricular reverse remodeling and clinical outcomes. This review discusses the growing significance of aortic flow dynamics in evaluating prosthetic valve performance and in guiding the design of next-generation valves."
+ },
+ {
+  "key": "a26",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103579",
+  "seccion": "Imagen cardiaca",
+  "ptype": "Artículo de revisión",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Evolving Role of Artificial Intelligence for CCTA-Based Detection of Coronary Artery Ischemia",
+  "abstract": "Recent evidence has shown that revascularization therapy based on functional imaging may not improve prognosis, whereas preventive medical therapy guided by coronary computed tomography (CT) angiography (CCTA) does. Traditional computational fluid dynamics-based algorithms, such as CT-derived fractional flow reserve (FFR), enable noninvasive estimation of flow limitation of coronary lesions, although their use is limited by several factors including high rejection rates. Artificial intelligence-guided CCTA tools allow reliable assessment of factors beyond luminal narrowing, including plaque burden, vessel characteristics, and high-risk plaque characteristics, which can be integrated to estimate the likelihood of myocardial ischemia. Emerging evidence suggests that atherosclerosis-based models may be as accurate as CT-derived FFR and may outperform traditional functional testing strategies in predicting vessel-specific ischemia. Furthermore, plaque burden provides prognostic value for cardiovascular events and allows preventive therapy guidance. Larger randomized studies are needed to investigate CCTA-guided percutaneous coronary intervention compared with traditional percutaneous coronary intervention guided by FFR and/or intravascular imaging."
+ },
+ {
+  "key": "a27",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "doi": "10.1093/ehjci/jeag337",
+  "seccion": "Imagen cardiaca",
+  "ptype": "Inteligencia artificial / modelo predictivo",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Knowledge-Enhanced Deep Learning for Identification of Septal Flash in Patients with Complete Left Bundle Branch Block",
+  "abstract": "AIMS: Septal flash (SF) is a characteristic echocardiographic finding in patients with complete left bundle branch block (CLBBB) and has important predictive value for selecting patients for cardiac resynchronization therapy, yet its identification remains operator-dependent. This study aimed to develop a knowledge-enhanced model for semi-automatic SF detection on PLAX M-mode echocardiography. METHODS AND RESULTS: We retrospectively enrolled patients with CLBBB at the First Affiliated Hospital of Fujian Medical University and acquired PLAX M-mode images. Segmented motion trajectories of the interventricular septum (IVS) and left ventricular posterior wall were used to construct multidimensional time-series features, which were fed into a one-dimensional convolutional neural network integrated with self-attention and a systolic prior bias. Model performance was assessed via 5-fold cross-validation, with ablation experiments and attention heatmaps used for component contribution and temporal visualization. The training and validation cohorts included 128 patients (Chating Campus) and 80 patients (Binhai Campus), respectively. The model achieved excellent discrimination (training: AUC = 0.950; validation: AUC = 0.969), outperforming the purely data-driven model (AUC = 0.644). Wall motion concordance (ΔAUC = -0.097) and IVS directional encoding (ΔAUC = -0.094) were identified as core contributing channels. Attention weights were concentrated on systole-related periods in positive cases but diffusely distributed in negative cases. Abnormal IVS motion throughout the cardiac cycle and a small SF amplitude were the main causes of misclassification. CONCLUSION: This framework enables interpretable detection of SF visible on the PLAX M-mode view in patients with CLBBB. Further large-scale prospective studies are warranted to facilitate its clinical translation."
+ },
+ {
+  "key": "a28",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.09.020",
+  "seccion": "Imagen cardiaca",
+  "ptype": "Artículo de revisión",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Myocardial Fibroblast Activated Protein Inhibitors: From Molecular Imaging to Clinical Applications",
+  "abstract": "Cardiac fibrosis may arise from acute or chronic cardiac damage, or it may be the result of genetic predisposition, as in idiopathic dilated cardiomyopathy. An inflammatory response is the initial step in most forms of myocardial injury, either representing the primary manifestation of the injury or a secondary consequence. Although fibrosis is essential for wound healing, chronic fibrosis causes pathologic accumulation of fibrotic proteins, leading to organ damage, myocardial remodeling and functional impairment. Current noninvasive imaging techniques assess cardiac fibrosis indirectly. Fibroblast activation protein, which is absent in normal adult myocardium but up-regulated in activated fibroblasts following myocardial injury, has emerged as a promising molecular target for imaging biologic fibroblastic processes. Radiolabeled fibroblast activation protein inhibitors with positron emission tomography and single-photon emission computed tomography enable the direct, noninvasive visualization of early ongoing fibroblast activation and offering insights into dynamic myocardial healing and remodeling in various cardiac conditions. As the presence of fibroblast activation in the heart precedes functional myocardial changes, identifying early fibrosis with positron emission tomography and/or single-photon emission computed tomography may guide the initiation of novel therapeutics directed at modulating fibrosis, and evaluation of treatment response."
+ },
+ {
+  "key": "a29",
+  "journal": "JACC Cardiovasc Interv",
+  "doi": "10.1016/j.jcin.2026.09.029",
+  "seccion": "Cardiologia intervencionista",
+  "ptype": "Investigación original",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Continuous Aspiration Thrombectomy With Blood Return for Intermediate-Risk Pulmonary Embolism: ENGULF Study Results",
+  "abstract": "BACKGROUND: Continuous aspiration thrombectomy systems can result in substantial blood loss. The Hēlo continuous aspiration system incorporates an orbital agitator for thrombus disaggregation and integrated blood return capability. Autologous blood return during continuous aspiration has not previously been reported. OBJECTIVES: This study aimed to evaluate the safety and efficacy of continuous aspiration thrombectomy with integrated blood return for intermediate-risk pulmonary embolism (PE). METHODS: The prospective, multicenter ENGULF (A Safety and Feasibility Single-Arm Study of a Novel Catheter Thrombectomy Device for the Treatment of Pulmonary Embolism) study enrolled 130 patients with intermediate-risk PE at 19 U.S. CENTERS: 90 without blood return (non-blood return system [BRS] cohort) and 40 with integrated blood return (BRS cohort). Primary endpoints were reduction in RV/LV ratio at 48 hours and major adverse events at 48 hours. Bench testing in 5 healthy donors compared blood quality between BRS and a comparator device under worst-case conditions. RESULTS: Mean age of patients was 62 ±15.61 years, and 44% were female. Mean baseline RV/LV ratio was 1.5 ± 0.4. RV/LV ratio decreased to 1.1 ± 0.2 (mean reduction 0.43; 26%). Device-related major adverse events occurred in 0.8% at 48 hours. In a substudy of 11 patients, histopathologic analysis demonstrated that 91% of clot specimens contained organized thrombus despite acute presentation. BRS reduced median procedural blood loss from 340 mL (IQR: 250-425) to 10 mL (IQR: 0-30) (97% reduction; P < 0.001) while maintaining comparable efficacy. Bench testing demonstrated significantly lower plasma-free hemoglobin with BRS vs comparator (P = 0.006) with no platelet or coagulation cascade activation. Clinical validation in 40 patients in BRS cohort showed no hemolysis-related complications. CONCLUSIONS: Continuous aspiration thrombectomy with autologous blood return was safe and effective for intermediate-risk PE. Blood return substantially reduced procedural blood loss without compromising efficacy or inducing hemolytic complications."
+ },
+ {
+  "key": "a30",
+  "journal": "Circ Cardiovasc Interv",
+  "doi": "10.1161/CIRCINTERVENTIONS.126.017309",
+  "seccion": "Cardiologia intervencionista",
+  "ptype": "Investigación original",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Impact of Revascularization on the Fractional Flow Reserve of Adjacent, Parallel Coronary Arteries in Multivessel Disease: The ABC-FFR Study",
+  "abstract": "BACKGROUND: The hemodynamic relevance of coronary artery stenoses may be influenced by obstructive lesions in adjacent vessels. The study sought to investigate the impact of coronary artery revascularization on fractional flow reserve (FFR) measurements of adjacent, parallel bystander stenoses. METHODS: This multicenter, prospective study enrolled patients scheduled for percutaneous coronary intervention of an index stenosis who had at least 1 additional stenosis in an adjacent, parallel vessel. The study investigated the change in FFR in adjacent lesions with the revascularization of the index lesion. Physiological assessments were performed immediately before and after percutaneous coronary intervention of the index lesion. RESULTS: A total of 160 patients (median age, 70 years, 21% female) were enrolled, and 170 adjacent lesions were evaluated. Median diameter stenosis was 90% (interquartile range, 80%-90%) for index lesions and 70% (interquartile range, 60%-80%) for adjacent lesions. FFR in the adjacent lesion shifted from a median of 0.85 (interquartile range, 0.78-0.90) at baseline to 0.84 (interquartile range, 0.77-0.90) after percutaneous coronary intervention of the index lesion (P<0.001). This estimated decrease of -0.01 (95% CI, -0.02 to 0.00) resulted in the hemodynamic reclassification of 11.2% of adjacent lesions. CONCLUSIONS: Revascularization of coronary stenoses induces a significant, but only modest decrease in the FFR of adjacent, parallel lesions. However, the effect size is too limited to be of relevance in clinical practice. (ABC-FFR [Impact of Interventional Revascularization on the Physiological Assessment of Bystander Coronary Lesions by FFR]). REGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT07314879."
+ },
+ {
+  "key": "a31",
+  "journal": "EuroIntervention",
+  "doi": "10.4244/EIJ-D-26-00702",
+  "seccion": "Cardiologia intervencionista",
+  "ptype": "Investigación original",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Combined ischaemia and vulnerable plaque percutaneous coronary intervention to reduce cardiovascular events: design and rationale of the COMBINE-INTERVENE Trial",
+  "abstract": "Fractional flow reserve (FFR) assessment represents the most widely used revascularisation strategy of the last two decades. However, many FFR (+) lesions, particularly those in the grey zone, can be safely treated medically, while other lesions carrying vulnerable plaque (VP) features can cause future events despite the absence of ischaemia. Optical coherence tomography (OCT) can identify lesions with VP morphology. The objective of this study is to determine whether a combined revascularisation strategy - targeting only severely ischaemic lesions (FFR ≤0.75) and extending treatment to OCT-assessed VP, even in the absence of ischaemia (FFR>0.80) - could reduce future adverse events compared with the current revascularisation practice based exclusively on the presence of ischaemia (FFR ≤0.80). The COMBINE-INTERVENE Trial is a global, prospective, randomised, single-blinded, sham-controlled, superiority trial. A total of 1,223 all-comer patients with multivessel disease (≥2 lesions with a diameter of stenosis ≥50%) will be randomised 1:1 to revascularisation if the FFR is ≤0.75 or a VP is present (experimental arm) versus FFR ≤0.80 in the comparative arm. The primary endpoint is a composite of cardiac death, any myocardial infarction, or any clinically driven revascularisation within 24 months. The trial has already completed enrolment in 50 centres worldwide. COMBINE-INTERVENE is the first trial evaluating the impact of a revascularisation strategy that targets lesions that are either severely ischaemic or carry an OCT-assessed VP versus revascularisation based on ischaemia alone. The trial is powered for superiority. (ClinicalTrials.gov: NCT05333068)."
+ },
+ {
+  "key": "a32",
+  "journal": "BMJ",
+  "doi": "10.1136/bmj-2026-091648",
+  "seccion": "Arritmias y electrofisiologia",
+  "ptype": "Ensayo clínico aleatorizado",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial",
+  "abstract": "OBJECTIVE: To evaluate the effect of a long term exercise intervention (combined supervised and e-health based) on atrial fibrillation burden and quality of life in patients with non-permanent atrial fibrillation. DESIGN: Multicentre randomised controlled trial. SETTING: University hospitals and local hospitals in Norway. PARTICIPANTS: Patients aged 18-80 years with paroxysmal or persistent atrial fibrillation who reported fewer than 150 minutes of moderate intensity physical activity or fewer than 75 minutes of vigorous intensity physical activity over the past three months. INTERVENTION: Patients were randomised to either an exercise intervention (comprising supervised and e-health based exercises) in addition to usual care for 12 months, or to usual care alone. MAIN OUTCOME MEASURES: Primary endpoints were total atrial fibrillation burden (percentage time in atrial fibrillation using insertable cardiac monitors) and the overall score of the atrial fibrillation effect on quality of life (AFEQT) questionnaire at 12 months. RESULTS: 295 patients were randomised to exercise (n=147) or usual care (n=148). At 12 month follow-up, the exercise group had improved their peak oxygen uptake compared to the usual care group (2.1 (95% confidence interval (CI) 1.2 to 2.9) mL/kg/min, P<0.001) suggesting a significant cardiovascular response to the intervention. During the 12 month intervention, the exercise group had a total mean atrial fibrillation burden of 3.9% (median 0.22%) compared to 7.1% (median 0.52%) in the usual care group (adjusted mean difference 3.4 percentage points, 95% CI 0.6 to 6.2, P=0.016). The overall AFEQT score improved in both groups from baseline to 12 months, with no significant difference between groups (adjusted mean difference 1.2 points, 95% CI -1.8 to 4.2, P=0.43). CONCLUSIONS: In patients with non-permanent atrial fibrillation, a long term exercise intervention resulted in a reduction in total atrial fibrillation burden over one year, with no additional benefit on patient reported quality of life, compared with usual care alone. TRIAL REGISTRATION: ClinicalTrials.gov NCT05164718."
+ }
+]

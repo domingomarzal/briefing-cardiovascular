@@ -1,0 +1,90 @@
+[
+ {
+  "key": "a17",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "doi": "10.1093/ehjci/jeag258",
+  "seccion": "Miocardiopatias",
+  "ptype": "Estudio pronóstico",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Cardiac power output in transthyretin amyloid cardiomyopathy: association with all-cause mortality",
+  "abstract": "AIMS: Cardiac power output (CPO) is a novel echocardiographic parameter of cardiac performance that integrates flow and pressure components. Its prognostic significance has been shown in different phenotypes of heart failure but has never been explored in the setting of transthyretin amyloid cardiomyopathy (ATTR-CM). Thus, we aimed to evaluate the association of CPO and outcomes in ATTR-CM, comparing its prognostic value to conventional echocardiographic parameters. METHODS AND RESULTS: CPO was assessed in a multicentre, international cohort of patients with ATTR-CM, diagnosed between 2015 and 2024. The study endpoint was long-term all-cause mortality. Reduced CPO was defined as values <0.32 W/100 g, based on receiver operating characteristic curve analysis for 4-year mortality.A total of 495 patients with ATTR-CM (76% wild-type and 24% hereditary) were included. Of them, 202 patients (41%) showed reduced CPO. Reduced CPO was associated with older age, higher prevalence of wild-type disease, and clinical and echocardiographic features of more advanced cardiomyopathy. During a median follow-up of 20 months, 127 patients (26%) died. Patients with reduced CPO showed significantly lower survival rates (32.9% vs. 74.2% at 4 years; P < 0.001). In multivariable models, reduced CPO was independently associated with the study endpoint (adjusted HR: 2.914, 95%CI: 1.673-5.073, P < 0.001). CPO showed incremental prognostic value over established prognostic markers in ATTR-CM, including stroke volume index. CONCLUSION: In patients with ATTR-CM, reduced CPO correlates with features of advanced disease and is independently associated with all-cause mortality. Its prognostic significance is incremental over conventional prognostic markers and flow-based metrics."
+ },
+ {
+  "key": "a18",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag870",
+  "seccion": "Miocardiopatias",
+  "ptype": "Estudio de cohorte",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Heart failure incidence and prognosis in adults with congenital heart disease: a French nationwide study",
+  "abstract": "BACKGROUND AND AIMS: Heart failure (HF) is a major cause of mortality in adults with congenital heart disease (ACHD), yet contemporary population-level data remain scarce. This study characterized incident HF hospitalizations in ACHD and subsequent outcomes. METHODS: The French National Hospitalization Database was used to identify adults with a first observed HF hospitalization between 2016 and 2022, after a 2-year washout, with follow-up through 31 December 2025. RESULTS: Among 1 770 262 adults hospitalized with incident HF, 2637 (.15%) had ACHD. In ACHD, the first observed HF hospitalization accounted for 22.5% of index admissions and exceeded 25% after age 40. Compared with ACHD patients without HF, ACHD-HF patients had more comorbidities. They were younger than non-ACHD-HF patients (median 52 vs 69 years, P < .001), lived farther from the treating hospital (33 vs 20 km, P < .001), and only 33% were managed in centres with a dedicated ACHD service. Following the first observed HF hospitalization, 680 ACHD-HF patients died in-hospital (25.8%) at a younger age than non-ACHD-HF patients (61 vs 72 years, P < .001). After matching, the early survival advantage observed in ACHD-HF was attenuated; beyond 3 months, mortality was higher than in non-ACHD-HF (stratified log-rank P < .001). Older age, diabetes, cancer, chronic renal insufficiency, HF readmission, and alcohol-related disorder independently predicted 1-year mortality, whereas dedicated ACHD care was associated with lower mortality (adjusted odds ratio .69, 95% confidence interval .55-.86). CONCLUSIONS: Heart failure in ACHD occurs earlier and carries substantial mortality. Excess mortality emerges beyond 3 months, supporting early referral to specialized ACHD care and post-discharge follow-up."
+ },
+ {
+  "key": "a19",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag953",
+  "seccion": "Miocardiopatias",
+  "ptype": "Documento de consenso",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Clinical, genetic, and methodological considerations in the design and conduct of interventional studies in rare cardiovascular diseases",
+  "abstract": "Development of novel therapies for rare cardiovascular diseases faces unique challenges due to small patient populations and disease heterogeneity. This scientific statement discusses the design and conduct of interventional studies in these conditions, with a focus on adaptations needed across all trial phases, from preclinical models to post-marketing surveillance. Particular emphasis is given to the use of alternative and innovative trial designs, alternative endpoints, use of data from harmonized natural history registries, and genotype-phenotype-integrated patient selection. The scientific statement also reviews regulatory frameworks, ethical considerations in paediatric populations, and the integration of digital technologies, model-informed drug development, and in silico approaches to improve trial efficiency and evidence generation. The document highlights the importance of collaboration between academia, industry, regulators, and patients in developing coherent frameworks that enable feasible, ethical, and scientifically rigorous trials to propel the discovery and implementation of new therapies for patients with rare and inherited cardiovascular diseases."
+ },
+ {
+  "key": "a20",
+  "journal": "Europace",
+  "doi": "10.1093/europace/euag339",
+  "seccion": "Miocardiopatias",
+  "ptype": "Estudio de cohorte",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Relationship of desmoglein-2 variants and clinical phenotypes in arrhythmogenic cardiomyopathy",
+  "abstract": "BACKGROUND: Desmoglein-2 (DSG2)-related arrhythmogenic cardiomyopathy (DSG2-ACM) has a unique phenotypic profile, but variant-specific genotype-phenotype associations remain unclear. We aimed to explore phenotype associations across DSG2 variants. METHODS: This multicenter cohort included individuals with DSG2-ACM from China and Europe. Clinical, genetic, and outcome data were retrospectively collected and compared across variant groups. RESULTS: Of 208 participants, 157 carried missense and 51 truncating variants. Missense variants clustered in the extracellular domain, with cleavage-site hotspots, whereas truncating variants were more evenly distributed. Clinical features were comparable, although truncating variant carriers exhibited worse right ventricular (RV) function at enrollment. Among single missense variant carriers, extracellular anchor (EA) domain variants were associated with milder RV structural involvement. Cleavage-site variants were associated with higher malignant ventricular arrhythmia (MVA) risk than EA-domain variants (HR, 3.61; 95% CI, 1.36-9.61; P=0.010). Propeptide-region variants were associated with earlier MVA and end-stage heart failure (ESHF) than extracellular-domain variants (log-rank P=0.001 and 0.028, respectively). Neither nonsense-mediated decay nor splice-site involvement was associated with outcomes among truncating variant carriers. Multiple truncating variants were associated with earlier diagnosis than multiple missense variants (HR, 3.85; 95% CI, 1.44-10.29; P=0.007). CONCLUSIONS: Overall outcomes were comparable between missense and truncating variant carriers. In single-variant carriers, EA-domain missense variants were associated with milder RV remodeling, whereas cleavage-site and propeptide-region missense variants were associated with higher MVA risk. Propeptide-region missense variants were also associated with poorer ESHF-free survival. In multiple-variant carriers, truncating variants were associated with earlier diagnosis."
+ },
+ {
+  "key": "a21",
+  "journal": "JAMA Cardiol",
+  "doi": "10.1001/jamacardio.2026.5399",
+  "seccion": "Valvulopatias",
+  "ptype": "Ensayo clínico aleatorizado",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Empagliflozin After Aortic Valve Replacement: The EMPAVR Randomized Clinical Trial",
+  "abstract": "IMPORTANCE: Left ventricular (LV) hypertrophy and adverse myocardial remodeling are key features of aortic stenosis and may contribute to persistent symptoms after transcatheter aortic valve implantation (TAVI). Although sodium-glucose cotransporter-2 (SGLT2) inhibitors improve heart failure outcomes, placebo-controlled data after valve replacement are lacking. OBJECTIVE: To determine whether empagliflozin after TAVI is superior to placebo in reducing LV mass and improving symptoms. DESIGN, SETTING, AND PARTICIPANTS: Empagliflozin After Aortic Valve Replacement (EMPAVR) was an investigator-initiated, double-blind, placebo-controlled randomized clinical trial conducted from February 2024 to May 2026, with 6 months of follow-up. The EMPAVR trial was performed at a single tertiary referral center at Rigshospitalet, Copenhagen University Hospital, Denmark. Patients with severe symptomatic aortic stenosis undergoing TAVI were randomized, and those with evaluable 6-month cardiac computed tomography (CT) data were included in the primary analysis. INTERVENTIONS: Empagliflozin, 10 mg once daily, or placebo for 6 months. MAIN OUTCOMES AND MEASURES: The prespecified primary outcome was the between-group difference in change in LV mass indexed to body surface area by cardiac CT from baseline to 6 months. Key secondary outcomes included changes in LV global longitudinal strain (GLS), N-terminal pro-brain natriuretic peptide (NT-proBNP) level, and Kansas City Cardiomyopathy Questionnaire 12-item (KCCQ-12) score. RESULTS: Of 673 patients screened, 149 declined participation. Among 206 randomized participants (mean [SD] age, 79.9 [5.1] years; IQR age, 76.4-83.6 years; 137 male [67%]), 191 (92.7%) were included in the primary analysis. LV mass index decreased by mean (SD) 14.9 (17.2) g/m2 with empagliflozin and 11.9 (16.0) g/m2 with placebo, with no significant between-group difference (2.03 g/m2; 95% CI, -1.61 to 5.67; P = .27). No significant between-group differences were observed in LV GLS (mean difference, -0.42; 95% CI, -1.39 to 0.54), NT-proBNP level (adjusted ratio of change, 0.95; 95% CI, 0.75-1.20), or KCCQ-12 score (adjusted mean difference, -1.33 points; 95% CI, -5.44 to 2.78). CONCLUSIONS AND RELEVANCE: Results show that at 6 months after TAVI, repeat CT imaging did not demonstrate a significant difference in LV mass regression between patients treated with empagliflozin and placebo. No significant differences were observed in key secondary outcomes. Whether SGLT2 inhibition influences LV reverse remodeling after TAVI remains uncertain. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT06171802."
+ },
+ {
+  "key": "a22",
+  "journal": "Circ Cardiovasc Interv",
+  "doi": "10.1161/CIRCINTERVENTIONS.126.017185",
+  "seccion": "Valvulopatias",
+  "ptype": "Registro",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Cause-Specific Prognostic Impact of Residual Mitral Regurgitation After Transcatheter Edge-to-Edge Repair: 5-Year Outcomes From the OCEAN-Mitral Registry",
+  "abstract": "BACKGROUND: Residual mitral regurgitation (MR) after mitral transcatheter edge-to-edge repair may carry different long-term implications across MR causes. METHODS: We analyzed 915 consecutive patients from the prospective multicenter OCEAN-Mitral registry to evaluate 5-year clinical and echocardiographic outcomes and to determine whether the prognostic association of residual MR differed among degenerative MR, ventricular functional MR, and atrial functional MR. The primary end point was all-cause death or heart failure hospitalization at 5 years. RESULTS: Residual MR ≤1+ at discharge was achieved in 76.7% of patients, and MR ≤2+ was maintained in 91.8% of surviving patients with available echocardiography at 5 years. Residual MR ≤1+ was associated with a lower risk of the primary end point overall (adjusted hazard ratio, 0.60 [95% CI, 0.52-0.70]), but the magnitude of this association differed by cause (Pinteraction = 0.019), with stronger associations in degenerative MR and atrial functional MR and an attenuated association in ventricular functional MR. Importantly, among 882 patients who achieved conventional acute procedural success, residual MR ≤1+ remained associated with a lower risk than residual MR exactly 2+ (adjusted hazard ratio, 0.63 [95% CI, 0.51-0.78]), again with significant effect modification by cause (Pinteraction = 0.012). CONCLUSIONS: These findings highlight clinically relevant prognostic heterogeneity within the conventional residual MR ≤2+ threshold and support an cause-specific interpretation of procedural outcomes after mitral transcatheter edge-to-edge repair. REGISTRATION: URL: https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027188; Unique identifier: UMIN000023653."
+ },
+ {
+  "key": "a23",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.09.018",
+  "seccion": "Valvulopatias",
+  "ptype": "Artículo de revisión",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Transcatheter Tricuspid Valve Replacement With the EVOQUE System: Bridging CT Planning and Procedural Implantation for the Heart Team",
+  "abstract": "The EVOQUE system is the first transcatheter replacement valve approved for the treatment of patients with severe, symptomatic tricuspid regurgitation despite medical therapy. Clinical and anatomical patient selection is key for screening, device sizing, and procedural planning. This expert opinion establishes a systematic computed tomographic angiographic (CTA) analysis to assess anatomical suitability. It integrates the patient's anatomical features and EVOQUE system properties into procedural planning and imaging guidance for a safe and effective implantation. In this paper, the authors discuss the optimal CTA acquisition protocol, CTA postprocessing workflow, anatomical suitability for EVOQUE transcatheter tricuspid valve replacement, as well as CTA follow-up postimplantation. The integration of these elements is highly practical for the whole structural team."
+ },
+ {
+  "key": "a24",
+  "journal": "Atherosclerosis",
+  "doi": "10.1016/j.atherosclerosis.2026.121976",
+  "seccion": "Valvulopatias",
+  "ptype": "Estudio diagnóstico",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Plasma proteomic biomarker-assisted diagnosis and prognosis of acute aortic dissection",
+  "abstract": "BACKGROUND AND AIMS: Acute aortic dissection (AAD) is a life-threatening cardiovascular emergency with high mortality. Rapid and accurate diagnostic and prognostic biomarkers are needed. We aimed to identify and validate plasma protein signatures for AAD and examine their pathophysiological context. METHODS: Using data-independent acquisition proteomics, we profiled plasma from 62 patients with AAD (27 in-hospital deaths and 35 favorable outcomes) and 36 healthy controls. We used machine learning to construct diagnostic and prognostic models and validated selected findings in an independent multicenter cohort (n = 202) by enzyme-linked immunosorbent assay (ELISA). Key pathways and proteins were also examined in a mouse model of AAD and in human endothelial cells. RESULTS: We identified a 3-protein diagnostic signature (RCN1, SERPINA3 and CPN1) that distinguished AAD from controls (AUC, 0.964). A separate 7-protein signature, including B2M, LYVE1 and TTR, predicted in-hospital death (AUC, 0.863). RCN1 was upregulated in dissected tissue, and B2M was upregulated in tissue from fatal cases. In exploratory in vitro experiments, RCN1 and B2M expression was increased in angiotensin II (Ang II)-stimulated endothelial cells. Complement and coagulation pathway activation was observed mainly in patients with favorable outcomes. In the independent cohort, C3 and factor V were elevated in patients with AAD. In mice, pharmacological inhibition of these pathways was associated with greater AAD severity. CONCLUSIONS: This study identifies clinically relevant plasma protein signatures for AAD diagnosis and risk stratification and links AAD outcomes to complement/coagulation dysregulation and altered RCN1/B2M expression."
+ }
+]
