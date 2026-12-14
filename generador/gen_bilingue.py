@@ -164,7 +164,16 @@ main{padding:24px 40px 0;}
    (la misma técnica de los pop-ups, que en ese visor sí funcionan). Con JS manda el código de siempre (.open):
    los clics llevan preventDefault, así que la casilla no cambia. */
 .sec{position:relative;} .sectg{position:absolute;top:0;left:0;width:1px;height:1px;margin:0;opacity:0;pointer-events:none;}
-.sec-body{display:none;} .sectg:checked ~ .sec-body{display:block;}
+.sec-body{display:none;}
+/* Sin JS la sección se abre como HOJA a pantalla completa (igual que los pop-ups): el visor de WhatsApp no
+   desplaza la página, así que abrirla «más abajo» parecía no hacer nada (14-dic-2026, N27). Con JS la casilla
+   nunca se marca y todo va como siempre. */
+.sectg:checked ~ .sec-body{display:block;position:fixed;top:0;left:0;right:0;bottom:0;z-index:250;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#fff;padding:0 18px 48px;}
+.sec-x{display:none;}
+.sectg:checked ~ .sec-body .sec-x{display:flex;align-items:center;gap:12px;position:-webkit-sticky;position:sticky;top:0;z-index:2;background:#fff;padding:14px 0 12px;margin-bottom:4px;border-bottom:1px solid var(--linea);}
+.sec-xb{flex:0 0 auto;cursor:pointer;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:15px;color:#fff;background:var(--navy);padding:9px 14px;border-radius:9px;}
+.sec-xt{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;color:var(--navy);min-width:0;}
+.sectg:checked ~ .sec-body .sec-foot{display:none;}
 .sec .chev{transform:none;} .sectg:checked ~ .sec-head-row .chev{transform:rotate(90deg);}
 label.sec-head,label.chevlink,label.ix{cursor:pointer;-webkit-tap-highlight-color:rgba(15,154,160,.15);}
 /* Palabras larguísimas sin espacios (p. ej. «ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA» en el N27) ensanchaban
@@ -404,7 +413,7 @@ def build(variant):
             ordered=sorted(arts, key=lambda a:(a["key"] not in PIN_FIRST, PRIO_RANK[IMP[a["prio"]]], _grp(a), -a["total"]))
             ah="\n".join(article(a) for a in ordered)
         secs += ('<section class="sec" id="s%d"><input type="checkbox" class="sectg" id="tg-s%d" tabindex="-1" aria-hidden="true"><div class="sec-head-row"><label class="sec-head" for="tg-s%d" data-href="#s%d"><span class="sec-num c%d">%02d</span><h2>%s</h2></label>' + AB_SEC[s] + '<label class="chevlink" for="tg-s%d" data-href="#s%d" aria-label="Desplegar"><span class="chev t%d">▸</span></label></div>'
-                 '<div class="sec-body">%s<div class="sec-foot"><a href="#indice" class="toindex" aria-label="Secciones">↩︎</a></div></div></section>\n') % (s,s,s,s,s,s,T(SECES[s],SECEN[s]),s,s,s,ah)
+                 '<div class="sec-body"><div class="sec-x"><label for="tg-s%d" class="sec-xb">← <span class="i18n" data-es="Volver" data-en="Back">Volver</span></label><span class="sec-xt"><span class="sec-num c%d">%02d</span>%s</span></div>%s<div class="sec-foot"><a href="#indice" class="toindex" aria-label="Secciones">↩︎</a></div></div></section>\n') % (s,s,s,s,s,s,T(SECES[s],SECEN[s]),s,s,s,s,s,s,T(SECES[s],SECEN[s]),ah)
     modals="\n".join(modal(a) for _,arts in sections for a in arts)
     # Figura del Destacado ampliable como pop-up (mismo checkbox-hack sin JS que las fichas;
     # funciona en Quick Look del iPhone). El cambio de idioma actúa sobre TODOS los [data-es],
