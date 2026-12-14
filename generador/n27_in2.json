@@ -1,0 +1,223 @@
+[
+ {
+  "idx": 34,
+  "journal": "Nat Med",
+  "title": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Although low-dose computed tomography screening reduces overall lung cancer-associated mortality, effective strategies for intercepting precancerous lung nodules before their progression into invasive disease remain lacking. To fill this gap, we performed multiomic profiling on a biobank of lung adenocarcinoma and its precursors. Profiling the local tissue microenvironment revealed that interleukin-1 (IL-1)-expressing phagocytes, predominantly alveolar macrophages, accumulate and signal to IL-1 receptor 1+ (IL-1R1+) nonimmune cells with protumorigenic roles in precancers. These findings motivated a single-arm phase 2 trial, evaluating IL-1 blockade using the IL-1β-neutralizing antibody canakinumab in patients with persistent or progressive lung nodules. The primary endpoint of the trial was originally regression of nodules. Here we report a prespecified interim futility analysis and correlative studies of the first 15 patients. Canakinumab was well tolerated with no grade 3 or greater treatment-related adverse events. The most common adverse events were low-grade neutropenia. No patient achieved a partial response (PR, ≥30% reduction in target lesions). Of the 15 patients, 10 exhibited shrinkage of lung nodules, including 1 patient with a 26.3% reduction. Exploratory profiling of the blood identified pretreatment soluble factors of myeloid-driven inflammation, including other IL-1 family molecules, which associated with lung nodule growth trajectories after IL-1β blockade. Although the prespecified futility criterion of no PR was met, the favorable safety profile and preliminary clinical and biological signals prompted an amendment of the primary endpoint from nodule regression to nonprogression and the trial remains ongoing. These findings provide initial insights into IL-1R1 signaling as a potential target for lung precancer interception. ClinicalTrials.gov identifier: NCT04789681 .",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s41591-026-04780-1",
+  "rec": ""
+ },
+ {
+  "idx": 35,
+  "journal": "Heart Rhythm",
+  "title": "Validation of a Prespecified Algorithm for the Management of Conduction Disturbances After Transcatheter Aortic Valve Replacement: 1-Year Outcomes of the PROMOTE Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: A prespecified algorithm for the management of conduction disturbances (CD) after transcatheter aortic valve replacement (TAVR) was previously shown to be safe at 30 days. Whether this strategy provides sustained safety through 1-year follow-up remains unknown. OBJECTIVE: To evaluate 1-year clinical outcomes of patients managed according to the PROMOTE algorithm. METHODS: PROMOTE was a prospective multicenter study including 2,110 patients without prior permanent pacemaker (PPM) undergoing TAVR. Patients were stratified into three groups: no right bundle branch block (RBBB) and no procedural CD (NCD), baseline RBBB without procedural CD (RBBB-NCD), and new procedural CD (CD). A prespecified management algorithm was applied to each group. Clinical outcomes were assessed through 1 year, with a landmark analysis between 30 days and 1 year. RESULTS: Overall, 32.0%, 5.1%, and 62.9% of patients were in the NCD, RBBB-NCD, and CD groups, respectively. At 1-year, no between-group differences were observed in all-cause death (5.0% vs.5.6% vs.4.5%; P=0.796), cardiovascular death (1.9% vs.0% vs.1.4%; P=0.290), or sudden cardiac death (0.3% vs. 0% vs. 0.2%;P=0.255). Cumulative PPM implantation was higher in the RBBB-NCD and CD groups (8.1% vs.16.9% vs.23.1%; P<0.001). Landmark analysis between 30 days and 1 year showed no between-group differences in all-cause death, cardiovascular death, sudden cardiac death, or late PPM implantation (all P>0.05). CONCLUSIONS: A prespecified management algorithm for CD after TAVR demonstrated sustained clinical safety through 1-year follow-up. Landmark analysis confirmed no differences in late all-cause death, cardiovascular death, sudden cardiac death, or late PPM implantation, supporting the long-term safety of this strategy.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.12.008",
+  "rec": ""
+ },
+ {
+  "idx": 36,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Lipoprotein(a), achieved LDL-cholesterol, and long-term cardiovascular risk in familial hypercholesterolemia.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Individuals with familial hypercholesterolemia (FH) remain at high residual risk of atherosclerotic cardiovascular disease (ASCVD) despite intensive low-density lipoprotein cholesterol (LDL-C) lowering. We evaluated the association of lipoprotein(a) [Lp(a)] with long-term cardiovascular risk according to achieved LDL-C and Lp(a) levels. METHODS: SAFEHEART is a prospective cohort of genetically confirmed heterozygous FH individuals and their unaffected relatives in Spain. Baseline Lp(a) levels were categorized as <50 mg/dL or ≥50 mg/dL. Achieved LDL-C was defined as the last measurement before cardiovascular event or censoring. The primary outcome was the first major cardiovascular event during follow-up. RESULTS: A total of 4,736 individuals were included: 3,590 with familial hypercholesterolemia and 1,146 unaffected relatives; 53.8% were women and median age was 45 years. During a median follow-up of 14.1 years, 486 individuals experienced a cardiovascular event (11.9% with FH and 5.1% of unaffected relatives, p<0.001). Among individuals with FH, Lp(a) ≥50 mg/dL was associated with more events (16.8%, vs 9.9%, p<0.001) and remained independently associated after multivariable adjustment (HR 1.45, 95% CI 1.19-1.77; p<0.001). Cardiovascular risk increased progressively across achieved LDL-C categories. Exploratory analyses suggested that differences according to Lp(a) were less apparent at achieved LDL-C < 2.6 mmol/L; however, the interaction was not statistically significant (p=0.12). No significant association was observed in unaffected relatives. CONCLUSIONS: In patients with FH, elevated Lp(a) was independently associated with long-term cardiovascular risk with the highest risk observed with concomitantly elevated LDL-C and Lp(a).. These findings support joint assessment of LDL-C and Lp(a) and intensive LDL-C lowering.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag611",
+  "rec": ""
+ },
+ {
+  "idx": 37,
+  "journal": "Europace",
+  "title": "Sex Differences in the Early Diagnosis of Cardiac Syncope.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Sex-specific aspects of syncope remain poorly characterized, and it is unclear whether differences in clinical presentation can improve risk stratification in the emergency department. We examined sex-specific differences in diagnosis, management, and outcomes in syncope. METHODS: Thirty-one prospectively recorded syncope characteristics and 25 clinical high-risk features were assessed in women and men presenting with syncope in an international multicentre study. The final diagnosis of cardiac syncope was centrally adjudicated by two independent experts. Sex-specific differences in positive likelihood ratios (pLRs) of syncope characteristics and high-risk features for cardiac syncope at index-event, initial management and major adverse cardiovascular events (MACE) during one-year follow-up were assessed. Incidence, management and outcome findings were further examined in an independent US cohort. RESULTS: Of 1,115 women and 1,588 men, women were older (median age 73 vs. 70 years), had less cardiac disease, and more prodromal symptoms. PLRs were comparable between sexes for 30/31 (97%) syncope characteristics and 24/25 (96%) high-risk features. However, syncope triggered by a hot environment (interaction p = 0.01) and first/second-degree atrioventricular block (interaction p = 0.04) were less predictive in women versus men. Women had less adjudicated cardiac syncope (14.7% versus 18.1%, p = 0.024), were hospitalised less frequently, had lower rates of device implantations and underwent fewer diagnostic investigations. During follow-up, women experienced fewer MACE (adjusted hazard ratio 0.78, 95% CI 0.62-0.99, p=0.04). External validation in 1,000 women and 1,085 men confirmed findings, women had lower 30-day event rates. CONCLUSION: Differences in the sex-specific diagnostic performance of syncope characteristics are small. Women less often had cardiac syncope, underwent fewer diagnostics, and experienced fewer MACE.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/europace/euag344",
+  "rec": ""
+ },
+ {
+  "idx": 38,
+  "journal": "Eur Heart J",
+  "title": "Spontaneous coronary artery dissection: a novel risk score.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Spontaneous coronary artery dissection (SCAD) is an incompletely characterized cause of acute coronary syndrome. This cohort study aimed to differentiate risk among patients with a history of SCAD. METHODS: Recurrent SCAD and major adverse cardiovascular events (MACE: all-cause mortality, myocardial infarction, recurrent SCAD, stroke) were assessed. RESULTS: One thousand (96%) female and 42 (4%) male patients had first SCAD at a mean age of 46.6 ± 9.5 years. Estimated 30-day MACE risk was 3.5%, and 5-year risks of MACE, recurrent SCAD, and target vessel revascularization were 19%, 15.4%, and 9.6%, respectively. Eight patients died after study enrolment at a median of 4.9 years (95% confidence interval 4.6-5.1). Estimated risk for SCAD recurrence was 6% in the first year after SCAD and 2-4%/year thereafter. Although recurrence appeared less frequent after 12 years, no risk-free interval was identified. The longest interval between first to second SCAD was 20 years, and three women had four SCADs within 10.4 years. A hypothesis-generating, point-based Mayo Clinic recurrent SCAD risk score incorporating connective tissue disorder (+2), extracoronary vascular abnormalities (+2), hyperlipidaemia (+1), initial left anterior descending coronary artery SCAD (-1), and coronary artery bypass grafting (-2 points) stratified patients into low, medium, and high risk for recurrent SCAD (C-statistic .61). The PHACTR1 risk locus (n = 723) and polygenic score (n = 487) were modest risk enhancers (C-statistics .62 and .65, respectively). CONCLUSIONS: This study identified a high-risk subgroup of SCAD patients, demonstrated recurrence risk to peak during the first year after presentation but to persist for decades, and revealed the clinical relevance of genetic predisposition.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag914",
+  "rec": ""
+ },
+ {
+  "idx": 39,
+  "journal": "Eur J Heart Fail",
+  "title": "Liver stiffness reflects multisystem disease burden in adult congenital heart disease.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Congestive hepatopathy is increasingly recognized in adult congenital heart disease (ACHD), yet its systemic implications beyond liver involvement remain poorly defined. We aimed to evaluate liver stiffness (LS) across a broad ACHD cohort and to investigate its association with cardiac, metabolic, immunological, and hematological biomarkers. METHODS AND RESULTS: In this single-centre cross-sectional study, 724 ACHD patients (mean age 38.8 ± 12.6 years; 46.7% female) underwent LS assessment by Vibration-Controlled Transient Elastography. Owing to the absence of established cut-offs, LS was analysed across tertile, quartile, and quintile distributions. Multivariate models assessed independent associations between LS and non-hepatic (Model A) and hepatic parameters (Model B). LS increased with disease complexity and was highest in patients with Fontan circulation, pulmonary hypertension, and right-sided congenital lesions. Across all strata, LS was independently associated with NT-pro B-type natriuretic peptide, reduced HDL-Cholesterol, impaired renal function, elevated Haemoglobin A1c, and lower platelet counts. At higher LS levels, additional associations with immune markers, including Immunoglobulin G, monocyte-to-lymphocyte ratio (≥9.2 kPa), and lymphocytopenia (≥10.3 kPa), were observed.Liver-related predictors included bilirubin, gamma-glutamyl transferase, and cholinesterase. Among non-invasive scores, the aspartate aminotransferase to platelet ratio index (APRI score) demonstrated the strongest and most consistent association with LS.In the highest LS quintile, Fontan patients exhibited significantly higher LS and cholestatic markers, but a distinct immune-hematological profile compared with Non-Fontan patients. CONCLUSIONS: In ACHD LS reflects multisystem disease burden, encompassing cardiac dysfunction, metabolic dysregulation, and immune alterations. These findings support broader integration of LS assessment in ACHD.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ejhf/xuag358",
+  "rec": ""
+ },
+ {
+  "idx": 40,
+  "journal": "Lancet",
+  "title": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Malaria causes substantial morbidity and mortality in children with sickle cell anaemia in sub-Saharan Africa. Monthly sulfadoxine-pyrimethamine is often recommended for chemoprevention but increasing Plasmodium falciparum antifolate resistance might limit the drug's effectiveness. We therefore aimed to compare dihydroartemisinin-piperaquine with sulphonamide-based chemoprevention. METHODS: H-PRIME is a multicentre, phase 3, open-label, 2 ×2 × 2 factorial, randomised controlled trial in eastern Uganda. Children aged 1-10 years with laboratory-confirmed sickle cell anaemia were randomly assigned (1:1) to malaria chemoprevention with either weekly oral dihydroartemisinin-piperaquine or monthly oral sulfadoxine-pyrimethamine (standard of care in Uganda). Participants were also randomly assigned to oral hydroxyurea at a higher dose versus a lower dose and bacterial chemoprevention with twice-daily oral penicillin V versus once-daily oral co-trimoxazole. To avoid prescribing two similar sulphonamide-based drugs, children randomly assigned to both sulfadoxine-pyrimethamine and co-trimoxazole received co-trimoxazole alone. The primary outcome was malaria-associated hospital admission. In intention-to-treat analyses, we used negative binomial regression to estimate rate ratios (RRs) and linear regression to estimate mean changes, adjusted for weight-band, site, and factorial randomisations. H-PRIME is registered with ISRCTN, ISRCTN15724013, and PACTR, PACTR202401802272880, and is ongoing. FINDINGS: Between Jan 16, 2024, and June 18, 2025, we screened 2352 participants, of whom 1801 were randomly assigned. Six participants were excluded after randomisation; therefore, 1795 received treatment (893 [50%] were female, 902 [50%] were male, and the median age was 5 years [IQR 3-7]). At the fourth interim analysis, the randomisation to malaria prevention was stopped early for efficacy. Median follow-up was 21 months (IQR 18-24). Malaria-associated hospital admissions were lower in children randomly assigned to dihydroartemisinin-piperaquine than to sulfadoxine-pyrimethamine (120 vs 260 events; seven vs 16 per 100 child-years; RR 0·45 [95% CI 0·34-0·60]; p<0·0001), with no evidence of interaction by other factorial allocations (hydroxyurea heterogeneity p=0·89 and antibiotic heterogeneity p=0·47), age (heterogeneity p=0·94), or follow-up time (heterogeneity p=0·77). Dihydroartemisinin-piperaquine also reduced all-cause hospital admissions (RR 0·69 [0·57-0·83]) and there was no evidence of differences in mortality (hazard ratio 0·64 [0·34-1·19]). In an ECG substudy, conducted in 200 children at only one of the sites, no clinically important cardiac safety signal was identified with dihydroartemisinin-piperaquine (adjusted between-group difference in change in rate-corrected QT intervals using Fridericia's correction at 12 months +2 ms [95% CI -3 to 7 ms]; p=0·43). Follow-up for the remaining randomisations is still ongoing. INTERPRETATION: Compared with sulphonamide-based chemoprevention, weekly dihydroartemisinin-piperaquine significantly reduced malaria-associated and all-cause hospital admissions, without an identified cardiac safety signal. These findings support a review of malaria chemoprevention policy for children with sickle cell anaemia in malaria-endemic settings. FUNDING: UK Department of Health and Social Care; UK Foreign, Commonwealth & Development Office; UK Medical Research Council; and the Wellcome Trust (via the Joint Global Health Trials funding scheme).",
+  "oblig": true,
+  "noabs": false,
+  "doi": "10.1016/S0140-6736(26)02410-4",
+  "rec": ""
+ },
+ {
+  "idx": 41,
+  "journal": "JACC Adv",
+  "title": "STRATIFY-HFpEF: An Outcome-Focused Risk Score to Improve Prognostication in Heart Failure With Preserved Ejection Fraction.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Heart failure with preserved ejection fraction (HFpEF) carries substantial morbidity and mortality, yet tools to guide outcome-focused therapy are lacking. OBJECTIVES: The authors aimed to develop and validate a risk score build on potentially modifiable domains to stratify patients and support therapeutic risk reclassification. METHODS: We analyzed 11,873 patients with HFpEF from a large quaternary referral center (2000-2024). HFpEF was defined by left ventricular ejection fraction ≥50% with structural or functional evidence of elevated filling pressures. The primary outcome was all-cause mortality. Cox regression identified modifiable predictors, excluding age and sex. An integer-based risk score (STRATIFY-HFpEF [STRATIFY-heart failure with preserved ejection fraction]) was constructed and internally validated using 500 bootstrap resamples. RESULTS: Over a median follow-up of 4.7 (2.0-7.7) years, 3,028/11,873 deaths (26% [24.7-26.3]) occurred. STRATIFY-HFpEF comprised 8 actionable variables: left ventricular global longitudinal strain, tricuspid annular plane systolic excursion/right ventricular systolic pressure, hemoglobin, atrial fibrillation, chronic obstructive pulmonary disease, E/e', estimated glomerular filtration rate, and body mass index, with good discrimination (C-statistic 0.71; 95% CI: 0.70-0.72). The integer-based STRATIFY-HFpEF score (0-15 points) stratified patients into low (≤2), intermediate (3-5), and high (≥6) risk categories with clear separation of all-cause mortality on long-term follow-up, log-rank P < 0.001. Each one-category improvement in risk status was associated with a significant reduction in the hazard of all-cause mortality (HR: 0.40; 95% CI: 0.38-0.43), heart failure hospitalization (HR: 0.55; 95% CI: 0.53-0.58), acute atrial fibrillation events (HR: 0.60; 95% CI: 0.56-0.63), and acute renal events (HR: 0.58; 95% CI: 0.55-0.60; all P < 0.001). Discrimination exceeded modified comparator HFpEF scores at 1 year (area under the curve: 0.73 vs 0.63-0.54). CONCLUSIONS: STRATIFY-HFpEF is a pragmatic risk score providing outcome-focused prognostic stratification in HFpEF, with potential for longitudinal risk reclassification and HFpEF clinical trial design.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103609",
+  "rec": ""
+ },
+ {
+  "idx": 42,
+  "journal": "EuroIntervention",
+  "title": "Clinical evaluation of a combined optical coherence tomography and near-infrared autofluorescence imaging catheter.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Nearâinfrared autofluorescence (NIRAF) reflects inflammation and oxidative stress in atherosclerotic plaques, but the clinical utility of intravascular NIRAF imaging in coronary arteries remains uncertain. AIMS: We sought to evaluate the safety, feasibility, and imaging characteristics of a novel combined optical coherence tomography (OCT)-NIRAF intravascular catheter. METHODS: This prospective pilot study enrolled 31 patients undergoing percutaneous coronary intervention (5 with STâsegment elevation myocardial infarction [STEMI], 11 with nonâSTEMI, and 15 with chronic coronary syndrome [CCS]). OCT-NIRAF imaging was performed using a 2.6 Fr dedicated catheter. Feasibility and imaging characteristics were assessed by evaluating the associations between NIRAF parameters, including the highest proportion of NIRAF-positive pixels within any 4 mm region of interest (max NIRAFi4mm), clinical presentation, and OCT-derived plaque features. RESULTS: Imaging was successfully completed in 30 of 31 patients, yielding 115 pullbacks. One ventricular fibrillation episode occurred during pullback (1/115, 0.9%). Of 15,841 frames acquired, 15,554 (98.2%) were analysable. Among 67 OCTâidentified plaques, the max NIRAFi4mm differed by clinical presentation, being highest in acute coronary syndrome (ACS) culprit lesions (258.5 [interquartile range [IQR] 41.5-375.1]) versus ACS nonâculprit (7.6 [IQR 0.5-65.4]) and CCS lesions (14.7 [IQR 1.6-30.8]; p=0.001). The max NIRAFi4mm was significantly higher in lesions with thin-cap fibroatheroma (TCFA), including both culprit and non-culprit lesions, than in those without TCFA (194.9 [IQR 21.8-341.2] vs 10.1 [IQR 0.5-37.6]; p<0.001). CONCLUSIONS: Integrated OCT-NIRAF imaging is safe and feasible. By identifying biological activity associated with plaque instability, the NIRAF signal may complement OCT-derived morphological data, specifically discriminating ACS culprit lesions from stable or ACS non-culprit plaques. (Japan Registry of Clinical Trials: jRCTs032230541).",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.4244/EIJ-D-26-00249",
+  "rec": ""
+ },
+ {
+  "idx": 43,
+  "journal": "Heart",
+  "title": "Antiarrhythmic drug prescribing across Europe: contemporary trends and variations in practice.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Antiarrhythmic drugs (AADs) remain an important tool for heart rhythm management despite improved outcomes seen with catheter ablation. Contemporary population-level AAD utilisation data are limited. We aimed to evaluate trends in AAD use across Europe and to determine if heterogeneous prescribing exists. METHODS: National prescribing data for amiodarone, sotalol, dronedarone and class 1c agents (flecainide, propafenone) from 12 European countries (Denmark, the Netherlands, Latvia, Estonia, Germany, Croatia, Czech Republic, Ireland, England, Sweden, Norway and France) were analysed from 2014 to 2023. Countries reported utilisation as either defined daily doses/1000 population/day (DID) (group A) or users/1000 population (group B). As these metrics are not interchangeable, the groups were analysed separately. Trends were evaluated using Gamma (group A) and negative binomial (group B) regression and intercountry variability using generalised linear mixed-effects models. Age and sex were examined in Sweden, Norway and Denmark only. RESULTS: AAD prescriptions decreased by 14% in group A (5.73 to 4.91 DID, p=0.006) and 17% in group B (12.38 to 10.28 users/1000, p<0.001). Sotalol demonstrated the largest relative reduction falling 27% in group A (1.12 to 0.82 DID, p=0.002) and 36% in group B (4.00 to 2.57 users/1000, p<0.001), followed by amiodarone which fell 14% in group A (2.19 to 1.89 DID, p=0.01) and 21% in group B (4.65 to 3.68 users/1000, p=0.86). Class 1c prescribing remained stable in both groups. Dronedarone was prescribed in low volumes and showed divergent patterns between the groups. Marked intercountry heterogeneity was observed, with between-country differences accounting for 97% (group A) and 99.5% (group B) of the variance in prescribing. Significant variation in both prescribing volume and trend was seen (p<0.001). In Sweden, Norway and Denmark, AAD use was higher in males and in older adults. CONCLUSION: AAD utilisation has declined over the past decade, primarily due to reductions in sotalol and, to a lesser extent, amiodarone prescriptions, while class 1c use remained stable. Markedly heterogenous prescribing trends exist between countries, which did not consistently track ablation volume, underscoring the need for guidance to homogenise AAD use for heart rhythm disorders.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1136/heartjnl-2026-328365",
+  "rec": ""
+ },
+ {
+  "idx": 44,
+  "journal": "J Am Heart Assoc",
+  "title": "Lipid Polygenic Risk Score Performance Across Populations: From Demographics to Clinical Implications.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Dyslipidemias, particularly elevated low-density lipoprotein cholesterol levels, are established risk factors for cardiovascular disease. Polygenic risk scores (PRSs) based on genome-wide association studies have shown promise as predictors for individuals at risk for dyslipidemia. However, a key concern of lipid-informed PRSs is their generalizability across diverse populations and various contexts, including demographic and lifestyle factors, medication usage, and comorbidities. METHODS: In this multicohort and biobank study, we evaluated the multi-ancestry lipid PRSs across 592 829 participants from the PAGE (Population Architecture using Genomics and Epidemiology) study and 11 additional studies. Participants represented 9 population groups: African, American Indian, Asian, Hispanic, European, Greenlandic, Middle Eastern, Native Hawaiian, and the \"other\" group. Lipid PRSs performance was assessed in subgroups stratified by population, age, sex, type 2 diabetes status, and use of lipid-lowering medications. We also evaluated associations with incident atherosclerotic cardiovascular disease and conducted phenome-wide association studies across clinical outcomes. RESULTS: Low-density lipoprotein cholesterol PRS demonstrated substantial performance heterogeneity across populations and performed better in women, younger participants, and participants without type 2 diabetes or lipid-lowering medication use (all P values <0.001). Lipid PRSs were strongly associated with lipid-related diseases (low-density lipoprotein cholesterol PRS and hyperlipidemia, odds ratio=1.45, P<0.001) and showed significant associations with nonlipid traits, including diabetes, liver disease, chronic kidney disease, dementias, and Alzheimer disease. CONCLUSIONS: This study demonstrates the clinical relevance of lipid PRSs but also highlights the need to carefully assess their generalizability across diverse populations and various contexts before widespread implementation in precision medicine.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.050719",
+  "rec": ""
+ },
+ {
+  "idx": 45,
+  "journal": "Hypertension",
+  "title": "Omega-3s Preserve TRPV4-NO Signaling and Microvascular Function During Hypertension.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Hypertension impairs endothelial calcium (Ca2+) signaling, nitric oxide production, membrane hyperpolarization, and microvascular perfusion. Although omega-3 fatty acids confer cardiovascular protection, the mechanisms underlying their effects on endothelial electrical signaling remain unclear. We investigated whether eicosapentaenoic acid (EPA) preserves endothelial function during renovascular hypertension. METHODS: Mice received control, high-fat, or EPA-enriched diets for 4 weeks before induction of renovascular hypertension using the two-kidney, one-clip procedure. Dietary supplementation continued after surgery, and endothelial and microvascular functions were assessed 4 to 6 weeks later using Ca2+ imaging, electrophysiology, pressure myography, intravital microscopy, laser speckle imaging, lipidomics, and RNAscope. TRPV4 (transient receptor potential vanilloid 4)-mediated Ca2+ responses were also examined in human mesenteric endothelial cells from normotensive and hypertensive donors. RESULTS: Hypertension impaired TRPV4-mediated Ca2+ signaling, nitric oxide production, membrane hyperpolarization, and TRPV4-sensitive currents, accompanied by reduced vasodilation, microvascular perfusion, and altered endothelial barrier responsiveness. Transcript abundance of MEF2C (myocyte enhancer factor 2C), FOXO3 (forkhead box O3), Kir2.1 (inwardly rectifying potassium channel 2.1), SK3 (small-conductance Ca2+-activated potassium channel), and SK4 (intermediate-conductance Ca2+-activated potassium channel) was also reduced. EPA supplementation preserved endothelial Ca2+ signaling, nitric oxide production, hyperpolarization, vasodilation, barrier responsiveness, microvascular perfusion, and endothelial transcript abundance. EPA additionally remodeled erythrocyte membrane fatty acid composition, increasing omega-3 content while reducing arachidonic acid. Human endothelial cells from hypertensive donors exhibited attenuated TRPV4-dependent Ca2+ responses, which improved following EPA treatment. CONCLUSIONS: EPA attenuates hypertension-associated endothelial electrical dysfunction by preserving TRPV4-dependent Ca2+ signaling, nitric oxide production, and membrane hyperpolarization, supporting microvascular function. Findings in human endothelial cells highlight the translational relevance of these observations and identify endothelial electrical signaling as a potentially modifiable feature of hypertensive vascular disease.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/HYPERTENSIONAHA.126.27845",
+  "rec": ""
+ },
+ {
+  "idx": 46,
+  "journal": "Heart",
+  "title": "Chagas disease, age and long-term mortality after permanent pacemaker implantation: two Brazilian cohorts.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Chagas disease (ChD) is a leading cause of conduction system disease requiring permanent pacemaker implantation (PPI), yet its impact on long-term mortality after PPI remains poorly defined. This study aimed to determine whether ChD is associated with mortality after PPI and to examine whether this association is modified by age. METHODS: We analysed two Brazilian PPI cohorts: a derivation cohort from Campinas (n=752; 15% ChD) and an external replication cohort from Minas Gerais (n=911; 23% ChD) with a follow-up period of up to 10 years. The primary outcome was all-cause mortality. Multivariable Cox-regression models examined the association between ChD and mortality. RESULTS: In the derivation cohort, the association between ChD and mortality varied with age (p value for multiplicative interaction=0.008). In age-stratified analyses, ChD was associated with higher mortality among patients aged <65 years (adjusted HR 1.81, 95% CI 1.10 to 3.00, p=0.021), but not among those aged ≥65 years (adjusted HR=0.89, 95% CI 0.57 to 1.38, p=0.60). The replication cohort showed a similar age-stratified pattern (adjusted HR 1.68, 95% CI 1.09 to 2.61, p=0.020 in patients aged <65 years; HR 0.97, 95% CI 0.67 to 1.40, p=086 in those aged ≥65 years), although the formal age interaction was not statistically significant (p=0.13). In secondary analyses, the association between ChD and mortality was attenuated after adjustment for left ventricular ejection fraction in younger patients. CONCLUSIONS: ChD was associated with higher mortality among younger pacemaker recipients in two independent cohorts, with a similar but not statistically confirmed age interaction in the replication cohort. Ventricular dysfunction may partly account for this association.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1136/heartjnl-2026-328905",
+  "rec": ""
+ },
+ {
+  "idx": 47,
+  "journal": "Eur Heart J",
+  "title": "Atrial fibrillation in the emergency room: validation of the AFTER risk prediction tool.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Many patients with atrial fibrillation (AF) present to an emergency department when they experience symptoms such as palpitations or chest pain. Hospital admission rates for these patients vary dramatically across hospitals, regions, and countries. The Atrial Fibrillation in the Emergency Room (AFTER) risk prediction instrument was derived to estimate the risk of 30-day mortality for these patients. The aim of this study was to prospectively validate AFTER. METHODS: A multi-centre, prospective validation of adult patients seen at nine emergency departments in Ontario, Canada, was performed. All patients had a primary emergency department diagnosis of AF. AFTER tool data and physician-estimated risk were collected, and the discrimination of each was assessed using the concordance statistic (c-statistic). RESULTS: Between 2018 and 2022, 877 eligible patients were enrolled. Median age was 71 years and 50.5% were female. Mortality at 30 days was 1.4%. There were no deaths in the lowest four risk strata of the AFTER tool, while 4.6% of those in the 5th (highest-risk) strata died within 30 days. The AFTER tool had excellent discrimination [c-statistic 0.93; 95% confidence interval (CI) 0.90-0.96]. While the physician-estimated risk had very good discrimination (c-statistic 0.88; 95% CI 0.81-0.95), physicians overestimated risk relative to the AFTER tool in the first four risk strata. CONCLUSIONS: Under prospective validation, the AFTER risk prediction instrument demonstrated excellent discrimination. Compared to AFTER, physicians overestimated the risk in all but the highest-risk group. The AFTER tool could aid in identifying a large proportion of AF patients for discharge from the emergency department.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag763",
+  "rec": ""
+ },
+ {
+  "idx": 48,
+  "journal": "Circulation",
+  "title": "Long-Term Quality of Life in Patients With Postthrombotic Syndrome Following Endovascular Iliac Vein Stent Placement: A Multicenter Randomized Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Postthrombotic syndrome (PTS) impairs many patients' quality of life (QOL) after deep vein thrombosis. In this prespecified analysis of the C-TRACT Trial (Chronic Venous Thrombosis: Relief With Adjunctive Catheter-Directed Therapy), the effects of endovascular therapy (EVT) on patient-reported QOL, symptoms, and safety outcomes through 24 months of follow-up were assessed. METHODS: Patients with moderate or severe PTS and iliac vein obstruction were randomized 1:1 to receive EVT (iliac vein stent placement and enhanced antithrombotic therapy for 6 months) plus standard PTS care or No-EVT (standard PTS care alone) in 29 US centers. The first 197 patients randomized (July 2018-February 2024) self-reported their QOL at baseline and 6, 12, 18, and 24 months using the validated Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey questionnaire (venous disease-specific QOL) and the Medical Outcomes Study 36-Item Short Form Health Status Survey (generic QOL). Linear mixed model-derived mean scores on these scales were compared between the 2 groups, as were 24-month rates of bleeding, recurrent venous thromboembolism, and death. RESULTS: The mean±SD age of the patients analyzed was 55.1±13.3 years, and 88 of 196 (44.9%) were female. In the no-EVT group, 11 of 99 patients (11.1%) crossed over to receive EVT during follow-up; in the EVT group, 16 of 97 patients (16.5%) underwent reintervention after initial stenting. At 24 months, QOL scores were higher (better) in the EVT group than in the No-EVT group (Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey points: EVT, 63.5 [SE, 3.0] versus No-EVT, 53.0 [SE, 2.8]; adjusted difference, 10.5 [95% CI, 4.6-16.4]; P<0.001; Medical Outcomes Study 36-Item Short Form Health Status Survey Physical Component Summary points: EVT, 56.3 [SE, 1.8] versus No-EVT, 51.2 [SE, 1.7]; adjusted difference, 5.2 [95% CI, 1.5-8.9]; P=0.006). EVT also improved venous symptoms (24-month Venous Insufficiency Epidemiological and Economic Study Symptoms Subscale points: EVT, 61.4 [SE, 3.1] versus No-EVT, 54.1 [SE, 3.0]; adjusted difference, 7.3 [95% CI, 1.0-13.6]; P=0.02). Rates of symptomatic recurrent venous thromboembolism (EVT, 2/97 [2.1%]; No-EVT, 7/99 [7.1%]), any bleeding (EVT, 15/97 [15.5%]; No-EVT, 8/99 [8.1%]), major bleeding (EVT, 4/97 [4.1%]; No-EVT, 2/99 [2.0%]), and death (EVT, 2/97 [2.1%]; No-EVT, 3/99 [3.0%]) did not differ between groups. CONCLUSIONS: In patients with moderate or severe PTS and iliac vein obstruction, EVT led to improved venous disease-specific and generic physical QOL through 24 months without significantly increasing major safety events. REGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT03250247.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCULATIONAHA.126.083155",
+  "rec": ""
+ },
+ {
+  "idx": 49,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Troponin antibodies and macrotroponin: a possible cause of troponin I elevation in endurance athletes.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Elevations in cardiac troponin I (cTnI), a marker of myocardial injury, have been frequently observed in athletes. cTnI autoantibodies (cTnI Ab) and macrotroponin complexes can confound myocardial injury assessment. We aimed to determine whether cTnI elevations in athletes can be explained by macrotroponin. METHODS: Athletes and non-athlete controls underwent high-sensitivity cTnI testing outside of competition, cardiac magnetic resonance imaging (CMR), 24-hour ambulatory electrocardiographic monitoring and VO2peak assessment. Athletes with cTnI values >99th percentile sex-specific upper reference limit were assessed for macrotroponin using polyethylene glycol (PEG) precipitation and troponin T (TnT)/TnI discordance. RESULTS: Overall, 456 participants were evaluated (median age 38 [22-55] years; 73% male; 387 athletes and 69 non-athletes). cTnI elevations were observed in 39 (10.1%) athletes and no (0%) control participants (p <0.001). Athletes with cTnI elevation demonstrated higher VO2peak and larger biventricular dimensions compared to athletes without cTnI elevations (p<0.001). Of the athletes with cTnI elevations, 31 of 39 (79%) had evidence of suspected cTnI Ab; 26 (66.7%) met both criteria for cTnI Ab (low PEG recovery and normal cTnT), 5 (12.8%) met one criteria (low PEG recovery but slightly elevated cTnT out of keeping with cTnI elevation [median TnT/TnI=3.7%]) and the remaining 8 athletes (20.5%) met neither (high PEG recovery and cTnT elevation [median TnT/TnI=81.2%]). Four of these 8 athletes with cTnI elevation but without suspected cTnI Ab had evidence of possible myocardial injury on CMR. CONCLUSIONS: Cardiac Troponin I elevations are commonly found in highly-trained endurance athletes, especially the fittest athletes with greatest cardiac remodelling, but appear to be due to suspected cTnI antibody/macrotroponin interference in a majority.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag619",
+  "rec": ""
+ },
+ {
+  "idx": 50,
+  "journal": "JACC Adv",
+  "title": "Clinical Features and Pathophysiological Correlates of Isolated High Microvascular Resistance in ANOCA: The J-CMD Registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The 2024 European Society of Cardiology guidelines recognize isolated elevation of the index of microcirculatory resistance (IMR) as a distinct coronary microvascular dysfunction (CMD) endotype in patients with angina and nonobstructive coronary arteries (ANOCA); however, its clinical and pathophysiological correlates remain poorly defined. OBJECTIVES: This study aimed to delineate the clinical features and pathophysiological correlates of the isolated high IMR endotype in patients with ANOCA. METHODS: We analyzed 1,014 patients from the prospective, multicenter Japanese Association of Coronary Microvascular Dysfunction Registry (UMIN000047609). Participants were stratified into 4 endotypes based on coronary flow reserve (<2.5) and IMR (≥25): non-CMD (N = 598), isolated high IMR (N = 155), functional CMD (N = 131), and structural CMD (N = 130). Clinical characteristics, biomarkers, and echocardiographic parameters were evaluated. RESULTS: Isolated high IMR was significantly associated with advanced age and hypertension. Compared with non-CMD, patients with isolated high IMR exhibited significant subclinical diastolic impairment-larger left atrial diameters (36.0 vs 34.0 mm; P = 0.029) and higher E/e' ratios (9.1 vs 8.2; P < 0.001)-despite no significant elevation in N-terminal pro-B-type natriuretic peptide levels. Symptomatic burden did not significantly differ across all CMD endotypes. Multivariable analysis identified age (per 10 years; OR: 1.24; P = 0.008), hypertension (OR: 1.80; P = 0.004), and E/e' (OR: 1.06; P = 0.042) as independent predictors. CONCLUSIONS: Isolated high IMR in ANOCA represents a distinct endotype associated with hypertensive remodeling and subclinical diastolic impairment without significant N-terminal pro-B-type natriuretic peptide elevation. Symptom burden did not significantly vary across all CMD endotypes. Nevertheless, these findings remain hypothesis-generating, and longitudinal prospective studies are required to clarify the long-term prognosis of this specific patient group.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103584",
+  "rec": ""
+ }
+]

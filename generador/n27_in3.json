@@ -1,0 +1,226 @@
+[
+ {
+  "idx": 51,
+  "journal": "Heart",
+  "title": "Discontinuation of antihypertensive and lipid-lowering medication in primary care: a systematic review of observational data and socio-demographic differences.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Cardiovascular disease (CVD) risk is chiefly managed pharmacologically in primary care using lipid-lowering therapies (LLTs) and antihypertensives (AHTs), but patients frequently discontinue treatment. Little up-to-date synthesised real-world data for LLT or AHT discontinuation, or how it varies by socio-demographic group, exists. METHODS: We systematically reviewed observational studies from PubMed, EMBASE, Web of Science and CINAHL from 2010 to 2026 describing discontinuation/restarting prevalence for first-to-third line LLTs/AHTs used for CVD prevention in primary care, based on observed gaps in prescribing/dispensing records. Data were extracted on discontinuation/restarting prevalences and associations between discontinuation and socio-demographic factors. RESULTS: Of 6533 unique records, 45 (29 LLT; 16 AHT) studies were included. Discontinuation/restarting prevalence varied within and between papers based on indication, discontinuation definition and follow-up length. Median (IQR) discontinuation for the most common prevalence estimate-1-year LLT discontinuation in mixed prevention with a 90-day grace period and medication switching not counted as discontinuation-was 35.5% (27.0-39.8%). For AHTs, in primary prevention with a grace period of 60 days, 1-year discontinuation prevalence was 47.0% (44.9-49.2%).For both LLTs and AHTs most (10/14) studies reported associations between age and discontinuation, but whether discontinuation was highest in the youngest or eldest age groups was not consistent. In 8/12 studies, women appeared to discontinue LLTs more often than men, but in 3/4 studies, men discontinued AHTs more often for primary prevention. Income-based socioeconomic position (SEP) measures were associated with LLT discontinuation in one study, but composite SEP measures were not in 3/3 LLT/AHT studies. Minority ethnic groups were more likely to discontinue LLTs in 3/3 studies, and more likely to discontinue AHTs in 1/1 study from this author group. CONCLUSIONS: This systematic review of real-world data identified high levels of LLT and AHT discontinuation, and inequalities according to age, sex and ethnicity. Awareness of these patterns and additional research into patient-level drivers of drug discontinuation could improve health equity by addressing LLT/AHT discontinuation in the highest-risk patients.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1136/heartjnl-2026-328743",
+  "rec": ""
+ },
+ {
+  "idx": 52,
+  "journal": "EuroIntervention",
+  "title": "Crystalline versus amorphous paclitaxel-coated balloons for de novo coronary artery disease: a network meta-analysis of randomised trials.",
+  "ptypes": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review"
+  ],
+  "abstract": "BACKGROUND: Paclitaxel-coated balloons (PCBs) differ in drug morphology (crystalline vs amorphous) and excipient surface properties, which may influence drug transfer, tissue bioavailability, and clinical outcomes. Whether these formulation characteristics translate into meaningful clinical or angiographic differences remains unclear. AIMS: We aimed to compare the clinical and angiographic outcomes of crystalline versus amorphous PCBs in de novo coronary artery disease and to explore whether hydrophilic versus hydrophobic excipient surface properties modify these outcomes. METHODS: We performed a systematic review and network meta-analysis of randomised trials evaluating PCBs for de novo coronary artery disease according to the predominant paclitaxel morphology. The primary clinical endpoint was ischaemia-driven target lesion revascularisation (TLR), and the primary angiographic endpoint was late lumen loss (LLL). RESULTS: Twenty-one randomised trials including 3,058 PCB-treated patients were included (crystalline n=2,694; amorphous n=364). No significant differences were observed in TLR rates (odds ratio [OR] 1.03, 95% confidence interval [CI]: 0.44-2.41; I²=1.1%; p=0.945) or LLL (mean difference -0.023 mm, 95% CI: -0.109 to 0.063; I²=29.8%; p=0.605). Secondary endpoints were also comparable, including periprocedural myocardial infarction (OR 1.42, 95% CI: 0.57-3.56), myocardial infarction (OR 0.76, 95% CI: 0.19-3.01), all-cause mortality (OR 1.62, 95% CI: 0.29-9.02), and cardiovascular mortality (OR 1.38, 95% CI: 0.18-10.32). No significant interaction by excipient surface property was detected for TLR or LLL. CONCLUSIONS: In randomised trials of de novo coronary artery disease, crystalline and amorphous PCBs demonstrated comparable clinical and angiographic efficacy. These findings suggest that paclitaxel morphology alone is not a major determinant of outcomes.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.4244/EIJ-D-26-00915",
+  "rec": ""
+ },
+ {
+  "idx": 53,
+  "journal": "Eur Heart J",
+  "title": "Left atrial appendage closure and oral anticoagulation in atrial fibrillation.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Oral anticoagulation (OAC), particularly with direct oral anticoagulants, is the pharmacological standard for prevention of stroke and systemic embolism in atrial fibrillation. However, its long-term use may be limited by bleeding risk, inability to sustain treatment, or patient preference. Transcatheter left atrial appendage closure (LAAC) provides a device-based strategy to reduce left atrial appendage-mediated thromboembolic risk, but its clinical role varies across therapeutic settings. It may be considered as an alternative when long-term OAC is feasible but undesirable or difficult to sustain, as a need when long-term OAC is contraindicated, and as a potential adjunct in patients with residual thromboembolic risk despite adequate anticoagulation. Randomized evidence has evolved from warfarin-controlled trials to contemporary comparisons with direct oral anticoagulant therapy. Pooled randomized data, largely in patients eligible for long-term OAC, indicate similar rates of any stroke and major bleeding with LAAC and medical therapy, while showing lower rates of non-procedural major bleeding but increased risk of ischaemic stroke with LAAC, leaving the overall clinical trade-off uncertain in this population. In contrast, randomized evidence remains limited and inconclusive in patients with a contraindication to long-term OAC, whereas adjunctive transcatheter LAAC is still investigational. Current procedural risk is overall low, but procedural complications and early post-implant antithrombotic therapy warrant consideration, especially in frail patients. This review critically reappraises these distinct therapeutic roles and examines how the indication for LAAC, the strength of supporting evidence, and the balance between ischaemic and bleeding outcomes should guide patient selection.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag925",
+  "rec": ""
+ },
+ {
+  "idx": 54,
+  "journal": "Circulation",
+  "title": "ACBP Drives Residual Atherosclerotic Risk by Senescence and Inflammation.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Residual cardiovascular risk in patients with atherosclerosis remains unacceptably high despite optimal lipid control, underscoring the need for novel therapeutic targets beyond dyslipidemia. Here, we identify ACBP (acyl-coenzyme A-binding protein) as a previously unrecognized mediator of atherosclerosis that couples vascular inflammation to cellular senescence independently of lipid burden. METHODS: Circulating ACBP levels were measured in human cohorts with clinical and subclinical atherosclerosis. Plasma proteomics, single-cell RNA sequencing, and spatial transcriptomics were used to define associated molecular and cellular mechanisms. Functional effects of ACBP neutralization were assessed in mouse models of atherosclerosis. Mendelian randomization analyses evaluated potential causal relationships in humans. RESULTS: Across 2 independent human cohorts (n=2600), circulating ACBP levels were associated with the extent of atherosclerosis, independently of LDL (low-density lipoprotein) cholesterol and other traditional cardiovascular risk factors. Plasma proteomic profiling revealed that high ACBP levels were associated with proinflammatory cytokines and a robust senescence-associated secretory phenotype signature. Reanalysis of published single-cell and spatial transcriptomics datasets of human plaques validated these associations in situ, revealing that local ACBP expression is associated with proinflammatory and senescent cell populations, especially macrophages. In atherosclerosis-prone Ldlr-/- and Apoe-/- mice, monoclonal antibody-mediated neutralization of ACBP reduced plaque burden and macrophage infiltration without altering plasma lipid concentrations. Instead, ACBP blockade attenuated vascular inflammation and cellular senescence, establishing a lipid-independent mechanism. In patients with established atherosclerotic cardiovascular disease receiving lipid-lowering therapy (n=390), elevated ACBP levels persisted alongside a proinflammatory and prosenescent plasma signature. Mendelian randomization across 3 independent cohorts supported a potential causal relationship between genetically elevated ACBP and atherosclerotic cardiovascular disease. CONCLUSIONS: Circulating ACBP is a novel biomarker and targetable driver of residual risk in patients with or at risk of atherosclerotic cardiovascular disease.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCULATIONAHA.126.079432",
+  "rec": ""
+ },
+ {
+  "idx": 55,
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "title": "Artificial intelligence screening of consecutive routine echocardiographic examinations: the AI-SCREEN-HCM study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: The clinical implications of artificial intelligence (AI)-based detection of hypertrophic cardiomyopathy (HCM) remain uncertain. We evaluated AI classifications and associated patient characteristics in routine echocardiography. METHODS AND RESULTS: An externally developed deep learning model was retrospectively applied to consecutive adult echocardiograms at a single centre over 6 months; 1341/8296 examinations (16.2%) were excluded for poor image quality. The primary endpoint was AI positivity without prior documented HCM among AI-evaluable patients. Of 6124 eligible patients, 5864 (95.8%) were AI evaluable. Among 411 AI-positive patients, 319 lacked documented HCM (5.4% of evaluable patients). Compared with patients with documented HCM, these patients were older (median age, 77 vs. 71 years), had lower maximum wall thickness (11.5 ± 2.3 vs. 15.9 ± 2.8 mm), and more frequently had moderate-or-greater aortic stenosis (12.3% vs. 1.9%) or prior aortic valve replacement (27.6% vs. 6.5%). Positive per cent agreement was 85.2% (92/108) overall, 68.8% for apical HCM, and 92.1% for non-apical HCM. Among the 319 AI-positive patients without documented HCM, one (0.3%) was subsequently diagnosed with HCM, and three (0.9%) had suspected obstructive HCM with incomplete diagnostic evaluation. CONCLUSION: AI-positive patients without documented HCM formed a heterogeneous population; AI positivity alone did not establish HCM. AI-positive findings require clinical interpretation, particularly with coexisting aortic valve disease. Detection was lower for apical HCM. Prospective diagnostic verification is needed to establish clinical yield.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ehjci/jeag333",
+  "rec": ""
+ },
+ {
+  "idx": 56,
+  "journal": "Eur Heart J",
+  "title": "Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Whether the health effects of ultra-processed foods (UPF) are attributable to processing itself or overall diet quality remains uncertain. Novel dietary indices were constructed to characterize diet in two dimensions simultaneously: the overall diet quality measured by healthy or unhealthy plant-based diet index (hPDI or uPDI) and food processing levels reflected by the ultra-processed food (UPF) content. METHODS: The study included 203 275 participants from three large US cohorts (Nurses' Health Study I/II, Health Professionals Follow-Up Study) who were free of cancer, cardiovascular disease (CVD), and type 2 diabetes (T2D) at baseline. Hazard ratios (HRs) were estimated using Cox proportional hazards models. RESULTS: During follow-up, 26 209 CVD cases, 21 006 T2D cases, and 55 493 deaths were documented. Participants reporting high adherence to hPDI had a lower risk of CVD, regardless of the UPF contents of these diets, with HRs (per 10-unit increment) of .91 (.89-.93) and .91 (.88-.93) for hPDI with high UPF contents and hPDI with low UPF contents, respectively. Conversely, participants reporting high adherence to uPDI had a higher CVD risk, regardless of whether these diets were enriched with ultra-processed or less processed food items, with HRs of 1.11 (1.08-1.13) and 1.10 (1.07-1.13), respectively. Similar patterns of associations were observed for T2D and mortality. Multiple sensitivity analyses demonstrated the robustness of these observations. CONCLUSIONS: There was no clear evidence that the associations of healthy or unhealthy plant-based diets with the risk of CVD, T2D, and mortality differ by their UPF contents. These data suggest that diet quality shall remain to be the primary focus of dietary advice for preventing major cardiometabolic diseases. Future studies are warranted to examine these associations using instruments that measure UPF intake with improved precision.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag957",
+  "rec": ""
+ },
+ {
+  "idx": 57,
+  "journal": "Nat Cardiovasc Res",
+  "title": "Estimating treatment effects from clinical practice data in cardiovascular medicine to guide decision-making.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "When evidence from randomized controlled trials (RCTs) is incomplete, real-world evidence derived from longitudinal clinical practice data may help fill evidence gaps for treatment questions that RCTs cannot or will not address. However, drawing causal inferences from observational healthcare data requires methodological rigor. Emulating a target trial provides a principled approach to clarifying the research question and operationalizing nonrandomized database studies to replicate the rigor of a hypothetical RCT. This involves aligning the study designs, measurements and analytical strategies and adjusting for confounders in clinical treatment selection rather than relying on random treatment assignment. This practical Review outlines six guiding steps, from formulating a causal research question to transparent reporting, that help investigators reduce common biases, improve internal validity, and increase confidence in findings from clinical practice data in cardiovascular medicine.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s44161-026-00934-z",
+  "rec": ""
+ },
+ {
+  "idx": 58,
+  "journal": "Heart Rhythm",
+  "title": "Myocarditis as a cause of sudden cardiac death in the young: temporal trends and characteristics in a nationwide cohort.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Myocarditis is a recognized cause of sudden cardiac death (SCD) in young individuals, yet population-level data remains limited. OBJECTIVE: To describe the epidemiology, temporal changes, and aetiological and pathological features of myocarditis-associated SCD in young Australians using a nationwide, autopsy-based cohort. METHODS: Using data from the National Coronial Information System, all autopsied cases of SCD among individuals aged 1-50 years between 2004 and 2023 were screened for evidence of myocarditis. Cases were manually adjudicated. Incidence rates were calculated using national population data, and temporal trends were assessed using Poisson regression. RESULTS: A total of 428 cases of myocarditis-associated SCD were identified over 313 million person-years of follow-up, corresponding to an overall incidence rate of 0.14 (95% CI: 0.12-0.15)/100,000 person-years. Incidence rates declined significantly over the study period, with an annual percentage change of -2.75% (95% CI: -4.34 to -1.13). Cases occurred more commonly in males with an incidence rate ratio of 1.64 (95% CI: 1.35-2.00) and in a non-linear age distribution, with a peak in early childhood, a nadir in late childhood, and increasing incidence through adulthood. Myocarditis was classified as the primary cause of death in 326 (76%) cases. Lymphocytic infiltrates were the predominant histopathological finding, and a presumed viral aetiology was most frequently assigned. CONCLUSION: Myocarditis-related SCD was rare in young Australians, with incidence rates declining in the 21st century. Cases occurred predominantly in males and were often associated with lymphocytic myocarditis of presumed viral aetiology.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.12.009",
+  "rec": ""
+ },
+ {
+  "idx": 59,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Brachial-Ankle Pulse Wave Velocity and Cardiovascular Outcomes After Early Blood Pressure Control: A Post Hoc Analysis of the STEP Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Whether arterial stiffness identifies residual cardiovascular risk after successful intensive blood pressure (BP) control is uncertain. We examined the association of baseline brachial-ankle pulse wave velocity (baPWV) with subsequent cardiovascular events in the STEP trial. METHODS: This post hoc study used a fixed 12-month landmark design. Participants assigned to intensive treatment were included if they had baseline baPWV data, achieved a 0- to 12-month time-weighted average systolic blood pressure ≤130 mm Hg based on at least 3 office measurements, remained free of the primary outcome through 12 months, and had valid subsequent follow-up. Participants were categorised by baPWV <1800 or ≥1800 cm/s. The primary outcome was the first post-landmark occurrence of stroke, acute coronary syndrome, acute decompensated heart failure, coronary revascularization, atrial fibrillation, or cardiovascular death. RESULTS: Among 1,901 participants, 1,189 had baPWV <1800 cm/s and 712 had baPWV ≥1800 cm/s. During a median 2.37-year post-landmark follow-up, 90 participants experienced the primary outcome. Higher baPWV was associated with greater risk in the unadjusted model (HR: 1.64; 95% CI: 1.06-2.54; P=0.027) and after adjustment for age, sex, body mass index, baseline systolic blood pressure, and first-year time-weighted average systolic blood pressure (HR: 1.67; 95% CI: 1.04-2.67; P=0.034). Findings were directionally consistent after additional blood pressure adjustment, continuous baPWV modelling, and propensity score matching. CONCLUSION: Elevated baseline baPWV is associated with higher cardiovascular risk despite early blood pressure control, suggesting potential prognostic information regarding residual vascular risk.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag610",
+  "rec": ""
+ },
+ {
+  "idx": 60,
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "title": "Resting Lung Ultrasound B-Lines and Mortality in Patients with Chronic Coronary Syndromes.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Pulmonary congestion, detected by lung ultrasound (LUS) B-lines, is a key sign of hemodynamic impairment. Its prognostic value, integrated with resting transthoracic echocardiography (TTE), is undefined in chronic coronary syndromes (CCS). METHODS: In a retrospective analysis of prospectively acquired data of an international, multicenter study, 9, 394 CCS patients underwent a resting TTE for left ventricular (LV) ejection fraction (EF) by Simpson's method and a simplified 4-site LUS exam. B-lines were categorized as 0-1 (absent, score 0), 2-4 (mild, score 1), 5-9 (moderate, score 2), and ≥10 (severe, score 3). The endpoint was all-cause mortality. RESULTS: Pulmonary congestion (≥2 B-lines) was present in 1,414 patients (15.1%). LV EF was 59.7±8.9%. EF and B-lines showed a linear, weak, negative correlation (rho = -0.122, p < 0.001). During a median follow-up of 25 months (interquartile range:13-38 months), 282 deaths occurred. Presence of B-lines was associated with increased 2-year mortality in the 973 patients with EF <50% (10.6% vs 3.7%, chi-square= 27.3, p<0.0001) and in the 8421 patients with EF ≥50% (4.1% vs 1.7%, chi-square=47.3, p<0.0001). The exposure-adjusted death rate was lowest in patients with a B-lines score of 0 (1.0 per 100 person-years), and increased progressively in scores 1 (2.3 per 100 person-years), 2 (3.1 per 100 person-years), and 3 (5.5 per 100 person-years; p < 0.001 for trend and intergroup differences). Multivariable Cox analysis identified LVEF (HR 0.967, 95% CI 0.956-0.978, p<0.001), and B-lines score 1-mild (HR 1.788, 95% CI 1.323-2.417, p<0.001), 2-moderate (HR 2.241, 95% CI 1.454-3.455, p=0.001), and 3-severe (HR 2.600, 95% CI 1.626-4.157, p<0.001) as independently associated with mortality. CONCLUSION: In a large, heterogeneous CCS cohort, resting LUS B-lines provide useful risk stratification beyond standard TTE-based LVEF for association with mortality. A B-line score of increasing severity is associated with worse outcomes across all EF values.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ehjci/jeag353",
+  "rec": ""
+ },
+ {
+  "idx": 61,
+  "journal": "Nat Cardiovasc Res",
+  "title": "Angiotensin II-induced hypertension induces innate immune memory and promotes atherosclerosis progression.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Hypertension confers substantial residual risk of atherosclerotic cardiovascular disease (ASCVD) even after blood pressure is controlled, suggesting that hypertensive signaling leaves a persistent pathogenic program. Here we show that angiotensin II (Ang II) induces trained immunity in hematopoietic progenitors, generating monocyte progeny with enhanced inflammatory cytokine production and metabolic rewiring. Bone marrow from Ang II-treated mice accelerated atherosclerosis after transplantation into Ldlr-/- recipients, despite the absence of continued Ang II exposure, demonstrating durable and transferable reprogramming of the hematopoietic system. Monocytes from recipient mice retained transcriptional features of innate immune memory for up to 14 weeks. This inflammatory program was not prevented by angiotensin receptor blockade but was abrogated by genetic deletion or antibody-mediated inhibition of dectin-1. These findings identify dectin-1 as a noncanonical mediator of Ang II-induced trained immunity and establish a blood-pressure-independent mechanism linking hypertension to persistent myeloid activation and long-term ASCVD risk.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s44161-026-00915-2",
+  "rec": ""
+ },
+ {
+  "idx": 62,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Development and External Validation of the GLORIA-AF Death Weighted Risk Score for Patients with Atrial Fibrillation.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: All-cause death is a major outcome in patients with atrial fibrillation (AF) even despite oral anticoagulation use, yet risk prediction for all-cause death remains less well established in this population. We aimed to develop and externally validate an interpretable weighted risk score to predict 3-year all-cause death in patients with AF. METHODS: Using Phase II/III data from the prospective multinational GLORIA-AF registry, LASSO-penalized regression with stability selection identified robust baseline predictors, and multivariable Cox regression coefficients were converted into integer weights. Performance was assessed using discrimination, calibration, integrated discrimination improvement (IDI), continuous net reclassification improvement (NRI), and decision-curve analysis. External validation was performed in independent EORP-AF and APHRS-AF registries. RESULTS: Among 20,490 eligible patients in the derivation cohort (mean [SD] age, 69.9 [10.3] years; 9,188 women [44.8%]), all-cause death occurred in 1,632 (8.0%) during 3-year follow-up. Twelve selected predictors formed a 0-27-point score. The derived score achieved a C-index of 0.718 (95% CI, 0.706-0.730), higher than CHA₂DS₂-VASc (0.674; 95% CI: 0.661-0.686; P < 0.001), and the unweighted GLORIA-AF death score (P < 0.001), with no significant difference from the full multivariable Cox regression (P = 0.548), more complex statistical or machine learning models. In external validation (11,862 patients; 542 all-cause deaths), the C-index was 0.744 (95% CI, 0.726-0.763) versus 0.711 for CHA₂DS₂-VASc (95%CI, 0.692-0.731; P < 0.001). IDI/NRI, calibration, and decision-curve analyses supported improved risk differentiation, close calibration, and generally greater net benefit than CHA₂DS₂-VASc. The score retained higher discrimination than CHA₂DS₂-VASc among patients not receiving baseline anticoagulation (P < 0.001). CONCLUSION: The GLORIA-AF Death Weighted Risk Score improved all-cause death risk prediction while retaining clinical usability. It may therefore serve as an adjunctive prognostic tool for more granular all-cause death risk stratification, supporting comprehensive risk assessment and individualized management in patients with AF.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag616",
+  "rec": ""
+ },
+ {
+  "idx": 63,
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "title": "N-terminal pro-B-type natriuretic peptide association, reproducibility, and measurability of HFA-PEFF major and minor echocardiographic criteria: insights from the PORTHOS study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: The HFA-PEFF score combines consensus-weighted echocardiographic criteria and natriuretic peptides. We examined whether the major/minor hierarchy was reflected in N-terminal pro-B-type natriuretic peptide (NT-proBNP) associations, assessed reproducibility and measurability, and explored the 2026 European Society of Cardiology (ESC) criteria. METHODS AND RESULTS: In a selected echocardiographic subcohort of the population-based PORTHOS study, 2077 adults aged ≥50 years in sinus rhythm, with left ventricular ejection fraction ≥50% and no significant valvular disease, were analysed (1808 with NT-proBNP ≥125 pg/mL and/or self-reported prior heart failure (HF); 269 random controls with NT-proBNP <125 pg/mL). Thirteen continuous echocardiographic parameters were examined in separate linear models of log NT-proBNP adjusted for age, sex, estimated glomerular filtration rate, and hypertension. Left atrial volume index (LAVi); standardized β = 0.20, 95% CI 0.14-0.26], average E/e' (β = 0.17, 0.12-0.22) and left ventricular mass index (β = 0.15, 0.10-0.20) were among the strongest; major-weighted septal e' (β = 0.01, -0.04 to 0.06) and relative wall thickness (RWT); β = -0.04, -0.09 to 0.02] showed null or paradoxical associations across analyses. LAVi and E/e' were reproducible and almost universally measurable; RWT was less reproducible and tricuspid regurgitation velocity was measurable in 74%. Among 1198 participants with HF symptoms or signs and no prior diagnosis, 782 (65%) fulfilled ≥1 2026 ESC echocardiographic criterion despite NT-proBNP below age-specific thresholds. CONCLUSION: Associations with NT-proBNP did not consistently mirror HFA-PEFF weighting. LAVi and E/e' combined relatively strong associations with good reproducibility and measurability, whereas annular e' and RWT showed null or paradoxical associations. This highlights heterogeneity among similarly weighted criteria and supports evaluation of their diagnostic contributions in HF with preserved ejection fraction.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ehjci/jeag334",
+  "rec": ""
+ },
+ {
+  "idx": 64,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Extreme cardiovascular risk in older adults: toward a geriatric syndrome framework A narrative review.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Extreme cardiovascular risk identifies patients at the highest probability of major adverse cardiovascular events (MACE), yet in older adults its clinical expression exceeds conventional risk stratification. We explored whether extreme cardiovascular risk in older adults can be conceptualized as a geriatric syndrome and propose an operational framework for its management. METHODS: Narrative review following SANRA criteria. MEDLINE was searched to October 2026 using two complementary strategies (extreme or very-high cardiovascular risk terminology; geriatric constructs applied to cardiovascular disease in older adults), supplemented by guideline hand-searching and targeted searches for pivotal trials. RESULTS: Extreme cardiovascular risk in older adults shares the core features of a geriatric syndrome: age-related concentration, coexistence with multimorbidity and polypharmacy, major impact on function and quality of life, and a multifactorial biological substrate. We propose ECVR-CARE, with four domains: Comorbidity and competing-risk management; Avoid cardiovascular and geriatric harm; Restore function, resilience and reserve; and Evaluation and dynamic reassessment. Frailty and established disability, assessed separately, define mutually exclusive fit, frail and disabled decision phenotypes; randomized evidence indicates that frail patients retain relative benefit from guideline-directed therapies, whereas MACE reduction need not translate into disability-free survival. Because conventional risk models lose discrimination in the very old, we propose a triple assessment integrating the vascular threat, physiological reserve and person-centred context. CONCLUSION: Conceptualizing extreme cardiovascular risk in older adults as a geriatric syndrome shifts the clinical goal from isolated MACE prevention to preservation of reserve, autonomy and quality of life. ECVR-CARE and the triple assessment are proposed frameworks that require prospective validation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag624",
+  "rec": ""
+ },
+ {
+  "idx": 65,
+  "journal": "Circ Res",
+  "title": "Tryptophan-Enriched Diet Extends Life Span of Transplanted Heart.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Immune-mediated endothelial cell dysfunction and death are critical events following heart transplantation, in which metabolic alterations, particularly those involving amino acid pathways, such as tryptophan metabolism, have emerged as key regulatory factors. However, the specific effects of dietary tryptophan intake on endothelial barrier protection in cardiac transplantation, as well as the underlying mechanisms, remain unknown. METHODS: A heterotopic heart transplantation model was established in mice fed a tryptophan-enriched or control diet. Cardiac function and histochemical analysis assessed tryptophan metabolism's impact on allograft survival. The 16S rRNA sequencing and targeted metabolomics characterized gut microbiota and serum metabolite alterations. Endothelial-specific AhR (aryl hydrocarbon receptor) knockout mice defined AhR's role in graft protection. Single-nucleus RNA sequencing, immunoprecipitation, and various molecular techniques investigated the endothelial protective mechanisms of AhR in cardiac allografts. RESULTS: Mice fed a tryptophan diet exhibited prolonged graft contractility after heart transplantation, along with preserved microvascular endothelial structure and reduced immune cell infiltration. Tryptophan intake reshaped the gut microbiota, notably enriching Ruminococcus gnavus (R. gnavus). Oral supplementation with R. gnavus extended graft survival, an effect accompanied by elevated serum levels of 5-hydroxyindole-3-acetic acid, which activated endothelial AhR signaling to maintain vascular integrity. Mechanistically, activation of AhR leads to its binding to the LAMP3 (lysosomal-associated membrane protein 3) promoter region, thereby suppressing LAMP3 transcriptional expression. Additionally, activated AhR interacts with LAMP3 protein and exerts E3 ubiquitin ligase activity to promote degradation of LAMP3, thereby inhibiting lysosome-associated endothelial pyroptosis through the LAMP3-LAMP1-caspase‑1-GSDMD (gasdermin D) signaling axis. CONCLUSIONS: These findings demonstrate that a tryptophan diet prolongs cardiac allograft survival by reshaping the gut microbiota and enhancing 5-hydroxyindole-3-acetic acid production, which activates endothelial AhR signaling to preserve vascular integrity. This highlights a potential therapeutic strategy to improve graft outcomes.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCRESAHA.126.328653",
+  "rec": ""
+ },
+ {
+  "idx": 66,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Systolic blood pressure and risk of cardiovascular events, functional decline, and death in older adults: the role of geriatric vulnerability.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Guidelines ask clinicians to weigh geriatric vulnerability, yet disagree on the net benefit of treating systolic blood pressure (SBP) 130-139 mmHg in those ≥85 years or frail. We examined how SBP relates to cardiovascular events, functional decline and death, whether vulnerability changes these associations, and which outcomes carry its excess risk. METHODS: In Chinese, English and US cohorts (16,829 adults ≥60 years), we pooled risk ratios (RRs) by SBP category (reference 130-139 mmHg) for cardiovascular disease (CVD) and functional decline (co-primary), and rate ratios for death. Modification by vulnerability factors (frailty, functional limitation, cognitive impairment, falls, comorbidity, age and burden) was tested with false-discovery-rate (q) correction, and absolute risks compared across strata. RESULTS: At SBP ≥150 mmHg, ratios were 1.17 (95% confidence interval 1.04-1.32) for mortality, 1.08 (0.97-1.19) for CVD and 1.03 (0.95-1.11) for functional decline. No factor detectably modified the SBP-CVD association. The mortality excess attenuated with age (q=0.018) and, partly through differential survival, the functional-decline association with frailty (q=0.045); both, unlike functional limitation for mortality (q=0.028), held in a one-stage test of common modification (q=0.035). Vulnerability strata differed least in CVD risk; adults about whom guidelines disagree had adjusted RRs of 1.89 (1.66-2.15), 1.90 (1.50-2.41) and 1.19 (0.98-1.45) for functional decline, death and CVD versus equal-SBP peers. CONCLUSION: No vulnerability factor detectably modified the SBP-CVD association; age modified the SBP-death and frailty the SBP-functional-decline association. Higher SBP was associated with death. More vulnerable adults' excess risk, including where guidelines disagree, lay mainly in functional decline and death, which trials should measure.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag625",
+  "rec": ""
+ },
+ {
+  "idx": 67,
+  "journal": "Hypertension",
+  "title": "Dihydropyridine Calcium Channel Blockers for the Prevention of Dementia in Patients With Hypertension.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Emerging evidence suggests that dihydropyridine calcium channel blockers (DHPs), commonly used first-line antihypertensive medications, may have neuroprotective effects independent of their effect on blood pressure. However, not all DHPs cross the blood-brain barrier (BBB). We therefore aimed to assess whether use of BBB-crossing DHPs is associated with a reduced risk of dementia compared with BBB-noncrossing DHPs. METHODS: We used the United Kingdom's Clinical Practice Research Datalink to form a cohort of patients with hypertension aged ≥50 years who were newly prescribed a BBB-crossing or BBB-noncrossing DHP between 1995 and 2023. Using an as-treated exposure definition, the hazard ratio and 95% CI for dementia associated with BBB-crossing DHPs were estimated by Cox regression with inverse-probability of treatment and censoring weights. In a secondary analysis, we addressed potential time-varying confounding by blood pressure using the parametric g-formula. RESULTS: The cohort included 410 264 BBB-crossing and 1 145 456 BBB-noncrossing DHP users (mean age, 68.1 years; 56.2% female). During 6 574 058 person-years of follow-up 34 860 incident dementia cases occurred (incidence rate, 5.30 [95% CI, 5.25-5.36] per 1000 person-years). BBB-crossing DHPs were not associated, positively or negatively, with a reduced risk of dementia compared with BBB-noncrossing DHP in either the primary Cox regression analysis (hazard ratio, 1.01 [95% CI, 0.99-1.04]) or using the parametric g-formula (hazard ratio, 0.99 [95% CI, 0.91-1.08]). CONCLUSIONS: In this large population-based cohort study, BBB-crossing DHPs were not associated with a reduced risk of dementia compared with BBB-noncrossing DHPs. Prescribing DHPs based on their permeability to the BBB does not appear justified.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/HYPERTENSIONAHA.126.27487",
+  "rec": ""
+ }
+]

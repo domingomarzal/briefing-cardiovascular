@@ -1,0 +1,1179 @@
+[
+ {
+  "pmid": "43170751",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.11.002",
+  "title": "Dapagliflozin Therapy and Myocardial Perfusion Reserve in Women With ANOCA: A Pilot Randomized Trial.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43148262",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103587",
+  "title": "Interpreting Reported Brier Scores in a Heart Failure Readmission Prediction Model.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43149189",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103498",
+  "title": "Measuring the First Dose: Evidence From a Learning Health System.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43168239",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag834",
+  "title": "What comes AFTER risk prediction? From mortality estimation to safe discharge in atrial fibrillation.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43159068",
+  "journal": "JAMA",
+  "doi": "10.1001/jama.2026.20682",
+  "title": "Anomalous Aortic Origin of a Coronary Artery.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43171712",
+  "journal": "Atherosclerosis",
+  "doi": "10.1016/j.atherosclerosis.2026.121989",
+  "title": "Effect of evinacumab on Lp(a) levels in adults and adolescents with homozygous familial hypercholesterolaemia (HoFH): Insights from the ELIPSE open-label extension study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43158655",
+  "journal": "JACC Clin Electrophysiol",
+  "doi": "10.1016/j.jacep.2026.11.003",
+  "title": "Catheter or Calendar? Defining Value in a New Era of AF Ablation.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43159663",
+  "journal": "N Engl J Med",
+  "doi": "10.1056/NEJMc2613283",
+  "title": "Functional Coronary Angiography in STEMI.",
+  "ptypes": [
+   "Letter",
+   "Comment"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43159736",
+  "journal": "Eur J Prev Cardiol",
+  "doi": "10.1093/eurjpc/zwag618",
+  "title": "Yield of bedside screening for transthyretin cardiac amyloidosis in older adults referred for device implantation after syncope.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43147912",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.083074",
+  "title": "Restoring Proteostatic Balance in the Failing Right Ventricle: The Promise and Complexities of ROR2.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43170709",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag915",
+  "title": "Intramyocardial haemorrhage complicating acute infarction: a new therapeutic target?",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43158143",
+  "journal": "J Am Heart Assoc",
+  "doi": "10.1161/JAHA.126.055547",
+  "title": "\"Forever Chemical\" and Cardiac Arrhythmias: Mechanistic Insights From Human iPSC Derived Cardiomyocyte Model.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43165636",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.083265",
+  "title": "Primary Prevention of Cardiovascular Disease: A Historical Perspective.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43146400",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag769",
+  "title": "ESC EuroAsia Summit in Almaty (Kazakhstan): turning regional dialogue into action.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43158264",
+  "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.10.052",
+  "title": "REFINE-ing the Threshold: Age- and Sex-Adjusted Myocardial Flow Reserve for Precision Cardiovascular Risk Stratification.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43146401",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag886",
+  "title": "Obesity is not a choice: biological vulnerability in an obesogenic environment.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43152396",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "doi": "10.1093/ehjci/jeag346",
+  "title": "Spatial and Temporal Limits of 3D TEE Quantification of Mitral Regurgitation in Destructive Infective Endocarditis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43147916",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.078561",
+  "title": "Letter by Yuan et al Regarding Article, \"High-Dose Versus Standard-Dose Influenza Vaccine and Cardiovascular Outcomes in Older Adults: The FLUNITY-HD Prespecified Pooled Analysis\".",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43160283",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.11.052",
+  "title": "Dronedarone, amiodarone and direct oral anticoagulants: assessing clinical relevance of potential drug interactions in the era of antithrombotic stewardship.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43147915",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.081826",
+  "title": "A Delayed Post-Myocardial Infarction Ventricular Septal Defect Diagnosed More Than 6 Months After Initial Infarct.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43152404",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag958",
+  "title": "Weekly Journal Scan: Bridging the gap between evidence and practice through the evaluation of P2Y12 inhibitor treatment policies after acute coronary syndromes.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43166509",
+  "journal": "Lancet",
+  "doi": "10.1016/S0140-6736(26)01993-8",
+  "title": "The RATE trial: anticoagulation during ECMO.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43159665",
+  "journal": "N Engl J Med",
+  "doi": "10.1056/NEJMc2613283",
+  "title": "Functional Coronary Angiography in STEMI. Reply.",
+  "ptypes": [
+   "Letter",
+   "Comment"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43149190",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103510",
+  "title": "Donor-Derived Cell-Free DNA in DEFINE-HT: Distinguishing Concurrent Graft Injury From Prognosis.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43166499",
+  "journal": "Lancet",
+  "doi": "10.1016/S0140-6736(26)02309-3",
+  "title": "Survodutide and the heart: cardiovascular safety established but MACE reduction unproven.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43152267",
+  "journal": "EuroIntervention",
+  "doi": "10.4244/EIJ-E-26-00016",
+  "title": "Intracoronary optical coherence tomography-near-infrared autofluorescence imaging reveals new features of coronary atherosclerosis pathobiology.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43170780",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103582",
+  "title": "In Search of \"Rejection-Ness\": Molecular Approaches to Biopsy-Negative Rejection in Heart Transplantation.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43179648",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103647",
+  "title": "Management and Outcomes of Left Main Spontaneous Coronary Artery Dissection.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/12"
+ },
+ {
+  "pmid": "43159084",
+  "journal": "JAMA Cardiol",
+  "doi": "10.1001/jamacardio.2026.5694",
+  "title": "Atrial Fibrillation Burden-A New Metric to Evaluate Genetic Risk.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43146444",
+  "journal": "Hypertension",
+  "doi": "10.1161/HYPERTENSIONAHA.126.28111",
+  "title": "Net Effect of Bedtime Antihypertensive Dosing in BedMed Using Win Statistics.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43152829",
+  "journal": "JACC Cardiovasc Interv",
+  "doi": "10.1016/j.jcin.2026.09.034",
+  "title": "Delayed Pulmonary Artery Pseudoaneurysm After Balloon Pulmonary Angioplasty.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43152262",
+  "journal": "EuroIntervention",
+  "doi": "10.4244/EIJ-D-26-01093",
+  "title": "Letter: When does the clock start in BETULA?",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43170312",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "doi": "10.1093/ehjci/jeag351",
+  "title": "Race-Free Estimation of Renal Function and Its Implications for Prognostic Staging in Transthyretin Cardiac Amyloidosis.",
+  "ptypes": [
+   "Editorial",
+   "Comment"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43149188",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103572",
+  "title": "Breaking the Silos: Coordinated Care as the Next CKM Frontier.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43170759",
+  "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.10.056",
+  "title": "2026 ACC Primary Prevention Guideline-at-a-Glance.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43152261",
+  "journal": "EuroIntervention",
+  "doi": "10.4244/EIJ-D-26-00813",
+  "title": "Microvascular resistance reserve and myocardial mass.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43170313",
+  "journal": "Europace",
+  "doi": "10.1093/europace/euag355",
+  "title": "Sleep apnoea and atrial fibrillation occurrence in hypertrophic cardiomyopathy: a prospective observational study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43170773",
+  "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.11.140",
+  "title": "Talking to a 30-Year-Old About Cardiovascular Prevention.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43159730",
+  "journal": "Eur J Prev Cardiol",
+  "doi": "10.1093/eurjpc/zwag603",
+  "title": "Cardiometabolic Risk and Adiposity in Indigenous Communities in Northeast Brazil: The PAI Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43147909",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.081389",
+  "title": "Symptoms Preceding Sudden Cardiac Arrest: A Mixed-Methods Study of Survivors After Hospital Discharge.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43147918",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.078680",
+  "title": "Letter by Huang and Xie Regarding Article, \"High-Dose Versus Standard-Dose Influenza Vaccine and Cardiovascular Outcomes in Older Adults: The FLUNITY-HD Prespecified Pooled Analysis\".",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43172604",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.12.007",
+  "title": "Open window mapping and pulsed-field ablation of refractory right lateral accessory pathways using a lattice-tip catheter.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43165702",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.083266",
+  "title": "Primary Prevention of Cardiovascular Disease: Implementation Strategies.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43158658",
+  "journal": "JACC Clin Electrophysiol",
+  "doi": "10.1016/j.jacep.2026.10.034",
+  "title": "Beyond the Scar: Epicardial Adipose Tissue and Lipomatous Metaplasia in VT Ablation and Arrhythmia Recurrence.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43159081",
+  "journal": "JAMA Cardiol",
+  "doi": "10.1001/jamacardio.2026.5586",
+  "title": "Sex Differences in Industry General Payments Across US Cardiology Subspecialties.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43179649",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103645",
+  "title": "Sex Differences in Cardiovascular Magnetic Resonance Findings Suggest Under-recognition of Women With AL Amyloidosis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43147910",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.081982",
+  "title": "Human Atherosclerotic Plaques Show Signs of Intercellular Plasticity and Clonal Coevolution on the Basis of Single-Cell SNVs as Natural Barcodes.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43158095",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag1021",
+  "title": "A penetrating gastric ulcer mimicking myocardial infarction.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43152263",
+  "journal": "EuroIntervention",
+  "doi": "10.4244/EIJ-D-26-01134",
+  "title": "Reply: When does the clock start in BETULA?",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43158118",
+  "journal": "J Am Heart Assoc",
+  "doi": "10.1161/JAHA.126.056081",
+  "title": "From Sweden With Love: Licensed to Generalize?",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43159655",
+  "journal": "N Engl J Med",
+  "doi": "10.1056/NEJMe2612574",
+  "title": "The Valve before the Stent - Sequencing Coronary Revascularization and TAVI.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43171710",
+  "journal": "Atherosclerosis",
+  "doi": "10.1016/j.atherosclerosis.2026.121992",
+  "title": "Expression of Concern: HIV protease inhibitors increase TNF-α and IL-6 expression in macrophages: Involvement of the RNA-binding protein HuR.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43165653",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.083399",
+  "title": "Considering Childhood: Bolstering and Broadening Primary Prevention of Atherosclerotic Cardiovascular Disease Across the Life Span.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43147913",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.082082",
+  "title": "Response by Johansen et al to Letter Regarding Article, \"High-Dose Versus Standard-Dose Influenza Vaccine and Cardiovascular Outcomes in Older Adults: The FLUNITY-HD Prespecified Pooled Analysis\".",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43159106",
+  "journal": "JAMA",
+  "doi": "10.1001/jama.2026.23307",
+  "title": "Coronary Artery Calcium Score Added to the PREVENT-ASCVD Equations-Reply.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43173270",
+  "journal": "Nat Cardiovasc Res",
+  "doi": "10.1038/s44161-026-00958-5",
+  "title": "Beyond the HORIZON for Lipoprotein (a).",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43149130",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.04.020",
+  "title": "Size and Severity of Ischemia Are Distinct and Equally Important Components of the Total Ischemic Burden.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43160344",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "doi": "10.1093/ehjci/jeag309",
+  "title": "From attenuation correction to opportunistic phenotyping: can routine CT reveal physical fitness?",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43155229",
+  "journal": "Nat Rev Cardiol",
+  "doi": "10.1038/s41569-026-01372-x",
+  "title": "Implementing the Perth Declaration and eliminating rheumatic heart disease by 2040.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43179567",
+  "journal": "Eur J Prev Cardiol",
+  "doi": "10.1093/eurjpc/zwag627",
+  "title": "Remnant cholesterol: a new dimension of cardiovascular risk heterogeneity in familial hypercholesterolaemia.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/12"
+ },
+ {
+  "pmid": "43164115",
+  "journal": "Circ Cardiovasc Interv",
+  "doi": "10.1161/CIRCINTERVENTIONS.126.017636",
+  "title": "Response by Tehrani et al to Letter Regarding Article, \"Influence of Chronic Kidney Disease on Outcomes After Paclitaxel-Coated Balloon Angioplasty for Coronary In-Stent Restenosis\".",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43179647",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103646",
+  "title": "Closing the Gap: Integrating Spontaneous Coronary Artery Dissection Into Medical Education.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43165700",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.083956",
+  "title": "A Unifying Approach: Why the Primary Prevention of Cardiovascular Disease Guideline Is Relevant to Brain Health.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43149131",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.09.009",
+  "title": "REPLY: Size and Severity of Ischemia Are Distinct and Equally Important Components of the Total Ischemic Burden.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43158649",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103584",
+  "title": "Small but Mighty: Can Plasma MicroRNAs Inform About Pathophysiology and Serve as a Biomarker for Hypertrophic Cardiomyopathy?",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43152397",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "doi": "10.1093/ehjci/jeag348",
+  "title": "Justify and optimize: radiation along the chronic coronary syndrome diagnostic pathway.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43159083",
+  "journal": "JAMA",
+  "doi": "10.1001/jama.2026.23157",
+  "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: Research Summary.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43172603",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.11.057",
+  "title": "When AVNRT Looks Like VT: Sensor-Driven Atrial Pacing in a Dual-Chamber Pacemaker.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43159097",
+  "journal": "JAMA",
+  "doi": "10.1001/jama.2026.23668",
+  "title": "Transthyretin Amyloid Cardiomyopathy in Gene Silencer Therapy-Reply.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43149191",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103516",
+  "title": "REPLY: Donor-Derived Cell-Free DNA in DEFINE-HT: Distinguishing Concurrent Graft Injury From Prognosis.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43149128",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.08.020",
+  "title": "Effective RVEF in Tricuspid Regurgitation: Numerical Coherence Before Clinical Thresholding.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43149127",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2025.09.025",
+  "title": "Small Numbers, Big Claims: Why the CMR Findings From ISCHEMIA Require Cautious Interpretation.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43170750",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.11.003",
+  "title": "Cardiac Magnetic Resonance Characteristics and Outcomes Following Alcohol Septal Ablation for Hypertrophic Cardiomyopathy.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43179278",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103593",
+  "title": "Fatal and Nonfatal Heart Failure Hospitalizations Over 25 Years.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43158262",
+  "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.10.057",
+  "title": "To Know and to Act.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43150567",
+  "journal": "Eur J Heart Fail",
+  "doi": "10.1093/ejhf/xuag352",
+  "title": "Interplay Between Systemic Inflammation and Heart Failure Events in Type 2 Diabetes and Chronic Kidney Disease.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43153944",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103573",
+  "title": "Sustained Auricular Nerve Stimulation to Suppress Premature Ventricular Complexes (SANS-PVC): A Randomized, Sham-Controlled Feasibility Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43152412",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "doi": "10.1093/ehjci/jeag352",
+  "title": "Geometric and Temporal Assumptions of 3D TEE Quantification in Destructive Mitral Endocarditis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43149126",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.09.017",
+  "title": "Vascular Ultrasound Plaque Detection in the Era of Advanced Coronary Imaging: Obsolete or Complementary?",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43166454",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103642",
+  "title": "Donor Hepatitis C Status and Cardiac Allograft Vasculopathy Among Heart Transplant Recipients in the United States.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43170778",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103590",
+  "title": "Evaluating a Sensor- and Game-Based Digital Intervention to Promote Heart Failure Self-Care: A Decentralized Randomized Controlled Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43160284",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.11.053",
+  "title": "Author's reply to Dronedarone, amiodarone and direct oral anticoagulants: assessing clinical relevance of potential drug interactions in the era of antithrombotic stewardship.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43166847",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.12.006",
+  "title": "A U-turn in Septal Ablation: A New Route through Obstruction.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43165648",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.083264",
+  "title": "Primary Prevention of Cardiovascular Disease: A User's Guide to the 2026 Guideline.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43147914",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.081919",
+  "title": "Will a Hole in the Heart Fill a Hole in Treatment of Patients With Heart Failure?",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43159062",
+  "journal": "JAMA Cardiol",
+  "doi": "10.1001/jamacardio.2026.5691",
+  "title": "Women in Cardiology-In the Game, but Not Yet on a Level Playing Field.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43154285",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag995",
+  "title": "Heart failure and cardiomyopathies: from mechanisms to novel therapeutic targets.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43149132",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.11.001",
+  "title": "\"Topic of the Year\" in Cardiovascular Imaging: Who Are the Winners?",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43147899",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.084764",
+  "title": "Aficamten Improves Myocardial Energetics, Perfusion and Oxygenation in Obstructive Hypertrophic Cardiomyopathy within 12 Weeks: A Deep Phenotyping Study.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43168417",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag1016",
+  "title": "Non-linearity: the trap for the unprepared.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43146395",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag921",
+  "title": "Beyond the path of least resistance: diagnosing microvascular dysfunction.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43159109",
+  "journal": "JAMA Cardiol",
+  "doi": "10.1001/jamacardio.2026.5155",
+  "title": "Reproductive Selection in Maternal Cardiometabolic Risk.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43158365",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "doi": "10.1093/ehjci/jeag343",
+  "title": "Infected interventricular septal haematoma after attempted left bundle branch area pacing.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43146446",
+  "journal": "Hypertension",
+  "doi": "10.1161/HYPERTENSIONAHA.126.26097",
+  "title": "Under Pressure: Fundamentals and Ceilings for Human and Planetary Health.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43168236",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag922",
+  "title": "Predicting the next tear: recurrence after spontaneous coronary artery dissection beyond the genotype.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43147911",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.080680",
+  "title": "Holiday Heart: Diagnosis and Contributing Etiologies.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43170777",
+  "journal": "JACC Cardiovasc Interv",
+  "doi": "10.1016/j.jcin.2026.10.051",
+  "title": "Implementation Over Knowledge: Addressing Unwarranted Variation in Chronic Limb-Threatening Ischemia.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43150822",
+  "journal": "Europace",
+  "doi": "10.1093/europace/euag358",
+  "title": "Follow up beyond 10 years of implanted Medtronic Sprint Fidelis® leads.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43159664",
+  "journal": "N Engl J Med",
+  "doi": "10.1056/NEJMc2613283",
+  "title": "Functional Coronary Angiography in STEMI.",
+  "ptypes": [
+   "Letter",
+   "Comment"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43159287",
+  "journal": "Eur J Prev Cardiol",
+  "doi": "10.1093/eurjpc/zwag604",
+  "title": "Exercise, microvascular health and cardiovascular prevention: insights from Henner Hanssen.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43165645",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.083295",
+  "title": "The 2026 ACC/AHA Primary Prevention Guideline: Progress, Promise, and Practical Challenges.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43179650",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103648",
+  "title": "Adaptation or Aortopathy? Interpreting Ascending Aortic Size in Active Adults.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43147633",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag850",
+  "title": "Beyond the scale: fat-free mass as cardiometabolic reserve in the era of powerful weight-loss therapies.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43172607",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.12.011",
+  "title": "Continued utility of implantable cardioverter defibrillators following generator exchange in patients with hypertrophic cardiomyopathy.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43160066",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103612",
+  "title": "Intraprocedural Percutaneous Stellate Ganglion Block for Hemodynamically Nontolerated Ventricular Tachycardia During Catheter Ablation.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43152225",
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.126.083869",
+  "title": "Guidance for Addressing Ultraprocessed Foods in Public Policy.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43164116",
+  "journal": "Circ Cardiovasc Interv",
+  "doi": "10.1161/CIRCINTERVENTIONS.126.017534",
+  "title": "Letter by Güner et al Regarding Article, \"Influence of Chronic Kidney Disease on Outcomes After Paclitaxel-Coated Balloon Angioplasty for Coronary In-Stent Restenosis\".",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43152394",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "doi": "10.1093/ehjci/jeag349",
+  "title": "PET-based imaging of cardiac sarcoidosis: does it take two to tango?",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/08"
+ },
+ {
+  "pmid": "43170772",
+  "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.11.134",
+  "title": "Who Cardiovascular Risk Equations Miss: Managing Uncertainty Through Integrated Risk Assessment.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/10"
+ },
+ {
+  "pmid": "43149192",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103496",
+  "title": "Different Paths, Same SUMMIT: Sex Differences in Obesity-Related HFpEF.",
+  "ptypes": [
+   "Editorial"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43159102",
+  "journal": "JAMA",
+  "doi": "10.1001/jama.2026.23303",
+  "title": "Coronary Artery Calcium Score Added to the PREVENT-ASCVD Equations.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43170570",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag991",
+  "title": "Quadricuspid pulmonary valve associated partial anomalous pulmonary venous drainage and a superior vena cava-type atrial septal defect.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43158091",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag830",
+  "title": "Pre-existing cardiovascular disease at cancer diagnosis: a rising burden in need of better surveillance.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43164798",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.11.004",
+  "title": "IVUS-Guided Complex PCI in Real-World Practice: External Validation of the IVUS-CHIP Trial Findings.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/09"
+ },
+ {
+  "pmid": "43168243",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag920",
+  "title": "Cardiac rehabilitation in Europe: when evidence outpaces delivery.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/11"
+ },
+ {
+  "pmid": "43149129",
+  "journal": "JACC Cardiovasc Imaging",
+  "doi": "10.1016/j.jcmg.2026.09.015",
+  "title": "Reply: Effective RVEF in Tricuspid Regurgitation: Numerical Coherence Before Clinical Thresholding.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ },
+ {
+  "pmid": "43148263",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103588",
+  "title": "Reply: Interpreting Reporter Brier Scores in a Heart Failure Readmission Prediction Model.",
+  "ptypes": [
+   "Letter"
+  ],
+  "adate": "2026/12/07"
+ }
+]

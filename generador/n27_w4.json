@@ -1,0 +1,57 @@
+[
+ {
+  "key": "a37",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag763",
+  "seccion": "Arritmias y electrofisiologia",
+  "ptype": "Estudio pronóstico",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Atrial fibrillation in the emergency room: validation of the AFTER risk prediction tool",
+  "abstract": "BACKGROUND AND AIMS: Many patients with atrial fibrillation (AF) present to an emergency department when they experience symptoms such as palpitations or chest pain. Hospital admission rates for these patients vary dramatically across hospitals, regions, and countries. The Atrial Fibrillation in the Emergency Room (AFTER) risk prediction instrument was derived to estimate the risk of 30-day mortality for these patients. The aim of this study was to prospectively validate AFTER. METHODS: A multi-centre, prospective validation of adult patients seen at nine emergency departments in Ontario, Canada, was performed. All patients had a primary emergency department diagnosis of AF. AFTER tool data and physician-estimated risk were collected, and the discrimination of each was assessed using the concordance statistic (c-statistic). RESULTS: Between 2018 and 2022, 877 eligible patients were enrolled. Median age was 71 years and 50.5% were female. Mortality at 30 days was 1.4%. There were no deaths in the lowest four risk strata of the AFTER tool, while 4.6% of those in the 5th (highest-risk) strata died within 30 days. The AFTER tool had excellent discrimination [c-statistic 0.93; 95% confidence interval (CI) 0.90-0.96]. While the physician-estimated risk had very good discrimination (c-statistic 0.88; 95% CI 0.81-0.95), physicians overestimated risk relative to the AFTER tool in the first four risk strata. CONCLUSIONS: Under prospective validation, the AFTER risk prediction instrument demonstrated excellent discrimination. Compared to AFTER, physicians overestimated the risk in all but the highest-risk group. The AFTER tool could aid in identifying a large proportion of AF patients for discharge from the emergency department."
+ },
+ {
+  "key": "a38",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.12.008",
+  "seccion": "Arritmias y electrofisiologia",
+  "ptype": "Estudio de cohorte",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Validation of a Prespecified Algorithm for the Management of Conduction Disturbances After Transcatheter Aortic Valve Replacement: 1-Year Outcomes of the PROMOTE Study",
+  "abstract": "BACKGROUND: A prespecified algorithm for the management of conduction disturbances (CD) after transcatheter aortic valve replacement (TAVR) was previously shown to be safe at 30 days. Whether this strategy provides sustained safety through 1-year follow-up remains unknown. OBJECTIVE: To evaluate 1-year clinical outcomes of patients managed according to the PROMOTE algorithm. METHODS: PROMOTE was a prospective multicenter study including 2,110 patients without prior permanent pacemaker (PPM) undergoing TAVR. Patients were stratified into three groups: no right bundle branch block (RBBB) and no procedural CD (NCD), baseline RBBB without procedural CD (RBBB-NCD), and new procedural CD (CD). A prespecified management algorithm was applied to each group. Clinical outcomes were assessed through 1 year, with a landmark analysis between 30 days and 1 year. RESULTS: Overall, 32.0%, 5.1%, and 62.9% of patients were in the NCD, RBBB-NCD, and CD groups, respectively. At 1-year, no between-group differences were observed in all-cause death (5.0% vs.5.6% vs.4.5%; P=0.796), cardiovascular death (1.9% vs.0% vs.1.4%; P=0.290), or sudden cardiac death (0.3% vs. 0% vs. 0.2%;P=0.255). Cumulative PPM implantation was higher in the RBBB-NCD and CD groups (8.1% vs.16.9% vs.23.1%; P<0.001). Landmark analysis between 30 days and 1 year showed no between-group differences in all-cause death, cardiovascular death, sudden cardiac death, or late PPM implantation (all P>0.05). CONCLUSIONS: A prespecified management algorithm for CD after TAVR demonstrated sustained clinical safety through 1-year follow-up. Landmark analysis confirmed no differences in late all-cause death, cardiovascular death, sudden cardiac death, or late PPM implantation, supporting the long-term safety of this strategy."
+ },
+ {
+  "key": "a39",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag925",
+  "seccion": "Arritmias y electrofisiologia",
+  "ptype": "Artículo de revisión",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Left atrial appendage closure and oral anticoagulation in atrial fibrillation",
+  "abstract": "Oral anticoagulation (OAC), particularly with direct oral anticoagulants, is the pharmacological standard for prevention of stroke and systemic embolism in atrial fibrillation. However, its long-term use may be limited by bleeding risk, inability to sustain treatment, or patient preference. Transcatheter left atrial appendage closure (LAAC) provides a device-based strategy to reduce left atrial appendage-mediated thromboembolic risk, but its clinical role varies across therapeutic settings. It may be considered as an alternative when long-term OAC is feasible but undesirable or difficult to sustain, as a need when long-term OAC is contraindicated, and as a potential adjunct in patients with residual thromboembolic risk despite adequate anticoagulation. Randomized evidence has evolved from warfarin-controlled trials to contemporary comparisons with direct oral anticoagulant therapy. Pooled randomized data, largely in patients eligible for long-term OAC, indicate similar rates of any stroke and major bleeding with LAAC and medical therapy, while showing lower rates of non-procedural major bleeding but increased risk of ischaemic stroke with LAAC, leaving the overall clinical trade-off uncertain in this population. In contrast, randomized evidence remains limited and inconclusive in patients with a contraindication to long-term OAC, whereas adjunctive transcatheter LAAC is still investigational. Current procedural risk is overall low, but procedural complications and early post-implant antithrombotic therapy warrant consideration, especially in frail patients. This review critically reappraises these distinct therapeutic roles and examines how the indication for LAAC, the strength of supporting evidence, and the balance between ischaemic and bleeding outcomes should guide patient selection."
+ },
+ {
+  "key": "a40",
+  "journal": "Heart Rhythm",
+  "doi": "10.1016/j.hrthm.2026.11.042",
+  "seccion": "Arritmias y electrofisiologia",
+  "ptype": "Análisis secundario de ensayo clínico",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "One-year Outcomes of Dapagliflozin on Recurrence After Catheter Ablation for Atrial Fibrillation: Extended Follow-Up of the DARE-AF Trial",
+  "abstract": "BACKGROUND: The DARE-AF (Dapagliflozin on Recurrence After Catheter Ablation for Atrial Fibrillation) trial was designed to investigate the effect of dapagliflozin use on atrial fibrillation (AF) recurrence after catheter ablation among patients without established indications for sodium-glucose cotransporter 2 inhibitor (SGLT2i) therapy. OBJECTIVE: This study reports the prespecified 1-year outcomes of the DARE-AF trial. METHODS: In this prospective, open-label, 1:1 parallel-group randomized trial, 200 patients with persistent AF undergoing first catheter ablation were assigned to receive dapagliflozin 10 mg once daily for 3 months or to the control group. The primary outcome for this analysis was time to first AF recurrence lasting ≥30 seconds after a 90-day blanking period within 1 year. RESULTS: A total of 197 (98.5%) participants completed the 1-year follow-up. Over a median follow-up period of 11.9 months (interquartile range 11.6-12.3 months) after ablation, AF recurrence after the 90-day blanking period occurred in 23 of 98 participants (23.5%) in the dapagliflozin group and 24 of 99 (24.2%) in the control group [HR (hazard ratio), 0.97; 95% CI (confidence interval), 0.55-1.72; P=0.92]. The neutral effect was consistent across prespecified subgroups. No significant difference in serious adverse events was observed between the two groups [dapagliflozin group, 27 (27.0%); control group, 20 (20.0%)]. CONCLUSION: Three-month treatment with dapagliflozin did not reduce 1-year AF recurrence after catheter ablation in patients without established indications for SGLT2i therapy."
+ },
+ {
+  "key": "a41",
+  "journal": "JACC Clin Electrophysiol",
+  "doi": "10.1016/j.jacep.2026.11.007",
+  "seccion": "Arritmias y electrofisiologia",
+  "ptype": "Emulación de ensayo diana",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Long-Term Outcomes of Left Bundle Branch Pacing in Bradycardia: A Propensity-Weighted Emulated Clinical Trial",
+  "abstract": "BACKGROUND: Left bundle branch pacing (LBBP) involves direct capture of the conduction system. Randomized, long-term data comparing LBBP to right ventricular pacing (RVP) in bradycardia are lacking. OBJECTIVES: The aim of this study was to determine the long-term outcomes of LBBP versus RVP in bradycardia. METHODS: Patients with LBBP or RVP implanted for symptomatic bradycardia were included in the target trial emulation framework. Inverse probability treatment weighting was performed to balance both groups. Differences in the primary composite endpoint of heart failure hospitalizations (HFHs), cardiac resynchronization therapy (CRT) upgrade, and all-cause mortality, as well as the secondary endpoints (individual components of the primary endpoint) were compared between LBBP and RVP in weighted intention-to-treat analysis and repeated in per-treatment analysis. Treatment effects were determined in prespecified subgroups (age, sex, atrial fibrillation, ventricular pacing burden). RESULTS: Among 1,128 patients with symptomatic bradycardia (age, 74 ± 11 years; 47% female), 578 (51%) underwent RVP and 550 (49%) LBBP. Baseline characteristics between both groups were balanced after weighting. Complication rates were comparable (7% RVP vs 7% LBBP, P = 0.557), but reoperations for ventricular leads were more frequent in RVP than LBBP (2% vs 0.2%, P = 0.019). Over a mean follow-up of 3.2 ± 1.1 years, primary (36% vs 22%) and secondary outcomes (HFH: 20% vs 12%; CRT upgrade: 4% vs 0.3%; all-cause mortality: 23% vs 14%) occurred more frequently in RVP than LBBP (all P < 0.05). In the intention-to-treat weighted analysis, LBBP was associated with lower hazard of the primary endpoint (HR: 0.71, 95% CI: 0.56-0.90), HFH (HR: 0.67, 95% CI: 0.48-0.94), and CRT upgrade (HR: 0.08, 95% CI: 0.02-0.35), and trended toward lower all-cause mortality (HR: 0.80, 95% CI: 0.60-1.08). In prespecified subgroup analyses, LBBP was associated with reduced primary endpoint among patients aged >80 years, female patients, those without atrial fibrillation, and those with ventricular pacing burden >20% (P < 0.05). In per-treatment analysis (486 successful LBBP, 578 RVP), LBBP remained significantly associated with reduced hazard of the primary endpoint, HFH and CRT upgrade (P < 0.05). CONCLUSIONS: LBBP significantly reduced adverse clinical outcomes compared with RVP, with comparable safety profiles. LBBP should be the preferred approach during pacemaker implantation for bradycardia."
+ }
+]

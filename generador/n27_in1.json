@@ -1,0 +1,225 @@
+[
+ {
+  "idx": 17,
+  "journal": "J Am Coll Cardiol",
+  "title": "Age- and Sex-Adjusted Reference Values of Myocardial Flow Reserve From a Large Multicenter Referral Cohort for Personalized Cardiovascular Risk Assessment.",
+  "ptypes": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "abstract": "BACKGROUND: Positron emission tomography myocardial flow reserve (MFR) is a robust indicator of coronary vascular function and a strong predictor of cardiovascular risk. Clinical guidelines typically use fixed MFR thresholds (eg, <2.0) to stratify risk, yet this approach overlooks the continuum of risk and individual variation, particularly by age and sex. OBJECTIVES: We aimed to establish age- and sex-adjusted MFR percentiles and evaluate their prognostic and predictive performance vs fixed thresholds. METHODS: Using the retrospective REFINE PET (REgistry of Flow and Perfusion Imaging for Artificial INtelligEnce with Positron Emission Tomography) (24,820 patients, 12 sites), we derived age- and sex-adjusted MFR percentiles using quantile regression in patients without coronary artery disease. Patients were stratified by quartiles. Associations with major adverse cardiovascular events (all-cause mortality, myocardial infarction, or heart failure hospitalization) were assessed using adjusted survival models in the Derivation data set, independent Validation A, and high-risk Validation B, and compared with fixed-threshold models. RESULTS: Among participants (mean age 66.5 years; median follow-up 3.6 years), age- and sex-adjusted MFR quartiles strongly predicted major adverse cardiovascular events, with adjusted HRs increasing stepwise. At 1 year, HRs for lowest vs highest quartiles were 3.27 (95% CI: 2.80-3.82) in the Derivation data set, 2.87 (95% CI: 2.12-3.90) in Validation A, and 2.02 (95% CI: 1.79-2.29) in Validation B; at 5 years, 1.96 (95% CI: 1.69-2.29), 1.75 (95% CI: 1.31-2.35), and 1.49 (95% CI: 1.29-1.74). Percentile-based models outperformed fixed-threshold models, and risk rose across MFR percentiles, even among the 67.2% of patients with MFR ≥2.0. CONCLUSIONS: Age- and sex-adjusted MFR percentiles provide a robust tool for cardiovascular risk stratification, capturing graded risk across the full MFR spectrum and age- and sex-related heterogeneity. Compared with fixed thresholds, they improve predictive performance across diverse patient populations.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacc.2026.09.1867",
+  "rec": ""
+ },
+ {
+  "idx": 18,
+  "journal": "JACC Adv",
+  "title": "Premature Ventricular Contraction Burden and Incidence of Ventricular Tachyarrhythmia in Patients With Insertable Cardiac Monitors.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Insertable cardiac monitors (ICM) continuously monitor premature ventricular contraction (PVC) burden (PVCb) and detect ventricular tachycardia (VT) and ventricular fibrillation (VF). OBJECTIVES: We investigated the association of PVCb with incidence of VT/VF in a large real-world retrospective cohort of patients implanted with ICMs. METHODS: ICM patients with PVC-detection enabled and ≥90-day follow-up were included from a deidentified real-world data warehouse. ICM-detected tachycardia episodes were classified using artificial intelligence. Episodes with the artificial intelligence model indicating >20% probability of VT/VF were manually adjudicated. Time-to-first VT/VF for PVCb groups, based on maximum PVCb in first 30 days, was compared using Cox proportional hazards model. Incidence rate of VT/VF was compared between the PVCb groups for the entire follow-up using time-varying covariate count regression model. RESULTS: In a total of 14,152 patients (average age: 66.5 ± 15.1 years, 50% males), 1,322 true VT/VF episodes (573 patients) were identified. Patients with max PVCb ≥10% and 5% to 9% in the first 30 days of ICM implant were more likely to have VT/VF compared to PVCb <1% (HR: 3.4; 95% CI: 2.3-4.8 and HR: 3.0; 95% CI: 2.2-4.1, respectively; both P < 0.001). During ongoing follow-up, patients with a max PVCb ≥10% or 5% to 9% in the last 90 days had an increased risk of VT/VF in the next 30 days compared to PVCb <1% (incidence rate ratio: 13.2; 95% CI:5.8-30.4 and incidence rate ratio: 4.4; 95% CI: 3.3-5.7, respectively; both P < 0.001). CONCLUSIONS: In a large group of patients implanted with ICMs, days with ≥5% PVCb was associated with increased risk of VT/VF events. Continuous PVCb measurements provide dynamic risk stratification for predicting VT/VF.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103597",
+  "rec": ""
+ },
+ {
+  "idx": 19,
+  "journal": "Circ Res",
+  "title": "Loss of Macrophage Piezo1 Promotes Progressive Cardiac Dysfunction With Age.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Cardiac aging is characterized by progressive loss of mechanical and immune homeostasis, yet the cellular mechanisms linking immune cell dysfunction to myocardial decline remain poorly understood. Here, we define how aging affects tissue-resident cardiac macrophages, cells constantly exposed to mechanical cues. METHODS: We combined single-cell and single-nucleus RNA sequencing of young (2-month), mature (6-month), and older (12-month) murine hearts (n=46) with functional, imaging, and whole-ventricle proteomic assays to dissect age-associated changes in cardiac macrophages. Myeloid-specific Piezo1 deletion using CX3CR1-Cre mice tested the role of this mechanosensitive ion channel in macrophage function and cardiac performance. Phagocytic and efferocytic function was assessed in bone marrow-derived macrophages under cyclic stretch and in vivo using α-MHC (α-myosin heavy chain)-mCherry reporter mice. Cross-species validation used published human cardiac single-nucleus RNA sequencing data sets. RESULTS: Single-cell transcriptomic profiling revealed a myeloid-driven cardiac aging program, with tissue-resident macrophages showing the greatest age-associated changes, including reduced phagocytic programs and inflammatory reprogramming. Piezo1 expression declined across macrophage subsets with age, as confirmed by flow cytometry, linking impaired mechanosensation to senescence-associated transcriptional programs, a pattern conserved in human cardiac macrophage subsets, including MHCII+, TLF (Timd4+Lyve1+Folr2+), and TREM2+ SPP1+. Myeloid-specific Piezo1 deletion disrupted phagocytic and lysosomal pathways, implicating mechanotransduction in macrophage clearance. In vivo, Piezo1 deletion caused cardiac dysfunction emerging from 6 months of age, with reduced fractional shortening and ejection fraction. Transcriptomic profiling of myeloid-specific Piezo1 knockout hearts at 2 and 12 months revealed phagocytic clearance defects in macrophages, accompanied by cardiomyocyte mitochondrial injury that emerged with age. The clearance defect was confirmed in macrophages exposed to cyclic stretch and in vivo, where Piezo1-deficient cardiac macrophages contained less cardiomyocyte-derived material in α-MHC-mCherry reporter mice. CONCLUSIONS: Piezo1 functions as a mechanosensor sustaining macrophage clearance and immune-cardiac homeostasis. Piezo1 expression declines in cardiac macrophages with age, and genetic deletion of myeloid Piezo1 disrupts mechano-dependent efferocytosis and is sufficient to promote progressive myocardial decline. These findings identify myeloid mechanosensory insufficiency as a novel mechanistic axis of cardiac aging.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCRESAHA.126.328909",
+  "rec": ""
+ },
+ {
+  "idx": 20,
+  "journal": "Europace",
+  "title": "Etripamil - a multichannel modulator to suppress atrial arrhythmopathy.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Etripamil is a phenylalkylamine calcium channel inhibitor initially developed for intranasal application in out-of-hospital settings to terminate atrioventricular-nodal-dependent supraventricular tachycardias. However, its atrial ion channel modulation profile remains largely unexplored. Here, we analyse etripamil's antiarrhythmic effects on multiple scales to assess its ability to suppress atrial fibrillation. METHODS: Ion channel screening in Xenopus laevis oocytes identified atrial ion channel targets of etripamil. Patch-clamp electrophysiology in isolated human atrial cardiomyocytes stratified by rhythm status and left ventricular function assessed action potential responses and inhibition of outward potassium and inward sodium channels. Additionally, bulk RNA-sequencing characterised ion channel expression profiles in patient-derived atrial tissue samples. Finally, computational modelling was employed to evaluate the ability of etripamil to achieve cardioversion of atrial fibrillation at the tissue level. RESULTS: In addition to the L-type Ca2+ channel inhibition (31% ± 2.9%), etripamil emerged as a broad-spectrum atrial ion channel blocker, potently inhibiting multiple atrial K+ channels, including KV1.5 (74% ± 4.3%), KCNQ1/KCNE1 (71% ± 2.0%), TASK-1 (70% ± 2.3%) and Kir3.1/3.4 (59% ± 3.5%), as well as NaV1.5 (59% ± 8.5%). In cardiomyocytes isolated from right atrial appendages of patients with atrial fibrillation and normal ejection fraction (≥ 50%), patch-clamp recordings confirmed potent ITASK-1 inhibition, demonstrated by sequential application of TASK-1-specific blocker A293 producing minimal additional effect. Moreover, etripamil reduced peak INa, revealing additional dual class I and III antiarrhythmic effects. This combined action translated into marked dose-dependent prolongation of action potential duration at 90% repolarisation and suppression of cellular excitability. Tissue-level computational simulations confirmed that this multi-channel inhibition profile may acutely terminate reentrant activity. CONCLUSION: Etripamil exhibits class I and III antiarrhythmic effects in addition to L-type Ca2+ channel inhibition in atrial cardiomyocytes and may efficiently suppress atrial arrhythmias at the tissue level.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/europace/euag340",
+  "rec": ""
+ },
+ {
+  "idx": 21,
+  "journal": "JAMA",
+  "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "IMPORTANCE: Uncertainty regarding long-term efficacy and safety of statins may contribute to suboptimal uptake for primary prevention of cardiovascular disease. OBJECTIVE: To report long-term outcomes for men randomized to low-density lipoprotein cholesterol (LDL-C) lowering with pravastatin in the West of Scotland Coronary Prevention Study. DESIGN, SETTING, AND PARTICIPANTS: Remote follow-up at up to 29.8 years (November 1, 2018) of 6595 men aged 45 to 64 years with high LDL-C levels (≥155 mg/dL [4.0 mmol/L] on 2 separate occasions) and no history of myocardial infarction who were randomized in 120 primary care screening clinics in Scotland (February 1, 1989, through September 30, 1991). Incident events and long-term posttrial statin use were ascertained via linkage to routine electronic health records (achieved for n = 6567 [99.6%]). INTERVENTION: Pravastatin (40 mg once daily) vs identical matching placebo for a mean of 4.9 years. MAIN OUTCOMES AND MEASURES: Cardiovascular mortality and cumulative cardiovascular morbidity up to 30 years after randomization. RESULTS: Mean age at randomization was 55 (SD, 5.5) years; mean body mass index, 26 (SD, 3.2); and mean LDL-C level, 192 (SD, 17) mg/dL (4.9 [SD, 0.45] mmol/L). Within 20 years, 77% of surviving participants in each group were taking statin treatment. At follow-up (median 25.9 years after randomization), recurrent hospitalization event rates remained lower in those originally allocated to pravastatin vs placebo for multiple cardiovascular outcomes, eg, myocardial infarction by 20% (n = 421 [rate per 1000 patient-years, 5.74] vs 520 [rate per 1000 patient-years, 7.26]; rate ratio, 0.80 [95% CI, 0.70-0.93]). Overall cardiovascular mortality was lower by 16% (n = 579 [17.6%] vs 671 [20.5%]; rate ratio, 0.84 [95% CI, 0.75-0.94]). All-cause mortality was not lower in the pravastatin group (n = 1818 [55.2%] vs 1864 [56.9%]; hazard ratio, 0.95 [95% CI, 0.89-1.01]) but restricted mean survival time was higher (23.0 vs 22.6 years; difference, 0.41 years [95% CI, 0.01-0.80]). CONCLUSIONS AND RELEVANCE: In the longest post statin trial follow-up to date, an mean of 5 years of pravastatin therapy in high-risk men provided a legacy cardiovascular benefit at 30 years without evidence of higher risk of noncardiovascular hospitalization or death, supporting efforts to increase adherence to recommendations for statin use for primary prevention of cardiovascular disease.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1001/jama.2026.22665",
+  "rec": ""
+ },
+ {
+  "idx": 22,
+  "journal": "J Am Heart Assoc",
+  "title": "Impact of Baseline Clinical Severity on Outcomes of Intra-Arterial Tenecteplase After Successful Endovascular Therapy: A Secondary Analysis of the ANGEL-TNK Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Intra-arterial tenecteplase (IA-TNK) after endovascular thrombectomy may improve outcomes in patients with large vessel occlusion. However, whether its efficacy varies by baseline stroke severity remains unclear. METHODS: This prespecified secondary analysis of the ANGEL-TNK trial (Intrarterial Tenecteplase for Acute Stroke After Successful Endovascular Therapy: The ANGEL-TNK Randomized Clinical Trial) trial included patients with anterior circulation large vessel occlusion who achieved successful reperfusion within 4.5 to 24 hours of symptom onset. Patients were randomized 1:1 to receive IA-TNK or standard medical management and stratified into non-severe stroke (baseline National Institutes of Health Stroke Scale [NIHSS]<16) and severe stroke subgroups (NIHSS ≥16). The primary outcome was modified Rankin Scale score 0 to 1 at 90 days. Multivariable fractional polynomial interaction analysis evaluated treatment effects across continuous baseline NIHSS scores. RESULTS: A total of 255 patients were included. In the non-severe strokes, IA-TNK significantly improved the rate of excellent functional outcome compared with medical management (134 patients, 53.5% versus 36.5%; relative risk [RR], 1.48; 95% CI, 1.06-2.07; P=0.023). Conversely, no significant benefit was observed in the severe strokes (121 patients, 23.6% versus 16.7%; RR, 1.14; 95% CI, 0.73-1.80; P=0.566; P for interaction=0.794). There were no significant differences in safety outcomes in either subgroup. The multivariable fractional polynomial interaction analysis demonstrated that the likelihood of benefit from IA-TNK trended downward as NIHSS increased, with significant benefit observed in the NIHSS 6 to 15 range. CONCLUSIONS: IA-TNK was associated with improved excellent functional outcomes (modified Rankin Scale 0-1) in patients with non-severe stroke, but not in those with severe stroke. Safety outcomes were comparable between treatment groups in both subgroups. REGISTRATION: NCT05624190.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.052397",
+  "rec": ""
+ },
+ {
+  "idx": 23,
+  "journal": "JACC Clin Electrophysiol",
+  "title": "Impact of Genotype on Peri-Aortic Ventricular Tachycardia Ablation Outcomes.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Peri-aortic ventricular tachycardia (VT) is a common arrhythmic manifestation in nonischemic cardiomyopathy (NICM), particularly among patients harboring lamin a/c or titin (LMNA or TTN) mutations. The influence of genotype on ablation outcomes in this subset remains poorly defined. OBJECTIVES: This study aims to evaluate the impact of LMNA and TTN mutations on substrate characteristics and procedural outcomes in peri-aortic VT ablation. METHODS: We retrospectively analyzed 45 patients with NICM with peri-aortic VT who underwent ablation and had genetic testing. Patients were stratified into mutation-positive (LMNA/TTN, n = 15) and mutation-negative (n = 30) groups. Substrate distribution, procedural success, and clinical outcomes were compared. RESULTS: Mutation-positive patients exhibited more advanced heart failure (NYHA functional class ≥III: 46.7% vs 6.7%; P < 0.01) and higher atrial fibrillation prevalence (73.3% vs 40.0%; P < 0.05). Unipolar voltage mapping suggested more extensive and potentially deeper intramural substrate in the basal anteroseptum (100% vs 76.9%; P = 0.099). Acute success of endocardial ablation was significantly lower in mutation-positive patients (20.0% vs 63.3%; P = 0.006), with reduced VT suppression even after adjunctive strategies (60.0% vs 93.3%; P = 0.011). CONCLUSIONS: LMNA and TTN mutations may be associated with more complex and potentially deeper peri-aortic substrates and poorer ablation outcomes. Genotypic profiling should inform procedural planning in patients with NICM undergoing VT ablation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacep.2026.10.028",
+  "rec": ""
+ },
+ {
+  "idx": 24,
+  "journal": "JACC Clin Electrophysiol",
+  "title": "Long-Term Outcomes of Left Bundle Branch Pacing in Bradycardia: A Propensity-Weighted Emulated Clinical Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Left bundle branch pacing (LBBP) involves direct capture of the conduction system. Randomized, long-term data comparing LBBP to right ventricular pacing (RVP) in bradycardia are lacking. OBJECTIVES: The aim of this study was to determine the long-term outcomes of LBBP versus RVP in bradycardia. METHODS: Patients with LBBP or RVP implanted for symptomatic bradycardia were included in the target trial emulation framework. Inverse probability treatment weighting was performed to balance both groups. Differences in the primary composite endpoint of heart failure hospitalizations (HFHs), cardiac resynchronization therapy (CRT) upgrade, and all-cause mortality, as well as the secondary endpoints (individual components of the primary endpoint) were compared between LBBP and RVP in weighted intention-to-treat analysis and repeated in per-treatment analysis. Treatment effects were determined in prespecified subgroups (age, sex, atrial fibrillation, ventricular pacing burden). RESULTS: Among 1,128 patients with symptomatic bradycardia (age, 74 ± 11 years; 47% female), 578 (51%) underwent RVP and 550 (49%) LBBP. Baseline characteristics between both groups were balanced after weighting. Complication rates were comparable (7% RVP vs 7% LBBP, P = 0.557), but reoperations for ventricular leads were more frequent in RVP than LBBP (2% vs 0.2%, P = 0.019). Over a mean follow-up of 3.2 ± 1.1 years, primary (36% vs 22%) and secondary outcomes (HFH: 20% vs 12%; CRT upgrade: 4% vs 0.3%; all-cause mortality: 23% vs 14%) occurred more frequently in RVP than LBBP (all P < 0.05). In the intention-to-treat weighted analysis, LBBP was associated with lower hazard of the primary endpoint (HR: 0.71, 95% CI: 0.56-0.90), HFH (HR: 0.67, 95% CI: 0.48-0.94), and CRT upgrade (HR: 0.08, 95% CI: 0.02-0.35), and trended toward lower all-cause mortality (HR: 0.80, 95% CI: 0.60-1.08). In prespecified subgroup analyses, LBBP was associated with reduced primary endpoint among patients aged >80 years, female patients, those without atrial fibrillation, and those with ventricular pacing burden >20% (P < 0.05). In per-treatment analysis (486 successful LBBP, 578 RVP), LBBP remained significantly associated with reduced hazard of the primary endpoint, HFH and CRT upgrade (P < 0.05). CONCLUSIONS: LBBP significantly reduced adverse clinical outcomes compared with RVP, with comparable safety profiles. LBBP should be the preferred approach during pacemaker implantation for bradycardia.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacep.2026.11.007",
+  "rec": ""
+ },
+ {
+  "idx": 25,
+  "journal": "J Am Heart Assoc",
+  "title": "Implementation of a Rural Emergency Medical Services Severity-Based Stroke Triage Protocol and Its Association With Destination Selection and Early Care Processes.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Bypassing closer hospitals for rural patients with suspected large vessel occlusion stroke may expedite mechanical thrombectomy; however, unnecessary bypass can delay thrombolysis and strain emergency medical services (EMS) resources. We implemented a severity-based EMS stroke triage protocol to optimize destination decisions across 5 rural Michigan counties. METHODS: We conducted a pilot quasiexperimental pre-post study of suspected or confirmed patients with stroke transported by 4 rural EMS agencies following implementation of a severity-based triage protocol. The protocol recommended bypassing local facilities if the Los Angeles Motor Scale score was ≥4, comprehensive stroke center transport time was ≤60 minutes, and thrombolysis would not be delayed. The primary outcome was optimal destination selection (transport to the correct hospital as specified by the protocol). Multilevel logistic regression accounted for patient-level factors and clustering by EMS agency. RESULTS: Among 825 EMS-transported cases (538 preimplementation and 287 postimplementation), optimal destination selection increased (66.2% versus 73.2%, P=0.039), whereas overall bypass rates decreased (33.3% versus 24.4%, P=0.008). Following implementation, the odds of computed tomography within 60 minutes of EMS contact increased (adjusted odds ratio [aOR], 1.9 [95% CI, 1.3-2.6]). Among ischemic strokes, thrombolysis delivery increased (aOR, 2.3 [95% CI, 1.2-4.5]), and EMS-to-needle times ≤90 minutes became more frequent (aOR, 3.7 [95% CI, 1.6-8.6]). Mechanical thrombectomy use and timing were unchanged. CONCLUSIONS: Implementation of a rural, severity-based EMS triage protocol was associated with improved adherence to guideline-recommended destination selection, reduced local hospital bypass, and accelerated imaging and thrombolysis treatment, without changes in mechanical thrombectomy-related metrics.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.053959",
+  "rec": ""
+ },
+ {
+  "idx": 26,
+  "journal": "Hypertension",
+  "title": "Microbiota-Associated Taurine Metabolism and Vascular Function in Hypertension.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Hypertension remains a leading modifiable risk factor for cardiovascular morbidity and mortality. Emerging evidence suggests that the gut microbiota may contribute to blood pressure regulation through host metabolism and vascular function, but the specific microbial taxa and the metabolites involved remain incompletely defined. METHODS: We analyzed fecal metagenomic profiles from 2 independent cohorts of patients with untreated or uncontrolled hypertension and matched controls and integrated plasma metabolomic data. The functional relevance of the findings was assessed in angiotensin II-induced hypertensive mice under standard conditions or with administration of amlodipine using multiomic and pharmacological approaches. RESULTS: Coprococcus catus was consistently depleted in patients with hypertension, and its abundance was inversely associated with blood pressure and positively associated with taurine levels. Administration of C catus to mice had limited effects on blood pressure after standard angiotensin II stimulation but was associated with improved blood pressure control, reduced vascular remodeling, and increased vasodilation during amlodipine treatment. Multiomic analyses of the host revealed alterations in amino acid-related pathways and increased taurine levels, whereas aortic transcriptomics revealed upregulation of vascular matrix-related genes, including Eln and Cst3. Taurine supplementation produced similar improvements in blood pressure control and vascular function, whereas the effects associated with C catus were not detected during guanidinoethane sulfonate treatment. CONCLUSIONS: These findings support an association of C catus with blood pressure, vascular function, and taurine-related metabolism and indicate the need for further investigation of microbiota-metabolism-vascular interactions in hypertension.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/HYPERTENSIONAHA.126.27338",
+  "rec": ""
+ },
+ {
+  "idx": 27,
+  "journal": "Eur J Heart Fail",
+  "title": "Circulating Tumor Markers in Non-Cancer Patients with Heart Failure and Reduced Ejection Fraction: Association with Cardiac Biomarkers and Mortality.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Classical tumor markers are routinely used in oncology but may also reflect systemic processes in heart failure (HF). Their relationship with cardiac biomarkers and prognosis in patients with reduced left ventricular ejection fraction (LVEF) without malignancy remains unclear. METHODS: We retrospectively analyzed 2,207 patients with LVEF <50% undergoing coronary angiography at Heidelberg University Hospital. Patients with documented malignancy were excluded through linkage with the National Center for Tumor Diseases cancer registry. CEA, CA 19-9, CA 125, and PSA were assessed alongside high-sensitivity cardiac troponin T (hs-cTnT) and NT-proBNP. Associations with all-cause mortality were evaluated using Cox regression. RESULTS: Among 2,207 patients (472 women), CA 125 (ρ=0.40, p<0.001) and CEA (ρ=0.21, p<0.001) showed the strongest correlations with NT-proBNP, whereas associations with hs-cTnT were weaker. PSA was unrelated to either cardiac biomarker. During follow-up, 194 patients (8.8%) died. In univariable analysis, log2-NT-proBNP (HR 1.247, 95% CI 1.173-1.327; p<0.001) and log2-CEA (HR 1.226, 95% CI 1.085-1.385; p=0.001) were associated with mortality. After multivariable adjustment, only NT-proBNP >1,821 pg/mL (aHR 3.25, 95% CI 2.04-5.17; p<0.001) and age >65 years (aHR 3.87, 95% CI 1.55-9.64; p=0.004) remained independently prognostic while the association with CEA was attenuated (aHR 1.36; p=0.145). CONCLUSIONS: In patients with reduced LVEF without malignancy, CA 125 and CEA correlate with hemodynamic stress but provide no independent prognostic information beyond NT-proBNP and age. Mild elevations may therefore reflect HF burden rather than occult malignancy, whereas marked or increasing concentrations warrant targeted evaluation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ejhf/xuag363",
+  "rec": ""
+ },
+ {
+  "idx": 28,
+  "journal": "JACC Cardiovasc Imaging",
+  "title": "Clinical Utility of Aortic Valve Calcium Score in Bicuspid Aortic Valve Stenosis: An International Multicenter Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Current computed tomography aortic valve calcium score (AVCscore) thresholds used to adjudicate aortic stenosis (AS) severity are derived predominantly from trileaflet aortic valves. OBJECTIVES: The authors aimed to derive sex-specific AVCscore thresholds for bicuspid aortic valve (BAV) and evaluate their clinical utility. METHODS: The authors performed an international multicenter study of patients with BAV and AS spanning mild, moderate, or severe stages who underwent AVCscore assessment within 6 months of echocardiography. RESULTS: The authors included 1,014 patients with BAV (mean age: 63 ± 12 years, 62% men) from 6 international centers. Area under the curve for identifying moderate and severe BAV-AS ranged from 0.81 to 0.92 by sex. In men, optimal thresholds (sensitivity, specificity) were 3,057 arbitrary units (AU) (0.74, 0.79) for severe and 1,226 AU (0.83, 0.83) for moderate BAV-AS; in women, thresholds were 1,326 AU (0.81, 0.70) and 447 AU (0.83, 0.84), respectively. Applying these thresholds, 33% of patients with discordant echocardiographic parameters had an AVCscore in the severe category. Among 886 patients with follow-up (median: 3.80 years [Q1-Q3: 1.65-6.41 years]), 650 underwent aortic valve replacement (AVR), and 99 died. Compared with the mild AVCscore severity group, moderate and severe AVCscore severity groups were associated with higher risk of AVR or all-cause death (adjusted HR range: 2.07-3.56; all P ≤ 0.001), whereas mortality alone was not increased after accounting for AVR as a competing event (P = 0.862). CONCLUSIONS: Men with BAV require a substantially higher AVCscore threshold (3,056 AU) for severe AS diagnosis than guideline-recommended value (∼2,000 AU), whereas women do not. BAV-specific AVCscore thresholds may improve severity adjudication in discordant AS.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcmg.2026.09.022",
+  "rec": ""
+ },
+ {
+  "idx": 29,
+  "journal": "Circulation",
+  "title": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management: A Scientific Statement From the American Heart Association.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Myocardial inflammation is a shared pathway of injury across autoimmune, infectious, ischemic, hemodynamic, and toxic pathologies and a major contributor to adverse remodeling, arrhythmias, and heart failure. Despite substantial advances in cardiovascular science, diagnosis remains challenging because of nonspecific clinical presentations, limited biomarker specificity, and pronounced phenotypic heterogeneity, with important implications for prognosis and management. These limitations reflect a fundamental mismatch between disease biology and conventional diagnostic strategies, as myocardial inflammation evolves across spatial, temporal, and molecular domains not captured by any single modality. Multimodality imaging enables coordinated interrogation of myocardial structure, function, tissue composition, and inflammatory activity, allowing reconstruction of disease states across a continuum of immune injury, vascular dysfunction, and fibrosis. By leveraging the distinct strengths of individual imaging techniques, this approach enables a more comprehensive characterization of inflammatory burden, disease activity, and downstream remodeling rather than isolated assessments. Integration across modalities enables co-localization of structural, functional, and biologic abnormalities, improving diagnostic precision, risk stratification, and longitudinal assessment. Imaging interpretation is further strengthened through integration with circulating biomarkers reflecting myocardial injury, wall stress, and systemic inflammation, which aid disease staging and monitoring over time. In selected patients, endomyocardial biopsy remains necessary for definitive histopathologic diagnosis and pathologic classification. Advances in quantitative imaging, molecular tracers, and data-driven analytics further enable mechanism-based phenotyping with improved precision and reproducibility. The current scientific statement synthesizes contemporary evidence and expert consensus on the role of multimodality imaging in immune-mediated myocardial inflammation, outlining key principles for integrated assessment, interpretation, and clinical application across diverse clinical contexts.",
+  "oblig": true,
+  "noabs": false,
+  "doi": "10.1161/CIR.0000000000001487",
+  "rec": ""
+ },
+ {
+  "idx": 30,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Cardiovascular biomarkers for predicting risk in primary prevention in older individuals.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Available models estimating cardiovascular disease (CVD) risk and guiding primary prevention are suboptimal. We evaluate the prognostic value of three biomarkers - high-sensitivity C-reactive protein (hs-CRP), high-sensitivity troponin I (hs-TnI), and N-terminal pro-B-type natriuretic peptide (NTproBNP) - for predicting major adverse health outcomes in older individuals. METHODS: This exploratory analysis used data from the ASPREE trial and post-trial follow-up, which included 11,971 participants aged 70 years or older at baseline without a history of CVD events and with a baseline blood sample. We assessed the association of biomarkers with loss of disability-free survival, all-cause death, major adverse cardiovascular events (MACE), and a broader CVD composite including heart failure. We also evaluated their incremental predictive value beyond traditional risk factors and whether baseline concentrations modified effects of low-dose aspirin on these outcomes. RESULTS: Participants median age was 73.9 years, 53.5% were female, and median follow-up ranged from 8.5 to 11.4 years across outcomes. Most biomarkers were independently associated with each of the outcomes after adjustment for conventional risk factors. However, their incremental predictive values beyond a traditional risk factor model were modest in each case. In exploratory analyses, biomarker-based stratification did not identify altered effects on the outcomes from a median 4.7 years of randomized aspirin assignment. CONCLUSION: In healthy older adults, hs-CRP, hs-TnI, and NTproBNP were independently associated with major adverse health outcomes but provided only modest improvement in risk prediction.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag615",
+  "rec": ""
+ },
+ {
+  "idx": 31,
+  "journal": "Nat Cardiovasc Res",
+  "title": "Hippo signaling regulates Meox1 to control venous sprouting and lymphangiogenesis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "During development, lymphatic vessels are generated when lymphatic progenitors invade growing tissues and expand to form a new vasculature. The Hippo pathway, which regulates organ growth and cell fate control, is essential for lymphatic development. Nevertheless, the downstream target genes and mechanisms involved remain to be identified. Here we show that the homeobox transcription factor Meox1 is a tissue-specific target of the Hippo pathway by analyzing yap1 mutant vasculature with single-cell genomics. yap1 regulates meox1 expression through a conserved and functional upstream enhancer element in venous endothelial cells. Meox1 is indispensable for lymphatic development, acting both endothelial cell-autonomously and non-cell-autonomously. Meox1 controls endothelial cell state transitions, enhances lymphatic differentiation and is essential for cell elongation during venous sprouting. This identifies a unique function for Meox1 and shows how a tissue-specific target gene of the Hippo pathway influences the emergence of a new vascular network.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s44161-026-00906-3",
+  "rec": ""
+ },
+ {
+  "idx": 32,
+  "journal": "Hypertension",
+  "title": "Personal Care Product Use and Increased Hypertension Risk in US Women.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Nearly half of US women have hypertension, a strong but modifiable risk factor for cardiovascular diseases. Personal care products (PCPs) are widely used in daily life and contain endocrine-disrupting chemicals that can alter hormonal regulation of blood pressure. We investigated whether PCP usage patterns were associated with incident hypertension in a US women's cohort. METHODS: Sister Study participants were recruited in 2003 to 2009 and followed through 2021. Usage frequency of 41 PCPs-spanning beauty, everyday hair, hygiene, and skincare products-in the 12 months before baseline was self-reported. Latent class analyses identified groups with similar PCP use patterns (infrequent, moderate, or frequent). At baseline, we excluded women who self-reported a diagnosis of hypertension or antihypertensive medication use. Multivariable Cox regression was used to estimate associations between PCP use and incident hypertension. RESULTS: During a mean follow-up of 11.4 years, 10 099 women developed hypertension. Frequent PCP use was associated with higher hypertension risk (hazard ratio, 1.08 [95% CI, 1.03-1.13]; P-trend=0.003), with a 4.1% population attributable risk. Frequent users of beauty products had a higher risk than infrequent users (hazard ratio, 1.11 [95% CI, 1.05-1.16]). Moderate and frequent users of hygiene products also had increased risk (hazard ratio, 1.07 [95% CI, 1.01-1.13]; hazard ratio, 1.13 [95% CI, 1.08-1.19]). CONCLUSIONS: Frequent PCP use, particularly beauty and hygiene products, was associated with a modestly higher hypertension risk. Given the observational design and modest effect sizes, these results warrant cautious interpretation but suggest that everyday consumer products warrant further study as potential modifiable cardiovascular risk factors.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/HYPERTENSIONAHA.126.27396",
+  "rec": ""
+ },
+ {
+  "idx": 33,
+  "journal": "Hypertension",
+  "title": "Blood Pressure and Bone Mass: Observed Association and Pleiotropic Drug Targets.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Hypertension is a major global health challenge with well-established cardiovascular risks, yet its relationship with bone mineral density and the skeletal relevance of antihypertensive-related targets remain unclear. METHODS: Based on individual-level data from 366 443 European-ancestry participants in the UK Biobank, restricted cubic spline models were used to explore linear and nonlinear associations between systolic and diastolic blood pressure and heel estimated bone mineral density. We stratified participants by median diastolic blood pressure (DBP) to conduct systematic biomarker analyses covering renal, endocrine, inflammatory and metabolic indicators. Drug-target Mendelian randomization combined with colocalization and mediation analyses was further performed to evaluate the potential skeletal effects of antihypertensive-related targets. RESULTS: A significant inverted U-shaped association was identified between DBP and estimated bone mineral density (BMD; P-nonlinear=3.23×10-9), with peak estimated BMD observed at a DBP of 80 to 90 mm Hg. Biomarker analyses revealed that cystatin C and IGF-1 (insulin-like growth factor 1) exhibited DBP-dependent observational associations with estimated BMD, characterizing distinct renal and endocrine biomarker profiles accompanying the nonlinear association. Drug-target Mendelian randomization demonstrated that genetically proxied MMP9 expression (ACE [angiotensin‑converting enzyme] inhibitor-related) was negatively correlated with BMD (β, -0.036; P=2.59×10-6), whereas CACNA1G expression (T-type calcium channel blocker target) was positively associated with BMD (β, 0.042; P=1.57×10-9). CONCLUSIONS: The inverted U-shaped association between DBP and bone mass was accompanied by distinct renal and endocrine biomarker profiles. Antihypertensive pathways mediated by MMP9 and CACNA1G exert opposing effects on bone mass, implying that skeletal health should be considered when selecting antihypertensive agents for vulnerable older populations.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/HYPERTENSIONAHA.126.27763",
+  "rec": ""
+ }
+]

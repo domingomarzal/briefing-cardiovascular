@@ -1,0 +1,213 @@
+[
+ {
+  "idx": 68,
+  "journal": "Eur J Heart Fail",
+  "title": "Cardiovascular-Kidney-Liver-Metabolic Overlap and Finerenone in Heart Failure with Preserved Ejection Fraction.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Whether the extent of cardiovascular-kidney-liver-metabolic (CKLM) overlap modifies the benefits of finerenone in heart failure (HF) and mildly reduced or preserved ejection fraction (HFmrEF/HFpEF) has not been rigorously evaluated.To evaluate clinical outcomes and treatment effects of finerenone according to the number of concomitant CKLM domains and conditions in HFmrEF/HFpEF. METHODS: In this prespecified analysis of FINEARTS-HF, we evaluated the following CKLM domains: cardiovascular (atherosclerotic cardiovascular disease, atrial fibrillation, or hypertension), kidney (chronic kidney disease), liver (metabolic dysfunction-associated steatotic liver disease or high liver fibrosis risk), and metabolic (excess adiposity or type 2 diabetes). CKLM conditions included the individual components of the domains. Clinical outcomes and effects of finerenone were examined according to the number of overlapping CKLM domains and conditions. RESULTS: Overall, >99.9% of FINEARTS-HF participants had ≥1 CKLM domain; 1,430 (28.3%) had 0-2, 2,741 (45.7%) had 3, and 1,830 (30.5%) had 4 CKLM domains. Compared with participants with 0-2 CKLM domains, those with 3 (adjusted rate ratio [aRR], 1.78; 95% CI, 1.48-2.14) and 4 (aRR, 2.34; 95% CI, 1.93-2.82) experienced an incrementally higher rate of cardiovascular death and total HF events (Ptrend<0.001). Benefits of finerenone on cardiovascular death and total HF events appeared consistent irrespective of the number of CKLM domains (Pinteraction=0.30) and CKLM conditions (Pinteraction=0.55) at baseline. Estimated absolute benefits of finerenone were greater with higher CKLM overlap. CONCLUSIONS: CKLM domains nearly universally coexisted with HFmrEF/HFpEF in FINEARTS-HF. Relative benefits of finerenone appeared consistent, regardless of the number of overlapping CKLM domains or conditions.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ejhf/xuag353",
+  "rec": ""
+ },
+ {
+  "idx": 69,
+  "journal": "Heart Rhythm",
+  "title": "Feasibility and Safety of ICE-Guided Superior Vena Cava Isolation Using a Variable Loop Circular Catheter.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Superior vena cava (SVC) isolation has emerged as an adjunctive strategy in atrial fibrillation (AF) ablation. The use of intracardiac echocardiography (ICE)-guided pulsed field (PF) SVC isolation has been reported to be safe and effective in the pentaspline PFA catheter. OBJECTIVE: This study aims to evaluate the feasibility and safety of ICE-guided SVC isolation using the VLCC PFA catheter. METHODS: Patients undergoing AF ablation using the VLCC PFA catheters also receiving SVC isolation were included. All procedures were performed under ICE guidance, and VLCC was placed at the junction between the SVC and the RA at the level of the pulmonary artery. Two applications with rotation were given to achieve complete electrical isolation of the SVC. Phrenic nerve stunning was checked by monitoring diaphragmic movement under fluoroscopy during the procedure or pacing around the VLCC before and after lesions in fluoroless procedures and sinus node injury was assessed by measuring sinus rate before first PFA application, after ablation, before discharge, and at routine follow-up. Cardiac implantable electronic devices (CIED) device function was monitored before and after SVCI. RESULTS: A total of 250 patients (56.0% male) underwent ICE-guided SVC isolation in addition to standard LA ablation using the VLCC PFA catheter. SVC isolation was achieved in 100% of cases with 2 applications. Twenty-two patients had CIED and no device malfunction was detected after SVCI. Mean sinus cycle length pre-ablation decreased from 963±116ms to 899±159ms (p<0.001) after ablation. Sinus cycle length gradually recovered from 927±153ms (p=0.052) the following day on discharge to 957±175ms (p=0.757) at 2-months follow up. No cases of clinically apparent phrenic nerve injury were observed from intraprocedural fluoroscopy and during outpatient follow up. One patient had transient junctional rhythm following LA ablation prior to SVC ablation that reverted to sinus at outpatient follow up. No cases of sustained sinus node dysfunction were observed. CONCLUSION: ICE-guided SVC ablation using VLCC is a feasible and safe adjunctive strategy in AF ablation. The procedure demonstrated a high rate of acute success without clinically apparent rhythm disturbances or procedural complications.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.12.005",
+  "rec": ""
+ },
+ {
+  "idx": 70,
+  "journal": "Atherosclerosis",
+  "title": "Interleukin-6 and cardiovascular prognosis in individuals without manifest atherosclerosis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Interleukin-6 (IL-6) plays a central role in vascular inflammation and atherothrombosis. While genetic evidence supports a causal role for IL-6 signaling in atherosclerotic cardiovascular disease (ASCVD), contemporary large-scale data on its long-term prognostic relevance in individuals without manifest ASCVD remain limited. More information on the association between IL-6-associated residual inflammatory risk and cardiovascular (CV) outcomes may help clarify its prognostic relevance in the general population. METHODS: IL-6 was measured in 48,790 UK Biobank participants without known ASCVD. The UK Biobank is a population-based cohort study with recruitment between 2006 and 2010. In an independent cohort, paired proteomics- and immunoassay-derived IL-6 measurements were compared. Associations with major adverse CV events (MACE) and CV death were assessed using Cox regression models. RESULTS: Median age of the participants at baseline was 58 years and 55.3 % were female. Median follow-up was 13.6 years for MACE and 15.2 years for CV death. Proteomics- and immunoassay-derived IL-6 values correlated strongly. Individuals in the highest IL-6 quartile had a >3-fold higher risk of MACE and a >5-fold higher risk of CV death than those in the lowest quartile. Associations remained significant after multivariable adjustment and across subgroups, including women and men, with no significant interaction by sex. In variable importance analyses, IL-6 ranked third, above traditional risk markers including LDL-cholesterol and blood pressure. CONCLUSIONS: In this large population-based study, IL-6 predicts MACE and CV death independently of established risk markers. These findings affirm the prognostic relevance of IL-6-associated inflammation in individuals without known ASCVD.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.atherosclerosis.2026.121987",
+  "rec": ""
+ },
+ {
+  "idx": 71,
+  "journal": "Atherosclerosis",
+  "title": "Early changes in circulating eicosanoids and oxidized lipids during PCSK9 inhibition.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Inhibition of proprotein convertase subtilisin/kexin type 9 (PCSK9) markedly reduces low-density lipoprotein cholesterol (LDL-C); however, residual risk persists. Although bioactive lipid mediators derived from polyunsaturated fatty acids (PUFAs), including eicosanoids, regulate inflammation, oxidative stress, and cardiometabolic pathways, their response to intensive lipid lowering in humans remains poorly understood. METHODS: In this prospective, translational, longitudinal cohort study, plasma samples from 62 patients with stable atherosclerotic cardiovascular disease and dyslipidaemia were collected before, and one and six months after initiation of PCSK9 inhibition. Targeted lipidomic profiling was complemented by proteomic, oxidative stress, and inflammatory analyses. Longitudinal changes were assessed using paired models with false discovery rate correction. Exploratory analyses evaluated associations between lipid mediator changes and long-term cardiovascular outcomes including all-cause death, acute myocardial infarction, and revascularization. RESULTS: PCSK9 inhibition was accompanied by changes of circulating PUFAs, eicosanoids, and oxylipins including reductions in arachidonic acid, hydroperoxyoctadecadienoic acids, and the lipokine threo-12,13-DiHOME. Changes persisted for up to six months and were accompanied by an increase of the omega-3/omega-6 PUFA ratio following lipid lowering. Complementary analyses of oxidized lipoprotein(a) and lipoprotein-associated phospholipase A2 revealed a decrease, whereas systemic inflammatory parameters remained unchanged. Exploratory Cox regression models suggested an inverse association of circulating threo-12,13-DiHOME levels at one month with cardiovascular outcome, however, this association requires confirmation in a larger study. CONCLUSIONS: Lowering of LDL-C is accompanied by changes in eicosanoids, such as threo-12,13-DiHOME that may reflect components of residual ischemic risk, supporting further investigation of oxylipin profiles in larger outcome trials.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.atherosclerosis.2026.121993",
+  "rec": ""
+ },
+ {
+  "idx": 72,
+  "journal": "Nat Med",
+  "title": "Acute infections and long-term conditions.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Acute infections and long-term conditions (LTCs) are traditionally managed as separate medical disciplines, despite bidirectional interactions that substantially influence morbidity, mortality and healthcare utilization. In this Perspective, we argue that acute infections and LTCs constitute a reciprocally reinforcing syndemic operating across the life course, and that a fundamental mismatch exists between how disease occurs and how research, policy, clinical guidelines and health systems are organized. We describe three principal biological pathways underpinning this interaction: (1) acute infections worsening outcomes in LTCs; (2) LTCs increasing susceptibility to and worsening the outcomes of infections; and (3) persistent or recurrent infections driving the development of LTCs. These pathways are amplified by social and structural determinants of health, particularly in low- and middle-income countries, humanitarian settings and other underserved populations. We propose a syndemic, life-course approach centered on primary healthcare, integrated care pathways, strengthened surveillance, implementation science and equitable health systems design. Recognizing and addressing the acute infection-LTC interface is essential for improving outcomes, strengthening health system resilience and advancing global health equity.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s41591-026-04779-8",
+  "rec": ""
+ },
+ {
+  "idx": 73,
+  "journal": "JACC Clin Electrophysiol",
+  "title": "Incidence, Management and Outcomes of Pericardial Effusion Complicating Electrophysiology Procedures: A Multicenter Experience.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Contemporary data on pericardial effusion complicating electrophysiology procedures, including catheter ablation and cardiac implantable electronic device (CIED) implantation, are limited. OBJECTIVES: This study aimed to define the incidence, clinical presentation, management and outcomes of electrophysiology procedure-related pericardial effusion and to identify factors associated with adverse outcomes. METHODS: We identified patients who developed pericardial effusion within 90 days of catheter ablation or CIED implantation procedures at the 2 Mayo Clinic sites (Jacksonville, Florida, and Phoenix, Arizona) between January 2017 and December 2025. The composite outcome included neurologic injury (stroke, transient ischemic attack, or anoxic brain injury); acute kidney injury requiring renal replacement therapy; cardiopulmonary resuscitation; cardiac surgery; 30-day mortality; or repeat pericardiocentesis. RESULTS: Among 10,033 patients undergoing 13,220 procedures, 91 (0.69%) developed postprocedural pericardial effusion. Pericardiocentesis was performed in 89 patients (97.8%), and cardiac tamponade was present in 68 (74.7%). Ablation-related effusions presented predominantly during the index procedure (72.6%), whereas device-related effusions more often presented beyond 24 hours (51.7% vs 4.8%; P < 0.001). Eleven patients (12.1%) required cardiac surgery, and the composite outcome occurred in 23 patients (25.3%). In multivariable analysis, left ventricular ejection fraction ≤40% was associated with a higher risk of the composite outcome (adjusted RR: 3.25; 95% CI: 1.67-6.31; P = 0.001), and each 100-mL increase in initial drainage volume was associated with an 8% higher adjusted risk (adjusted RR: 1.08; 95% CI: 1.05-1.11; P < 0.001). CONCLUSIONS: Pericardial effusions following ablation and CIED procedures demonstrate distinct temporal presentations. Greater initial drainage volume and left ventricular ejection fraction ≤40% were independently associated with adverse outcomes.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacep.2026.10.036",
+  "rec": ""
+ },
+ {
+  "idx": 74,
+  "journal": "N Engl J Med",
+  "title": "Coronary-Artery Bypass Grafting.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Coronary-artery bypass grafting is the most common cardiac operation worldwide. Evolving from early indirect procedures and enabled by coronary angiography in the late 1950s, contemporary coronary surgery includes median sternotomy, cardiopulmonary bypass, and grafting of the left internal thoracic artery to the left anterior descending artery and of the saphenous vein to the remaining coronary targets. Despite an increasingly older population with an increasing incidence of coexisting conditions, operative mortality remains low, with outcomes largely driven by the risk profile of patients. Major complications include myocardial infarction, stroke, delirium, acute kidney injury, postoperative atrial fibrillation, surgical-wound complications, and early readmissions, but most patients have a marked and durable reduction of symptoms and improvement in quality of life. Technical variations such as the use of multiple arterial grafts, no-touch harvesting of the saphenous vein, and off-pump and minimally invasive approaches have not consistently translated into improved clinical outcomes. There is an urgent need for improved results of coronary surgery in women and non-White patients and for more data from low-income countries.",
+  "oblig": true,
+  "noabs": false,
+  "doi": "10.1056/NEJMra2516382",
+  "rec": ""
+ },
+ {
+  "idx": 75,
+  "journal": "JACC Adv",
+  "title": "Temporal Trends and Health System Variation in Steroidal Mineralocorticoid Receptor Antagonist Use for Heart Failure.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Steroidal mineralocorticoid receptor antagonists (sMRAs) reduce morbidity and mortality in heart failure (HF) with reduced ejection fraction (EF), and the nonsteroidal MRA finerenone has extended this benefit to patients with an EF ≥40%, yet sMRA use remains limited by hyperkalemia concerns. OBJECTIVES: The authors characterized temporal trends and health system variation in sMRA eligibility and use across the EF spectrum. METHODS: We identified adults with HF and known EF within a large integrated health care delivery system between 2014 and 2024. Patients in annual cohorts were classified as receiving an sMRA, eligible but untreated, or ineligible (severe hyperkalemia, severe kidney dysfunction, or kidney replacement therapy). We examined variation across medical centers in 2024 and used machine learning to identify predictors of sMRA use among eligible patients. RESULTS: Among 82,322 adults, sMRA use increased from 23% to 39% between 2014 and 2024, with the largest gains in HF with reduced EF (37% to 59%) and HF with mildly reduced EF (26% to 46%) and smaller gains in HF with preserved EF (16% to 29%). In 2024, sMRA use among eligible patients varied substantially across medical centers. In a predictive model (area under the curve: 0.83), the strongest correlates were use of other HF guideline-directed medical therapy, estimated glomerular filtration rate, and natriuretic peptide level, with medical center and cardiologist characteristics also contributing. CONCLUSIONS: Use of sMRAs increased across the EF spectrum, but a treatment gap persisted, including in HF with mildly reduced EF and HF with preserved EF. Variation across medical centers and the association of sMRA use with broader prescribing and care-delivery factors suggest potentially modifiable practice variation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103594",
+  "rec": ""
+ },
+ {
+  "idx": 76,
+  "journal": "Circulation",
+  "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "AIM: The \"2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease\" retires and replaces the \"2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease.\" The primary intended audience for this guideline is clinicians, who should use this document to engage and guide a wide range of populations, from children to adults of all ages, with the primary purpose of achieving optimal cardiovascular health and avoiding the development of atherosclerotic cardiovascular disease across the life course. METHODS: A comprehensive literature search was conducted from April 2025 to October 2025 to identify clinical studies, reviews, and other evidence on human subjects that were published since August 2018 in English from MEDLINE (through PubMed), EMBASE, the Cochrane Library, the Agency for Healthcare Research and Quality, and other selected databases relevant to this guideline. STRUCTURE: The focus of this clinical practice guideline is to create a living, working document providing current knowledge in the field of primary prevention and aimed at all practicing cardiologists and other specialists and clinicians who manage these patients.",
+  "oblig": true,
+  "noabs": false,
+  "doi": "10.1161/CIR.0000000000001498",
+  "rec": ""
+ },
+ {
+  "idx": 77,
+  "journal": "Nat Cardiovasc Res",
+  "title": "Cellular and transcriptional landscape of human hypoplastic left heart syndrome.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Hypoplastic left heart syndrome is a congenital heart defect characterized by impaired development of the left ventricle, often managed through surgical palliation creating a single ventricle. Failure of the anatomical right ventricle represents a common complication with high mortality. Here we used single-nucleus RNA sequencing to generate a map of the pediatric nonfailing and failing single ventricle in humans. Fibroblasts, endothelial and endocardial cells displayed the greatest transcriptional shifts between nonfailing and single ventricle systolic heart failure (SysHF). Notably, activated fibroblasts expanded in SysHF, and endocardial cells demonstrated a profibrotic shift in SysHF samples. Ligand-target analysis predicted disease state-specific signaling from CCN2 expressing endocardial cells to fibroblasts in SysHF. In silico perturbation predicted FOS and JUN as regulators of fibroblast activation and endocardial pathogenesis. Finally, hypoplastic left heart syndrome data was compared to adult human and murine right ventricular failure to gain insight into shared pathological processes and the suitability of current animal models. These findings provide a foundational reference of the single ventricle and implicate cell nonautonomous signaling between endocardial cells and fibroblasts as drivers of single-ventricle SysHF.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1038/s44161-026-00917-0",
+  "rec": ""
+ },
+ {
+  "idx": 78,
+  "journal": "JAMA Cardiol",
+  "title": "Atrial Fibrillation Burden According to Genetic Risk: Post Hoc Analysis of the LOOP Randomized Clinical Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "IMPORTANCE: Polygenic risk scores (PRSs) for atrial fibrillation (AF) are well established, but how genetic risk influences AF burden remains unclear. OBJECTIVE: To assess the association of AF-PRS with AF burden and 24-hour AF episodes. DESIGN, SETTING, AND PARTICIPANTS: This was a post hoc analysis of the Atrial Fibrillation Detected by Continuous Electrocardiogram Monitoring Using Implantable Loop Recorder to Prevent Stroke in High-Risk Individuals (LOOP) multicenter randomized clinical trial conducted in Denmark between 2014 and 2020 in which people with stroke risk factors were randomized 1:3 to implantable loop recorder (ILR) screening for AF or usual care. The current study included measurements of AF burden and genetic data, which were analyzed from October 2025 to March 2026. This study included individuals with available genetic data who were monitored by ILR. EXPOSURE: Genetic predisposition to AF assessed by AF-PRS. MAIN OUTCOMES AND MEASURES: AF burden was defined as cumulative AF duration divided by total monitoring time and was also categorized as 0%, less than 0.05%, 0.05% to less than 0.5%, 0.5% to 5%, or greater than 5%. Twenty-four-hour AF episodes were defined as at least 1 episode lasting 24 hours or longer. RESULTS: This post hoc analysis included 1340 participants (median [IQR] age, 73.1 [71.6-76.8] years; 720 male [54%]), corresponding to 89% of all participants randomized to ILR, with a median (IQR) monitoring time of 39.3 (36.7-41.5) months. Adjudicated AF occurred in 415 individuals with a median (IQR) AF burden of 0.13% (0.03%-1.03%). Among individuals with AF (n = 415), a 1-SD increase in AF-PRS was associated with a 1.6-fold higher AF burden (B = 1.58; 95% CI, 1.24-2.02; P < .001) and with higher rates of 24-hour AF episodes (hazard ratio, 1.53; 95% CI, 1.21-1.94; P < .001). In the full cohort (N = 1340), each 1-SD increase in AF-PRS was associated with higher odds of being in a higher AF burden category (odds ratio, 1.50; 95% CI, 1.33-1.70; P < .001). CONCLUSIONS AND RELEVANCE: In this post hoc analysis of the LOOP randomized clinical trial, an increase in AF-PRS was associated with higher AF burden and 24-hour AF episodes. These exploratory findings suggest that genetic risk could aid in identifying individuals at risk of more sustained forms of AF. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT02036450.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1001/jamacardio.2026.5570",
+  "rec": ""
+ },
+ {
+  "idx": 79,
+  "journal": "JACC Clin Electrophysiol",
+  "title": "Ventricular Arrhythmia Recurrence After Severe Arrhythmic Presentation in Acute Myocarditis: Implications for Defibrillator Strategy.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Severe ventricular arrhythmias (VAs) in acute myocarditis (AM) are rare but carry a high recurrence risk and may unmask an underlying arrhythmogenic cardiomyopathy. Recent 2025 ESC (European Society of Cardiology) guidelines support wearable cardioverter-defibrillator (WCD) use for 3 to 6 months before implantable cardioverter-defibrillator (ICD) decisions. OBJECTIVES: This study sought to characterize patients with severe VA during hospitalization for AM and assess recurrence risk, evaluating the rationale for a WCD strategy or early ICD consideration. METHODS: This was a single-center ambispective cohort study from the AMPHIBIA (Acute Myocarditis Registry with Prognostic, Histologic, Immunologic, Biological, Imaging, and Clinical Assessment) registry (Assistance Publique - Hôpitaux de Paris/ACTION Study Group), including patients hospitalized for definite AM between 2008 and 2024. The primary outcome was the Kaplan-Meier estimated incidence of recurrent severe ventricular arrhythmia at 5 years after hospital discharge. RESULTS: Among 591 patients, 44 (7%) experienced severe VA during the acute phase. During a median follow-up of 3.7 years, 12 patients (27%) experienced recurrent VA after discharge. Acute-phase severe VA was strongly associated with subsequent VA recurrence (log-rank P < 0.001); at 5 years, the Kaplan-Meier estimated incidence of recurrent VA was 33.6% (95% CI: 12.9%-49.4%) in patients with index severe VA compared with 1.2% (95% CI: 0%-2.3%) in those without. Median time to first recurrence was 11 months. In 44 patients with severe VA during the acute phase, 10 were discharged with a WCD, 10 received an ICD before discharge, and 9 during follow-up, with 8 patients receiving both strategies sequentially. No appropriate WCD shocks occurred, whereas 11 of 19 ICD recipients (58%) required appropriate device therapy. Two phenotypes emerged: an \"early VA\" group (n = 26), presenting with prehospital cardiac arrest or sustained ventricular tachycardia, with 8% mortality and 50% VA recurrence; and a \"late VA\" group (n = 18), predominantly fulminant forms, with 56% in-hospital mortality but no VA recurrence among survivors. CONCLUSIONS: Severe VA in AM is associated with a markedly adverse prognosis and a high risk of recurrence. These findings are hypothesis-generating and suggest that patients with inaugural severe VA may benefit from earlier ICD consideration as an alternative to systematic temporary WCD bridging, warranting prospective evaluation.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacep.2026.10.032",
+  "rec": ""
+ },
+ {
+  "idx": 80,
+  "journal": "Heart Rhythm",
+  "title": "Predictive values of circulating microRNAs in ischemia-induced malignant ventricular arrhythmias in pig reperfused myocardial infarction.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Acute myocardial infarction (AMI) is frequently complicated by malignant ventricular arrhythmias (VA), leading to sudden cardiac death. OBJECTIVE: This study aimed to identify circulating microRNAs associated with VA during AMI and evaluate their predictive value. METHODS: Reperfused AMI was induced in 101 pigs by balloon occlusion of the mid-left anterior descending coronary artery followed by reperfusion. Animals were classified into a VA group (n = 14) and a noVA group (n = 87). Peripheral blood was collected at baseline and 25 ± 1 min after AMI induction, before the occurrence of malignant ventricular arrhythmias. Next-generation sequencing (NGS) of circulating microRNAs was performed in 12 animals per group and validated by quantitative PCR (qPCR) in the entire cohort. Canonical discriminant function analysis identified the optimal microRNA combination for predicting VA. . Independent biological validation was performed in 19 additional animals undergoing the same experimental procedure and blood sampling protocol. RESULTS: NGS identified eight significantly dysregulated microRNAs associated with cardiac arrhythmias. Canonical discriminant function analysis identified a three-miRNA signature (miR-125b-5p, miR-181c-5p, and miR-223-3p) with a canonical correlation coefficient of 0.735 (p < 0.001). Based on the discriminant score derived from qPCR expression levels, the model achieved 92.3% sensitivity, 93.9% specificity, 70.6% positive predictive value, and 98.7% negative predictive value for predicting ongoing myocardial ischemia-associated malignant VA. Independent biological validation using the original discriminant cutoff yielded a sensitivity of 80.0% and specificity of 100%. Drug target prediction analysis identified miR-125b-5p as having the strongest association with arrhythmia-related genes. CONCLUSION: A three-miRNA signature predicts ischemia-induced malignant VA with high predictive performance and may facilitate the identification of novel antiarrhythmic therapeutic targets.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.056",
+  "rec": ""
+ },
+ {
+  "idx": 81,
+  "journal": "Eur J Prev Cardiol",
+  "title": "Sustainability of international screening programs for familial hypercholesterolaemia: A scoping review.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Screening programs for familial hypercholesterolaemia (FH) can improve identification and treatment of affected individuals and may be a cost-effective strategy for reducing the burden of premature atherosclerotic cardiovascular disease. However, factors influencing the long-term sustainability of FH programs remain poorly understood. This scoping review aimed to describe published FH screening programs and identify characteristics potentially relevant to their sustainability. METHODS: MEDLINE, Web of Science Core Collections, CINAHL, ProQuest, and Scopus were searched for peer-reviewed articles published between January 1994 and October 2026 using keywords related to FH and screening. Data charting was guided by the Integrated Sustainability Framework. RESULTS: A total of 121 articles describing 75 unique FH screening programs across 35 countries met the inclusion criteria. Ninety-eight articles reported sufficient data for sustainability analysis. No study explicitly evaluated program sustainability. Twenty-two programs were classified as sustained for ≥5 years, including 13 ongoing programs. Sustained programs were commonly reported to be integrated within existing healthcare systems, supported by national or regional infrastructure and supports, partnerships, and stakeholder engagement activities, and to incorporate cascade testing within broader screening strategy. Leadership, staffing, local adaptations, and characteristics of screening providers were less frequently reported. CONCLUSION: Sustainability remains underexplored in FH screening research. Although several organisational and contextual characteristics were commonly reported among sustained programs, these patterns may reflect publication and reporting biases. Further research is needed to establish their contribution to long-term sustainability.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurjpc/zwag622",
+  "rec": ""
+ },
+ {
+  "idx": 82,
+  "journal": "Heart Rhythm",
+  "title": "Comparative Thermal Effects of Single Shot Pulsed Field Ablation Systems using a Thermochromic Hydrogel.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Pulse-field ablation (PFA) is regarded as a non-thermal ablation modality, but there is an increasing appreciation of complications, such as cerebrovascular events and phrenic nerve injury, that could be related to thermal effects. OBJECTIVES: Assess the thermal footprints achieving 50oC and 60oC from PFA application using a thermochromic hydrogel. METHODS: The hydrogel undergoes permanent colour change when a target temperature is reached allowing direct visualisation of the surface thermal footprint and depth. Applications using a variable loop circular catheter (VP), circular over-the-wire catheter (PS) and pentaspline catheter (FP) were performed. Protocols included single and stacked applications with variation of force, irrigation, and voltage. The hydrogel footprints were analysed en-face and by section using digital image analysis. RESULTS: All 3 PFA catheters tested had significant thermal footprints as assessed by the hydrogel. On the 50oC hydrogel, the VP catheter had the largest mean surface footprint (146.6mm2) and thermal depth (1.42mm) compared to the other two catheters (PS 60.7mm2 & 0.73mm, FP 29.8mm2 & 1.05mm). Increasing irrigation showed a trend to reduce thermal footprint but did not achieve statistical significance. Increasing voltage increased thermal footprint, but increasing force had negligible effect. Stacked applications incrementally increased thermal footprint and depth in all catheters. Thermal depths of up to 2.4mm were observed on the 60oC hydrogel. CONCLUSIONS: There are detectable thermal footprints in all the systems tested. Temperatures exceeding 60oC have been demonstrated.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.046",
+  "rec": ""
+ },
+ {
+  "idx": 83,
+  "journal": "Eur Heart J",
+  "title": "Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Advances in oncologic therapies have improved survival of patients with cancer; however, cardiovascular toxicity has emerged as a major determinant of long-term outcomes. Contemporary anticancer treatments are associated with complex, multifaceted, and sometimes delayed cardiovascular effects, which may not have been fully captured by previous oncology and cardio-oncology trial designs or adequately reflected in current monitoring strategies. These challenges were addressed during the European Society of Cardiology (ESC) Cardiovascular Round Table (CRT) on Cardio-Oncology, which convened experts from academia, regulatory bodies, industry, and patient advocates. Discussions, structured around plenary and breakout sessions, focused on persistent gaps in cardiovascular risk assessment, surveillance, and endpoint harmonization across clinical studies and real-world practice. Key priorities included the development of personalized cardiovascular risk stratification approaches integrating clinical data, advanced imaging, serum biomarkers, artificial intelligence and machine learning-enabled digital health tools, as well as improved representation of patients with pre-existing cardiovascular disease in cancer trials and vice-versa. Additional needs included the adoption of a common, standardized minimum cardiovascular dataset to support comparability across studies and systematic involvement of cardio-oncology experts in haemato-oncology trial design. Another recurring theme was the gap between guideline recommendations and real-world practice, driven by variability in resources and expertise, underscoring the need for broader awareness, greater dissemination of best practice and targeted education. The CRT highlighted the key role of the ESC in advancing a co-ordinated roadmap to embed cardiovascular safety at the heart of modern cancer care.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag916",
+  "rec": ""
+ }
+]

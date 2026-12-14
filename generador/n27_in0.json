@@ -1,0 +1,227 @@
+[
+ {
+  "idx": 0,
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "title": "Computed tomography attenuation scan-derived body composition is associated with cardiorespiratory fitness in multicentre external validation.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Exercise capacity is a powerful predictor of cardiovascular risk. In patients unable to exercise, body composition analysis can potentially be used to estimate cardiorespiratory fitness. We developed a body composition 'fitness' score, then validated its utility in two external populations. METHODS AND RESULTS: We included patients from four sites undergoing single photon emission computed tomography (SPECT) and twelve sites undergoing positron emission tomography (PET). We quantified body composition using deep learning. We evaluated associations between body composition and good exercise capacity (defined as completing ≥7 min on a Bruce protocol) then developed a body composition 'fitness' score. We then assessed the associations of 'fitness' score with exercise capacity and all-cause mortality in external populations. In total, 36 471 patients were included with median age 67 (interquartile range 58-74). Median skeletal muscle density was higher among patients with good exercise capacity. In the external SPECT population, the body composition 'fitness' score had higher prediction performance for good exercise capacity [area under the receiver operating characteristic curve (AUC) 0.768, 95% confidence interval (CI) 0.745-0.791] than age (AUC 0.705, P < 0.01). In the external PET population, high body composition 'fitness' score was associated with lower cardiovascular death (adjusted hazard ratio 0.76, 95% CI 0.66-0.87, P < 0.001). CONCLUSION: We demonstrated that a comprehensive body composition 'fitness' score could identify patients with good cardiorespiratory fitness. This approach transforms routinely acquired computed tomography (CT) data into a surrogate marker of fitness which can be applied in patients undergoing PET, or other CT imaging, where exercise testing is not performed.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/ehjci/jeag308",
+  "rec": ""
+ },
+ {
+  "idx": 1,
+  "journal": "EuroIntervention",
+  "title": "Percutaneous treatment of ostial circumflex lesions: the 20th consensus document from the European Bifurcation Club.",
+  "ptypes": [
+   "Journal Article",
+   "Consensus Statement",
+   "Review"
+  ],
+  "abstract": "Lesions at the ostium of the left circumflex artery (LCx) are technically demanding to treat by percutaneous coronary intervention (PCI) and represent the most frequent site of restenosis after left main (LM) bifurcation PCI. Despite their clinical importance, there is no dedicated guidance for their management. The European Bifurcation Club (EBC) convened its 20th consensus meeting specifically to address this unmet need. This document reviews the anatomical and histological features of ostial LCx lesions - including the steep angle of origin, elastic recoil, and focal plaque accumulation driven by low wall shear stress - and summarises available outcome data across the different Medina classification patterns. The role of intravascular imaging (intravascular ultrasound and optical coherence tomography) is discussed throughout, from preprocedural plaque characterisation and vessel sizing to postprocedural optimisation. Plaque-modification strategies for calcified lesions are provided, with procedural algorithms for each anatomical pattern. For LM 0,0,1 lesions - which carry higher risk than their apparent simplicity suggests - the EBC recommends routine physiological assessment and intravascular imaging to guide treatment decisions. A crossover (LM-to-LCx) stenting strategy with mandatory proximal optimisation technique is usually preferred, although supporting evidence is derived solely from observational data, with kissing balloon inflation reserved for left anterior descending artery ostial compromise. True ostial LCx stenting remains appropriate in selected anatomical scenarios. Drug-coated balloon therapy is promising but remains investigational and should be reserved for carefully selected lesions treated by experienced operators. Key knowledge gaps - particularly the absence of randomised comparisons between crossover stenting and ostial LCx stenting, and between stenting and drug-coated balloon therapy - are identified as priorities for future research.",
+  "oblig": true,
+  "noabs": false,
+  "doi": "10.4244/EIJ-D-26-00593",
+  "rec": ""
+ },
+ {
+  "idx": 2,
+  "journal": "Heart Rhythm",
+  "title": "One-year Outcomes of Dapagliflozin on Recurrence After Catheter Ablation for Atrial Fibrillation: Extended Follow-Up of the DARE-AF Trial.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The DARE-AF (Dapagliflozin on Recurrence After Catheter Ablation for Atrial Fibrillation) trial was designed to investigate the effect of dapagliflozin use on atrial fibrillation (AF) recurrence after catheter ablation among patients without established indications for sodium-glucose cotransporter 2 inhibitor (SGLT2i) therapy. OBJECTIVE: This study reports the prespecified 1-year outcomes of the DARE-AF trial. METHODS: In this prospective, open-label, 1:1 parallel-group randomized trial, 200 patients with persistent AF undergoing first catheter ablation were assigned to receive dapagliflozin 10 mg once daily for 3 months or to the control group. The primary outcome for this analysis was time to first AF recurrence lasting ≥30 seconds after a 90-day blanking period within 1 year. RESULTS: A total of 197 (98.5%) participants completed the 1-year follow-up. Over a median follow-up period of 11.9 months (interquartile range 11.6-12.3 months) after ablation, AF recurrence after the 90-day blanking period occurred in 23 of 98 participants (23.5%) in the dapagliflozin group and 24 of 99 (24.2%) in the control group [HR (hazard ratio), 0.97; 95% CI (confidence interval), 0.55-1.72; P=0.92]. The neutral effect was consistent across prespecified subgroups. No significant difference in serious adverse events was observed between the two groups [dapagliflozin group, 27 (27.0%); control group, 20 (20.0%)]. CONCLUSION: Three-month treatment with dapagliflozin did not reduce 1-year AF recurrence after catheter ablation in patients without established indications for SGLT2i therapy.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.hrthm.2026.11.042",
+  "rec": ""
+ },
+ {
+  "idx": 3,
+  "journal": "J Am Heart Assoc",
+  "title": "Perfluorohexane Sulfonate Induces Electrophysiological Abnormalities in Human Induced Pluripotent Stem Cell-Derived Cardiomyocytes by Activating the Peroxisome Proliferator-Activated Receptor Alpha-Pyruvate Dehydrogenase Kinase 4 Axis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Perfluorohexane sulfonate (PFHxS) is an environmentally persistent pollutant of growing concern, yet its cardiotoxic effects and the underlying mechanisms remain largely unexplored. METHODS: In this study, we established a human-derived in vitro model using human induced pluripotent stem cell-derived cardiomyocytes to systematically investigate the cardiotoxicity of PFHxS and the underlying molecular mechanisms. RESULTS: PFHxS exposure induced a dose-dependent increase in electrophysiological abnormalities, primarily delayed afterdepolarizations. Electrophysiological analysis revealed that PFHxS enhanced the density of the inward L-type calcium current and sodium current. Mechanistically, PFHxS was found to activate the PPARα-PDK4 (peroxisome proliferator-activated receptor alpha-pyruvate dehydrogenase kinase 4) signaling pathway, which led to a significant rise in intracellular reactive oxygen species. This oxidative stress subsequently caused abnormalities in calcium handling and electrophysiological function. Critically, these adverse effects were effectively ameliorated by reducing PPARα or PDK4 or by scavenging reactive oxygen species. CONCLUSIONS: This study demonstrates that exposure to PFHxS induces electrophysiological dysfunction in human cardiomyocytes. Mechanistically, this cardiotoxicity is mediated via the PPARα-PDK4 signaling axis, which promotes mitochondrial oxidative stress and disrupts intracellular calcium homeostasis.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.125.048447",
+  "rec": ""
+ },
+ {
+  "idx": 4,
+  "journal": "Hypertension",
+  "title": "Deficiency of Endothelial DCBLD2 Drives Pulmonary Hypertension.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Pulmonary hypertension (PH) is a complex disease characterized by aberrant vascular remodeling. DCBLD2 (discoidin, CUB, and LCCL domain containing 2) is a transmembrane protein implicated in angiogenesis, vascular hyperplasia, and cellular metabolism. This study aimed to investigate the role and mechanisms of DCBLD2 in the pathogenesis of PH. METHODS: DCBLD2 expression was examined in lung tissues from patients with PH and in PH animals. In vivo, genetically engineered mice and adeno-associated virus-targeted rats were established as PH models through Sugen-hypoxia, monocrotaline injection, or hypoxia. In vitro, knockdown or overexpression of Dcbld2 in cells was performed to explore its relationship with glycolysis, and a glycolysis inhibitor was used to determine whether DCBLD2 affected endothelial cell function through glycolysis. Mechanistic studies were performed to identify downstream effectors of DCBLD2. RESULTS: DCBLD2 expression was decreased in lung tissues from patients with PH and animals. Endothelium-specific depletion of Dcbld2 exacerbated hemodynamics and pathologies of PH. Loss of Dcbld2 promoted the expression and activity of glycolytic enzymes, which in turn drove endothelial dysfunction. HIF-1α was identified as a new downstream target of DCBLD2, and silencing of Hif-1α abrogated the glycolytic activation induced by Dcbld2 deficiency. Mechanistically, knockdown of Dcbld2 enhanced HIF-1α (hypoxia-inducible factor 1α) protein stability and nuclear translocation by impairing its ubiquitination, thereby facilitating the transcription of glycolytic genes. Finally, endothelial Dcbld2 overexpression exerted a protective effect against PH by inhibiting glycolysis. CONCLUSIONS: Our findings revealed endothelial Dcbld2 deficiency aggravated experimental PH by activating HIF-1α-dependent glycolysis. Targeting DCBLD2 may represent a novel therapeutic strategy for PH.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/HYPERTENSIONAHA.126.27661",
+  "rec": ""
+ },
+ {
+  "idx": 5,
+  "journal": "Europace",
+  "title": "State-of-the-Art Review: Artificial Intelligence for Electrocardiography in Arrhythmia Care, Electrophysiology, and General Cardiology: Current Status and Perspectives.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "Artificial intelligence (AI) is increasing the role of electrocardiogram (ECG) from conventional rhythm interpretation toward disease detection, risk prediction, and clinical decision support. Modern dep-learning approaches can identify complex electrocardiographic patterns that may not be visible to the human eye and nor being evaluated in prospective studies and incorporated into the clinic. This review focuses on AI based ECG analysis across three different areas in cardiology: arrhythmia detection and atrial fibrillation (AF) screening, electrophysiology (EP), and broader cardiovascular medicine. In arrhythmia detection, AI models have shown cardiologist level rhythm classification. AI analysis of sinus rhythm ECGs can also identify individuals at increased risk of future AF, where prospective study has demonstrated that AI can be used to guide AF screening. In EP, AI is currently being investigated to predict AF recurrence, identify ablation targets, ventricular tachycardia substrate categorization, sudden cardiac death risk stratification and digital twins. However, in EP, the use of AI is less mature and have limited prospective validation. In general cardiology, AI based ECG models has been used to detect reduced ventricular function, cardiomyopathies and predict future cardiovascular events. This suggests that the ECG could function as a broader cardiovascular biomarker. Future development will involve multimodal AI integrating ECG with imaging, wearable data, biomarkers, genetics and electronic health records. Although AI ECG has considerable potential, widespread clinical adoption will require external and prospective validation, transparent reporting and evidence that AI guided strategies also improve meaningful clinical outcomes.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/europace/euag349",
+  "rec": ""
+ },
+ {
+  "idx": 6,
+  "journal": "Lancet",
+  "title": "Global adoption of a new universal definition of myocardial infarction.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "",
+  "oblig": true,
+  "noabs": true,
+  "doi": "10.1016/S0140-6736(26)02414-1",
+  "rec": ""
+ },
+ {
+  "idx": 7,
+  "journal": "Circulation",
+  "title": "A New Era of Integrated Cardiovascular Disease Primary Prevention Across the Life Course.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "This Clinical Primer contextualizes the key points of the 2026 ACC/AHA/Multisociety Guideline on the Primary Prevention of Cardiovascular Disease. First, start prevention early to have the greatest benefit over a life span. Sections on maternal gestational health and pediatric and adolescent management of cardiovascular disease risk factors emphasize that optimal primary prevention often requires comanagement with pediatricians, obstetrician-gynecologists, internists, family medicine physicians, and other primary care clinicians. Second, personalize risk assessment and prevention strategies by accounting for life stage, sex/gender-specific factors, risk enhancers, and social drivers of health. In adults, the Predicting Risk of Cardiovascular Disease Events equations estimate 10- and 30-year risk, while selective coronary artery calcium assessment, including incidental findings on noncardiac imaging, can inform treatment initiation, deferral, intensity, and reassessment across the life course. Shared decision-making further enhances patient-provider discussions. Patients should prioritize heart-healthy behaviors that are the bedrock of cardiovascular disease primary prevention. Finally, clinicians should generally reserve pharmacotherapy for when risk factors are not adequately controlled with lifestyle alone.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCULATIONAHA.126.083262",
+  "rec": ""
+ },
+ {
+  "idx": 8,
+  "journal": "Circ Cardiovasc Interv",
+  "title": "Risk Factors for Infective Endocarditis Following Transcatheter Pulmonary Valve Implantation: Insights From the ENDOCPULM International Registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Infective endocarditis (IE) is a life-threatening complication after transcatheter pulmonary valve implantation (TPVI), affecting valve durability and outcomes. This study aimed to identify IE risk factors using the ENDOCPULM international registry. METHODS: We retrospectively analyzed 1200 patients who underwent TPVI between 2007 and 2021 across 33 centers in 13 countries (median age, 27 years [Q1-Q3, 17-38]). A total of 340 patients (28.3%) received a MELODY valve (1834.9 patient-years) and 860 (71.7%) a SAPIEN valve (1879.5 patient-years). RESULTS: Sixty-five patients (5.4%) developed IE at a median of 3.0 years post-TPVI, associated with higher mortality (hazard ratio [HR], 20.41 [8.45-49.34]). Staphylococcus aureus IE carried a higher risk of death than other pathogens (P=0.026). Cumulative incidence of IE was significantly higher after MELODY-TPVI (12.5% at 5 years, 29.1% at 10 years) versus SAPIEN-TPVI (2.7% at both 5 and 10 years; Gray test P<0.001). Independent risk factors in Fine-Gray analysis included: prior IE (subdistribution HR [sdHR], 10.62 [5.52-20.47]; P<0.001), DiGeorge syndrome (sdHR, 3.31 [1.04-10.55]; P=0.043), cardiac implantable electronic device (sdHR, 2.82 [1.37-5.80]; P=0.005), higher preprocedural valve gradient (sdHR, 1.02 [1.00-1.03]; P=0.041), absence of antibiotic prophylaxis (sdHR, 2.30 [1.08-4.88]; P=0.031), and MELODY valve type (sdHR, 4.17 [1.59-11.11]; P=0.004). In patients with valve diameters 20 to 23 mm, MELODY remained a predictor of IE (sdHR, 8.33 [1.05- 8.33]; P=0.045). CONCLUSIONS: IE risk after TPVI is influenced by patient, procedural, and valve-related factors. Adjusted for confounders, the MELODY valve carries a higher IE risk than the SAPIEN valve. REGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT06186258.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCINTERVENTIONS.125.016297",
+  "rec": ""
+ },
+ {
+  "idx": 9,
+  "journal": "JACC Cardiovasc Imaging",
+  "title": "From Angina to Prevention: The Global Evolution of Guidelines for Coronary CT Angiography.",
+  "ptypes": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Coronary computed tomographic angiography (CTA) has evolved from a diagnostic test for evaluating stable chest pain to a comprehensive anatomical imaging modality that informs risk stratification, preventive therapy, and management of coronary artery disease (CAD). As advances in cardiac computed tomography have expanded the clinical utility of coronary CTA, U.S. and international cardiovascular societies have increasingly incorporated coronary CTA into contemporary diagnostic and preventive care pathways. The goal of this review is to summarize and compare major international guideline recommendations supporting the use of coronary CTA for the diagnosis, risk stratification, and management of CAD. By comparing similarities and differences in recommendations worldwide, this review provides a comprehensive overview of the evidence supporting coronary CTA across major cardiovascular societies. Guidelines included from North America are those of the ACC (American College of Cardiology)/AHA (American Heart Association) and the CCS (Canadian Cardiovascular Society), and guidelines from Europe are those of the ESC (European Society of Cardiology)/EAS (European Atherosclerosis Society) and the United Kingdom's NICE (National Institute for Health and Care Excellence); recommendations from the CSANZ (Cardiac Society of Australia and New Zealand) and Chinese and Japanese cardiovascular societies are included as well. Contemporary international guidelines increasingly support the use of coronary CTA across the spectrum of CAD care, from initial diagnosis to risk assessment and preventive management. Although differences remain in specific recommendations, there is broad consensus regarding the value of coronary CTA as a first-line imaging strategy in appropriate patients. These evolving recommendations reflect a paradigm shift from an angina-focused approach toward precision cardiovascular care centered on the identification, characterization, and prevention of atherosclerotic disease.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jcmg.2026.09.021",
+  "rec": ""
+ },
+ {
+  "idx": 10,
+  "journal": "J Am Heart Assoc",
+  "title": "Estimation of Longitudinal Lipid Levels Among Cohorts of Patients With Type 2 Diabetes in the ACCORD Study.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Lipid response to statin therapy varies widely between individuals, complicating cardiovascular risk reduction in type 2 diabetes. Randomized trials estimate average efficacy, but individualized prediction of lipid change and its uncertainty remains limited. We sought to quantify and predict person-level changes in multiple lipid fractions following statin initiation in the ACCORD (Action to Control Cardiovascular Risk in Diabetes) study. METHODS: Among 3509 ACCORD participants with type 2 diabetes newly initiated on simvastatin with 12-month lipid follow-up, we developed machine learning models to predict changes in low-density lipoprotein cholesterol (LDL-C), high-density lipoprotein cholesterol, triglycerides, very LDL, and total cholesterol from baseline clinical features alone. Five model classes were compared using nested cross-validation; least absolute shrinkage and selection operator regression performed best for LDL-C. Distribution-free conformal prediction generated individual-level prediction intervals; Shapley Additive Explanations values quantified feature importance. RESULTS: Lipid responses were highly heterogeneous, and predictability varied by fraction: LDL-C (R2=0.52; mean absolute error=18.3 mg/dL) and total cholesterol (R2=0.41) were moderately estimable, high-density lipoprotein cholesterol was not (R2=0.04 R2), and triglycerides and very LDL were intermediate but volatile. Baseline lipid values were the strongest predictors, followed by statin exposure and metabolic markers. Conformal intervals showed accurate empirical coverage (≈90% at nominal 90%), with widths scaling to biological variability; undercoverage occurred mainly among individuals predicted to change little. CONCLUSIONS: Baseline clinical data meaningfully predict LDL-C and total cholesterol responses to statin initiation in type 2 diabetes, whereas high-density lipoprotein cholesterol and triglyceride responses remain dominated by unmeasured or stochastic factors. Conformal prediction adds calibrated, patient-specific uncertainty, supporting safer clinical decision-making. Realizing electronic health record-based precision lipid management will require genetic, metabolic, and behavioral data.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.049420",
+  "rec": ""
+ },
+ {
+  "idx": 11,
+  "journal": "Circ Heart Fail",
+  "title": "Prognostic Impact of Left Ventricular Assist Device-Related Complications Under the New Heart Transplant Allocation System.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: In 2018, the United Network for Organ Sharing revised the donor heart allocation policy, replacing the single urgency status for left ventricular assist device-related complications with distinct categories. We evaluated transplant access and outcomes across policy-defined HeartMate 3 complication categories. METHODS: The United Network for Organ Sharing Standard Transplant Analysis and Research files were queried to identify adults with a HeartMate 3 left ventricular assist device and a first qualifying complication (device infection, device malfunction, aortic insufficiency, ventricular arrhythmia, bleeding, hemolysis/pump thrombosis, or right heart failure) while actively listed from 2018 through 2023. Heart transplantation and pretransplant death or delisting for worsening clinical status were evaluated as competing outcomes. The composite adverse outcome additionally included posttransplant death. RESULTS: Among 759 patients across 7 complication categories, 558 (73.5%) underwent transplantation and 48 (6.3%) died or were delisted for worsening clinical status. At 1 year, transplantation incidence was 72.8% (95% CI, 69.2%-76.1%), pretransplant death-or-delisting incidence was 3.8% (95% CI, 2.5%-5.4%), and the composite adverse outcome rate was 11.9% (95% CI, 9.6%-14.7%). Right heart failure had the highest 1-year composite adverse outcome rate (33.9% [95% CI, 20.3%-52.9%]) and greater adjusted risk than nonright heart failure complications (hazard ratio, 2.37 [95% CI, 1.16-4.85]; P=0.018), although this finding was based on a small subgroup. CONCLUSIONS: Most patients with qualifying HeartMate 3 complications had high observed transplant access and low pretransplant failure. Right heart failure had the highest observed composite adverse outcome rate despite transplant access similar to that of other complications, a finding that warrants confirmation in larger studies.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/CIRCHEARTFAILURE.126.014206",
+  "rec": ""
+ },
+ {
+  "idx": 12,
+  "journal": "J Am Heart Assoc",
+  "title": "Cardiothoracic Surgery STAT Response Team: A Novel Paradigm in Resuscitative Care.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Rapid response teams are broadly used to facilitate evaluation of deteriorating patients; for patients requiring specialized cardiothoracic surgical support, such teams are not well described. This study presents our novel institutional cardiothoracic surgery emergency response model, \"CT Surgery STAT,\" to demonstrate the importance of cardiothoracic surgeon involvement in resuscitative care systems. METHODS: Activation of CT-STAT triggers deployment of a 24-hour in-house team for service lines throughout the hospital to seek immediate in-person cardiothoracic surgical support, bypassing a formal consult. From September 2020 to January 2025, 551 CT-STATs were activated. Alert times and locations were prospectively recorded, and individual patient details retrospectively collected. Cross-sectional analysis was performed to describe patterns in CT-STAT volume, indications, interventions, trends in speed of deployment, and short-term outcomes. RESULTS: CT-STAT was consistently highly used, with a mean of 31.6 alerts per quarter (SD 6.7), and over one-third (34.8%) occurring after hours. Alerts were called throughout the hospital, most frequently by the emergency department (20.5%) and cardiology (19.4%). Indications were most often in-hospital cardiac arrest (56.3%), and extracorporeal membrane oxygenation was the most common intervention (33.7%). Median time from alert to venoarterial extracorporeal membrane oxygenation flow initiation was 27 minutes (interquartile range, 19-38), which trended faster over the study period. CONCLUSIONS: The CT Surgery STAT system at our institution presents a novel paradigm in critical care that integrates cardiothoracic surgical teams into emergency bedside resuscitation. This model serves as a replicable example at the frontier of cardiothoracic surgery, demonstrating how programs may expand, stay relevant, and support critically ill patient care.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.051597",
+  "rec": ""
+ },
+ {
+  "idx": 13,
+  "journal": "J Am Heart Assoc",
+  "title": "Transportability Analysis of the INFINITY-SWEDEHEART Trial and US National Cardiovascular Data Registry.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The INFINITY-SWEDEHEART (Bioadaptor Implant Versus Contemporary Drug-Eluting Stent in Percutaneous Coronary Interventions in Sweden) trial compared the DynamX bioadaptor against a drug-eluting stent among patients undergoing percutaneous coronary intervention in Sweden. Understanding what comparative effectiveness inferences can be drawn from a pivotal trial outside the United States about US patients is critical for translating evidence to practice and informing regulatory decisions. We evaluated the relevance and transportability of the INFINITY-SWEDEHEART trial results to contemporary US patients. METHODS: We used patient-level INFINITY-SWEDEHEART trial data and data from the American College of Cardiology National Cardiovascular Data Registry CathPCI Registry on patients who underwent percutaneous coronary intervention from January 2021 to June 2024 and met trial eligibility criteria. We compared patient characteristics and used inverse odds of participation weighting to weight trial patients to the distribution of the US trial-eligible population. We estimated the risk of outcomes including target-lesion failure and treatment effects at 1-year follow-up. We assessed noninferiority using a one-sided α level of 0.025 and margin of 4.2%. RESULTS: We included 2399 trial participants and 1 283 604 trial-eligible US patients from the registry. US patients were younger (66.3 versus 68.1 years) and more likely to have diabetes (36.3% versus 17.9%) and obesity (45.1% versus 23.5%). After weighting, the estimated 1-year target-lesion failure risk was 2.35% for DynamX versus 3.59% for drug-eluting stent in the US population, corresponding to an absolute risk difference of -1.25% (upper 95% CI, 0.94%; noninferiority P<0.001). CONCLUSIONS: Although INFINITY-SWEDEHEART trial patients differ from US patients in key characteristics, the estimated treatment effect of the interventions examined in the trial among US patients was similar to the original trial analyses.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/JAHA.126.050720",
+  "rec": ""
+ },
+ {
+  "idx": 14,
+  "journal": "Eur Heart J",
+  "title": "Vascular calcification in chronic kidney disease: crucial role of tenascin C-positive vascular smooth muscle cells.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND AND AIMS: Vascular calcification (VC) is a major contributor to cardiovascular events and mortality in chronic kidney disease (CKD). Tenascin C (TNC), a matricellular protein, has been implicated in fibrotic disorders and vascular pathology; however, its role in the pathogenesis of CKD-associated VC remains poorly understood. METHODS: CKD-associated VC was induced by 5/6 nephrectomy combined with a high-phosphate diet. A high-dose vitamin D3-induced VC model was also used. Primary vascular smooth muscle cells (VSMCs) and aortic rings were cultured under high-phosphate conditions. Single-cell RNA sequencing (scRNA-seq) was performed to profile gene expression. The role and mechanism of TNC were investigated using TNC-/- mice, cultured VSMCs, and aortic rings. TNC-derived peptide 7 (TCP7) was evaluated for its protective effect against VC. RESULTS: ScRNA-seq revealed the cellular landscapes and identified a unique TNC+ subpopulation of VSMCs in rat aortas of CKD-associated VC. TNC expression was up-regulated in calcific aortas of CKD rats and in phosphate-induced osteogenic VSMCs, and associated with VC in CKD patients. Knockout of TNC gene attenuated CKD-associated VC in vivo and ex vivo, whereas exogenous TNC exacerbated osteogenic transition of VSMCs. Mechanistically, TNC interacted with Wnt3a and LRP6 to activate β-catenin, thereby promoting osteoblastic transition of VSMCs. TCP7, a peptide derived from human TNC protein, competitively disrupted TNC/Wnt3a/LRP6 complex and alleviated VC in vivo and in vitro. CONCLUSIONS: These results suggest that TNC drives CKD-associated VC via recruiting Wnt ligands, thereby facilitating β-catenin signalling. TCP7 could be a novel therapeutic remedy for treating CKD-associated VC.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1093/eurheartj/ehag951",
+  "rec": ""
+ },
+ {
+  "idx": 15,
+  "journal": "JACC Adv",
+  "title": "Antithrombotic Strategies After Left Atrial Appendage Occlusion in Atrial Fibrillation With Anticoagulant Contraindications: A Meta-Analysis.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: In patients with atrial fibrillation and contraindications to long-term oral anticoagulants (OACs), the burden of adverse events and the optimal antithrombotic strategy after left atrial appendage occlusion (LAAO) remain uncertain. OBJECTIVES: The purpose of this study was to assess the pooled proportion of ischemic stroke, major bleeding, and all-cause death following LAAO and compare different antithrombotic regimens. METHODS: PubMed/MEDLINE, EMBASE, and Cochrane databases were systematically searched. Pooled proportions of stroke, major bleeding, and all-cause mortality were calculated at each study's longest available follow-up. Antithrombotic strategies included single and dual antiplatelet therapy (SAPT and DAPT), standard-dose direct OACs, vitamin K antagonists, other regimens, and no antithrombotic therapy. A network meta-analysis estimated ORs with 95% CIs for each comparison. RESULTS: Thirty-one studies including 8,658 atrial fibrillation patients were analyzed. Pooled proportions were 2.7% (95% CI: 2.0%3.7%) for stroke, 6.1% (95% CI: 4.8%-7.6%) for major bleeding, and 7.8% (95% CI: 5.2%-11.5%) for all-cause mortality. Compared with no antithrombotic therapy, DAPT (OR: 0.31; 95% CI: 0.13-0.75) and SAPT (OR: 0.45; 95% CI: 0.21-0.98) use was associated with lower odds of stroke. No significant differences emerged for major bleeding while direct OACs were associated with lower odds of death. CONCLUSIONS: In this high-risk population undergoing LAAO, adverse event rates remain substantial. SAPT and DAPT were associated with lower observed odds of ischemic stroke, with no significant differences in major bleeding, though network inconsistency precludes concluding comparable bleeding risk. Given the predominantly observational evidence base, these findings should be considered hypothesis-generating and interpreted cautiously.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1016/j.jacadv.2026.103614",
+  "rec": ""
+ },
+ {
+  "idx": 16,
+  "journal": "Hypertension",
+  "title": "Gut Fungal-Bacterial Interactions Drive the Development of Hypertension.",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Hypertension is a major global health challenge. Although gut bacterial dysbiosis has been implicated in hypertension, the contributions of gut fungi and fungal-bacterial interactions remain poorly understood. METHODS: We analyzed gut metagenomic data from a discovery cohort of 60 patients with hypertension and 60 matched normotensive controls and an independent validation cohort of 102 hypertensive participants. Microbial network analysis and machine-learning modeling were used to characterize fungal alterations, fungal-bacterial interactions, and their discriminatory performance. Clinical associations were evaluated in a prospective cohort of 430 patients with hypertension followed for 2 years, and the effects of oral Saccharomyces cerevisiae were examined in spontaneously hypertensive rats. RESULTS: In the discovery cohort, hypertension was associated with marked alterations in gut fungal composition and strengthened fungal-bacterial interactions. Pooled analysis of the discovery and independent cohorts further supported these interaction patterns and showed that combined fungal and bacterial features distinguished hypertension more accurately than fungal or bacterial features alone. In the prospective cohort, higher baseline relative abundances of S cerevisiae and Adlercreutzia equolifaciens were independently associated with a lower risk of incident major adverse cardiovascular events over 2 years of follow-up. In spontaneously hypertensive rats, oral administration of S cerevisiae reduced blood pressure, accompanied by enhanced microbial l-arginine biosynthesis, increased fecal and circulating l-arginine concentrations, and increased aortic nitric oxide production. CONCLUSIONS: Gut fungi contribute to blood pressure regulation and cardiovascular risk in hypertension. Fungal-bacterial interactions, particularly those involving S cerevisiae, may provide new targets for microbiota-based risk stratification, prevention, and treatment.",
+  "oblig": false,
+  "noabs": false,
+  "doi": "10.1161/HYPERTENSIONAHA.126.27198",
+  "rec": ""
+ }
+]

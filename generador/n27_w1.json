@@ -1,0 +1,101 @@
+[
+ {
+  "key": "a10",
+  "journal": "J Am Heart Assoc",
+  "doi": "10.1161/JAHA.126.050719",
+  "seccion": "Dislipemia",
+  "ptype": "Inteligencia artificial / modelo predictivo",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Lipid Polygenic Risk Score Performance Across Populations: From Demographics to Clinical Implications",
+  "abstract": "BACKGROUND: Dyslipidemias, particularly elevated low-density lipoprotein cholesterol levels, are established risk factors for cardiovascular disease. Polygenic risk scores (PRSs) based on genome-wide association studies have shown promise as predictors for individuals at risk for dyslipidemia. However, a key concern of lipid-informed PRSs is their generalizability across diverse populations and various contexts, including demographic and lifestyle factors, medication usage, and comorbidities. METHODS: In this multicohort and biobank study, we evaluated the multi-ancestry lipid PRSs across 592 829 participants from the PAGE (Population Architecture using Genomics and Epidemiology) study and 11 additional studies. Participants represented 9 population groups: African, American Indian, Asian, Hispanic, European, Greenlandic, Middle Eastern, Native Hawaiian, and the \"other\" group. Lipid PRSs performance was assessed in subgroups stratified by population, age, sex, type 2 diabetes status, and use of lipid-lowering medications. We also evaluated associations with incident atherosclerotic cardiovascular disease and conducted phenome-wide association studies across clinical outcomes. RESULTS: Low-density lipoprotein cholesterol PRS demonstrated substantial performance heterogeneity across populations and performed better in women, younger participants, and participants without type 2 diabetes or lipid-lowering medication use (all P values <0.001). Lipid PRSs were strongly associated with lipid-related diseases (low-density lipoprotein cholesterol PRS and hyperlipidemia, odds ratio=1.45, P<0.001) and showed significant associations with nonlipid traits, including diabetes, liver disease, chronic kidney disease, dementias, and Alzheimer disease. CONCLUSIONS: This study demonstrates the clinical relevance of lipid PRSs but also highlights the need to carefully assess their generalizability across diverse populations and various contexts before widespread implementation in precision medicine."
+ },
+ {
+  "key": "a11",
+  "journal": "J Am Heart Assoc",
+  "doi": "10.1161/JAHA.126.049420",
+  "seccion": "Dislipemia",
+  "ptype": "Inteligencia artificial / modelo predictivo",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Estimation of Longitudinal Lipid Levels Among Cohorts of Patients With Type 2 Diabetes in the ACCORD Study",
+  "abstract": "BACKGROUND: Lipid response to statin therapy varies widely between individuals, complicating cardiovascular risk reduction in type 2 diabetes. Randomized trials estimate average efficacy, but individualized prediction of lipid change and its uncertainty remains limited. We sought to quantify and predict person-level changes in multiple lipid fractions following statin initiation in the ACCORD (Action to Control Cardiovascular Risk in Diabetes) study. METHODS: Among 3509 ACCORD participants with type 2 diabetes newly initiated on simvastatin with 12-month lipid follow-up, we developed machine learning models to predict changes in low-density lipoprotein cholesterol (LDL-C), high-density lipoprotein cholesterol, triglycerides, very LDL, and total cholesterol from baseline clinical features alone. Five model classes were compared using nested cross-validation; least absolute shrinkage and selection operator regression performed best for LDL-C. Distribution-free conformal prediction generated individual-level prediction intervals; Shapley Additive Explanations values quantified feature importance. RESULTS: Lipid responses were highly heterogeneous, and predictability varied by fraction: LDL-C (R2=0.52; mean absolute error=18.3 mg/dL) and total cholesterol (R2=0.41) were moderately estimable, high-density lipoprotein cholesterol was not (R2=0.04 R2), and triglycerides and very LDL were intermediate but volatile. Baseline lipid values were the strongest predictors, followed by statin exposure and metabolic markers. Conformal intervals showed accurate empirical coverage (≈90% at nominal 90%), with widths scaling to biological variability; undercoverage occurred mainly among individuals predicted to change little. CONCLUSIONS: Baseline clinical data meaningfully predict LDL-C and total cholesterol responses to statin initiation in type 2 diabetes, whereas high-density lipoprotein cholesterol and triglyceride responses remain dominated by unmeasured or stochastic factors. Conformal prediction adds calibrated, patient-specific uncertainty, supporting safer clinical decision-making. Realizing electronic health record-based precision lipid management will require genetic, metabolic, and behavioral data."
+ },
+ {
+  "key": "a12",
+  "journal": "Eur J Prev Cardiol",
+  "doi": "10.1093/eurjpc/zwag622",
+  "seccion": "Dislipemia",
+  "ptype": "Revisión sistemática",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Sustainability of international screening programs for familial hypercholesterolaemia: A scoping review",
+  "abstract": "AIMS: Screening programs for familial hypercholesterolaemia (FH) can improve identification and treatment of affected individuals and may be a cost-effective strategy for reducing the burden of premature atherosclerotic cardiovascular disease. However, factors influencing the long-term sustainability of FH programs remain poorly understood. This scoping review aimed to describe published FH screening programs and identify characteristics potentially relevant to their sustainability. METHODS: MEDLINE, Web of Science Core Collections, CINAHL, ProQuest, and Scopus were searched for peer-reviewed articles published between January 1994 and October 2026 using keywords related to FH and screening. Data charting was guided by the Integrated Sustainability Framework. RESULTS: A total of 121 articles describing 75 unique FH screening programs across 35 countries met the inclusion criteria. Ninety-eight articles reported sufficient data for sustainability analysis. No study explicitly evaluated program sustainability. Twenty-two programs were classified as sustained for ≥5 years, including 13 ongoing programs. Sustained programs were commonly reported to be integrated within existing healthcare systems, supported by national or regional infrastructure and supports, partnerships, and stakeholder engagement activities, and to incorporate cascade testing within broader screening strategy. Leadership, staffing, local adaptations, and characteristics of screening providers were less frequently reported. CONCLUSION: Sustainability remains underexplored in FH screening research. Although several organisational and contextual characteristics were commonly reported among sustained programs, these patterns may reflect publication and reporting biases. Further research is needed to establish their contribution to long-term sustainability."
+ },
+ {
+  "key": "a13",
+  "journal": "N Engl J Med",
+  "doi": "10.1056/NEJMra2516382",
+  "seccion": "Cardiopatia isquemica",
+  "ptype": "Artículo de revisión",
+  "acr": "",
+  "prio": "Relevante",
+  "title": "Coronary-Artery Bypass Grafting",
+  "abstract": "Coronary-artery bypass grafting is the most common cardiac operation worldwide. Evolving from early indirect procedures and enabled by coronary angiography in the late 1950s, contemporary coronary surgery includes median sternotomy, cardiopulmonary bypass, and grafting of the left internal thoracic artery to the left anterior descending artery and of the saphenous vein to the remaining coronary targets. Despite an increasingly older population with an increasing incidence of coexisting conditions, operative mortality remains low, with outcomes largely driven by the risk profile of patients. Major complications include myocardial infarction, stroke, delirium, acute kidney injury, postoperative atrial fibrillation, surgical-wound complications, and early readmissions, but most patients have a marked and durable reduction of symptoms and improvement in quality of life. Technical variations such as the use of multiple arterial grafts, no-touch harvesting of the saphenous vein, and off-pump and minimally invasive approaches have not consistently translated into improved clinical outcomes. There is an urgent need for improved results of coronary surgery in women and non-White patients and for more data from low-income countries."
+ },
+ {
+  "key": "a14",
+  "journal": "Eur Heart J",
+  "doi": "10.1093/eurheartj/ehag914",
+  "seccion": "Cardiopatia isquemica",
+  "ptype": "Estudio pronóstico",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Spontaneous coronary artery dissection: a novel risk score",
+  "abstract": "BACKGROUND AND AIMS: Spontaneous coronary artery dissection (SCAD) is an incompletely characterized cause of acute coronary syndrome. This cohort study aimed to differentiate risk among patients with a history of SCAD. METHODS: Recurrent SCAD and major adverse cardiovascular events (MACE: all-cause mortality, myocardial infarction, recurrent SCAD, stroke) were assessed. RESULTS: One thousand (96%) female and 42 (4%) male patients had first SCAD at a mean age of 46.6 ± 9.5 years. Estimated 30-day MACE risk was 3.5%, and 5-year risks of MACE, recurrent SCAD, and target vessel revascularization were 19%, 15.4%, and 9.6%, respectively. Eight patients died after study enrolment at a median of 4.9 years (95% confidence interval 4.6-5.1). Estimated risk for SCAD recurrence was 6% in the first year after SCAD and 2-4%/year thereafter. Although recurrence appeared less frequent after 12 years, no risk-free interval was identified. The longest interval between first to second SCAD was 20 years, and three women had four SCADs within 10.4 years. A hypothesis-generating, point-based Mayo Clinic recurrent SCAD risk score incorporating connective tissue disorder (+2), extracoronary vascular abnormalities (+2), hyperlipidaemia (+1), initial left anterior descending coronary artery SCAD (-1), and coronary artery bypass grafting (-2 points) stratified patients into low, medium, and high risk for recurrent SCAD (C-statistic .61). The PHACTR1 risk locus (n = 723) and polygenic score (n = 487) were modest risk enhancers (C-statistics .62 and .65, respectively). CONCLUSIONS: This study identified a high-risk subgroup of SCAD patients, demonstrated recurrence risk to peak during the first year after presentation but to persist for decades, and revealed the clinical relevance of genetic predisposition."
+ },
+ {
+  "key": "a15",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103584",
+  "seccion": "Cardiopatia isquemica",
+  "ptype": "Registro",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Clinical Features and Pathophysiological Correlates of Isolated High Microvascular Resistance in ANOCA: The J-CMD Registry",
+  "abstract": "BACKGROUND: The 2024 European Society of Cardiology guidelines recognize isolated elevation of the index of microcirculatory resistance (IMR) as a distinct coronary microvascular dysfunction (CMD) endotype in patients with angina and nonobstructive coronary arteries (ANOCA); however, its clinical and pathophysiological correlates remain poorly defined. OBJECTIVES: This study aimed to delineate the clinical features and pathophysiological correlates of the isolated high IMR endotype in patients with ANOCA. METHODS: We analyzed 1,014 patients from the prospective, multicenter Japanese Association of Coronary Microvascular Dysfunction Registry (UMIN000047609). Participants were stratified into 4 endotypes based on coronary flow reserve (<2.5) and IMR (≥25): non-CMD (N = 598), isolated high IMR (N = 155), functional CMD (N = 131), and structural CMD (N = 130). Clinical characteristics, biomarkers, and echocardiographic parameters were evaluated. RESULTS: Isolated high IMR was significantly associated with advanced age and hypertension. Compared with non-CMD, patients with isolated high IMR exhibited significant subclinical diastolic impairment-larger left atrial diameters (36.0 vs 34.0 mm; P = 0.029) and higher E/e' ratios (9.1 vs 8.2; P < 0.001)-despite no significant elevation in N-terminal pro-B-type natriuretic peptide levels. Symptomatic burden did not significantly differ across all CMD endotypes. Multivariable analysis identified age (per 10 years; OR: 1.24; P = 0.008), hypertension (OR: 1.80; P = 0.004), and E/e' (OR: 1.06; P = 0.042) as independent predictors. CONCLUSIONS: Isolated high IMR in ANOCA represents a distinct endotype associated with hypertensive remodeling and subclinical diastolic impairment without significant N-terminal pro-B-type natriuretic peptide elevation. Symptom burden did not significantly vary across all CMD endotypes. Nevertheless, these findings remain hypothesis-generating, and longitudinal prospective studies are required to clarify the long-term prognosis of this specific patient group."
+ },
+ {
+  "key": "a16",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103609",
+  "seccion": "Insuficiencia cardiaca",
+  "ptype": "Estudio pronóstico",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "STRATIFY-HFpEF: An Outcome-Focused Risk Score to Improve Prognostication in Heart Failure With Preserved Ejection Fraction",
+  "abstract": "BACKGROUND: Heart failure with preserved ejection fraction (HFpEF) carries substantial morbidity and mortality, yet tools to guide outcome-focused therapy are lacking. OBJECTIVES: The authors aimed to develop and validate a risk score build on potentially modifiable domains to stratify patients and support therapeutic risk reclassification. METHODS: We analyzed 11,873 patients with HFpEF from a large quaternary referral center (2000-2024). HFpEF was defined by left ventricular ejection fraction ≥50% with structural or functional evidence of elevated filling pressures. The primary outcome was all-cause mortality. Cox regression identified modifiable predictors, excluding age and sex. An integer-based risk score (STRATIFY-HFpEF [STRATIFY-heart failure with preserved ejection fraction]) was constructed and internally validated using 500 bootstrap resamples. RESULTS: Over a median follow-up of 4.7 (2.0-7.7) years, 3,028/11,873 deaths (26% [24.7-26.3]) occurred. STRATIFY-HFpEF comprised 8 actionable variables: left ventricular global longitudinal strain, tricuspid annular plane systolic excursion/right ventricular systolic pressure, hemoglobin, atrial fibrillation, chronic obstructive pulmonary disease, E/e', estimated glomerular filtration rate, and body mass index, with good discrimination (C-statistic 0.71; 95% CI: 0.70-0.72). The integer-based STRATIFY-HFpEF score (0-15 points) stratified patients into low (≤2), intermediate (3-5), and high (≥6) risk categories with clear separation of all-cause mortality on long-term follow-up, log-rank P < 0.001. Each one-category improvement in risk status was associated with a significant reduction in the hazard of all-cause mortality (HR: 0.40; 95% CI: 0.38-0.43), heart failure hospitalization (HR: 0.55; 95% CI: 0.53-0.58), acute atrial fibrillation events (HR: 0.60; 95% CI: 0.56-0.63), and acute renal events (HR: 0.58; 95% CI: 0.55-0.60; all P < 0.001). Discrimination exceeded modified comparator HFpEF scores at 1 year (area under the curve: 0.73 vs 0.63-0.54). CONCLUSIONS: STRATIFY-HFpEF is a pragmatic risk score providing outcome-focused prognostic stratification in HFpEF, with potential for longitudinal risk reclassification and HFpEF clinical trial design."
+ },
+ {
+  "key": "a17",
+  "journal": "JACC Adv",
+  "doi": "10.1016/j.jacadv.2026.103594",
+  "seccion": "Insuficiencia cardiaca",
+  "ptype": "Estudio de cohorte",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Temporal Trends and Health System Variation in Steroidal Mineralocorticoid Receptor Antagonist Use for Heart Failure",
+  "abstract": "BACKGROUND: Steroidal mineralocorticoid receptor antagonists (sMRAs) reduce morbidity and mortality in heart failure (HF) with reduced ejection fraction (EF), and the nonsteroidal MRA finerenone has extended this benefit to patients with an EF ≥40%, yet sMRA use remains limited by hyperkalemia concerns. OBJECTIVES: The authors characterized temporal trends and health system variation in sMRA eligibility and use across the EF spectrum. METHODS: We identified adults with HF and known EF within a large integrated health care delivery system between 2014 and 2024. Patients in annual cohorts were classified as receiving an sMRA, eligible but untreated, or ineligible (severe hyperkalemia, severe kidney dysfunction, or kidney replacement therapy). We examined variation across medical centers in 2024 and used machine learning to identify predictors of sMRA use among eligible patients. RESULTS: Among 82,322 adults, sMRA use increased from 23% to 39% between 2014 and 2024, with the largest gains in HF with reduced EF (37% to 59%) and HF with mildly reduced EF (26% to 46%) and smaller gains in HF with preserved EF (16% to 29%). In 2024, sMRA use among eligible patients varied substantially across medical centers. In a predictive model (area under the curve: 0.83), the strongest correlates were use of other HF guideline-directed medical therapy, estimated glomerular filtration rate, and natriuretic peptide level, with medical center and cardiologist characteristics also contributing. CONCLUSIONS: Use of sMRAs increased across the EF spectrum, but a treatment gap persisted, including in HF with mildly reduced EF and HF with preserved EF. Variation across medical centers and the association of sMRA use with broader prescribing and care-delivery factors suggest potentially modifiable practice variation."
+ },
+ {
+  "key": "a18",
+  "journal": "Circ Heart Fail",
+  "doi": "10.1161/CIRCHEARTFAILURE.126.014206",
+  "seccion": "Insuficiencia cardiaca",
+  "ptype": "Registro",
+  "acr": "",
+  "prio": "Complementario",
+  "title": "Prognostic Impact of Left Ventricular Assist Device-Related Complications Under the New Heart Transplant Allocation System",
+  "abstract": "BACKGROUND: In 2018, the United Network for Organ Sharing revised the donor heart allocation policy, replacing the single urgency status for left ventricular assist device-related complications with distinct categories. We evaluated transplant access and outcomes across policy-defined HeartMate 3 complication categories. METHODS: The United Network for Organ Sharing Standard Transplant Analysis and Research files were queried to identify adults with a HeartMate 3 left ventricular assist device and a first qualifying complication (device infection, device malfunction, aortic insufficiency, ventricular arrhythmia, bleeding, hemolysis/pump thrombosis, or right heart failure) while actively listed from 2018 through 2023. Heart transplantation and pretransplant death or delisting for worsening clinical status were evaluated as competing outcomes. The composite adverse outcome additionally included posttransplant death. RESULTS: Among 759 patients across 7 complication categories, 558 (73.5%) underwent transplantation and 48 (6.3%) died or were delisted for worsening clinical status. At 1 year, transplantation incidence was 72.8% (95% CI, 69.2%-76.1%), pretransplant death-or-delisting incidence was 3.8% (95% CI, 2.5%-5.4%), and the composite adverse outcome rate was 11.9% (95% CI, 9.6%-14.7%). Right heart failure had the highest 1-year composite adverse outcome rate (33.9% [95% CI, 20.3%-52.9%]) and greater adjusted risk than nonright heart failure complications (hazard ratio, 2.37 [95% CI, 1.16-4.85]; P=0.018), although this finding was based on a small subgroup. CONCLUSIONS: Most patients with qualifying HeartMate 3 complications had high observed transplant access and low pretransplant failure. Right heart failure had the highest observed composite adverse outcome rate despite transplant access similar to that of other complications, a finding that warrants confirmation in larger studies."
+ }
+]

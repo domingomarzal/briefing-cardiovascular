@@ -1,0 +1,388 @@
+AUDITORÍA DE COBERTURA · N27 · ventana 2026-12-07 a 2026-12-13
+(DOI ya recogidos en el número: 339)
+
+Revista                          editor   míos  faltan
+--------------------------------------------------------
+N Engl J Med                         21     15       6  <-- REVISAR
+Lancet                               31      4      27  <-- REVISAR
+JAMA                                 47      6      41  <-- REVISAR
+Eur Heart J                           2      2       0
+Circulation                          23     23       0
+J Am Coll Cardiol                   111     21      90  <-- REVISAR
+JAMA Cardiol                          7      6       1
+Nat Rev Cardiol                       1      1       0
+Eur J Heart Fail                      2      2       0
+JACC Heart Fail                      12      9       3
+Circ Heart Fail                       1      1       0
+EuroIntervention                      0      0       0
+JACC Cardiovasc Interv                6      6       0
+Circ Cardiovasc Interv                3      3       0
+Heart Rhythm                         13     13       0
+Europace                              1      1       0
+JACC Clin Electrophysiol              0      0       0
+JACC Cardiovasc Imaging              16     14       2
+Eur Heart J Cardiovasc Imaging        6      6       0
+Eur J Prev Cardiol                    7      7       0
+Hypertension                          9      9       0
+Heart                                 3      3       0
+Rev Esp Cardiol (Engl Ed)             0      0       0
+Atherosclerosis                       8      5       3
+J Am Heart Assoc                      9      9       0
+JACC Adv                             14     14       0
+--------------------------------------------------------
+
+TOTAL de DOI publicados por el editor y NO recogidos: 173
+Detalle guardado en n27_cobertura.json
+
+=== FALTANTES ===
+  [N Engl J Med] 10.1056/nejmoa2610130
+      Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma
+  [N Engl J Med] 10.1056/nejmoa2610754
+      Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma
+  [N Engl J Med] 10.1056/nejmoa2600885
+      Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera
+  [N Engl J Med] 10.1056/nejmoa2612594
+      Ivosidenib and Intensive Chemotherapy in
+                    <i>IDH1</i>
+               
+  [N Engl J Med] 10.1056/nejmoa2611997
+      Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer
+  [N Engl J Med] 10.1056/nejmoa2606549
+      Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease
+  [Lancet] 10.1016/s0140-6736(26)02405-0
+      Ending violence against women: focusing on early intervention and prevention with boys a
+  [Lancet] 10.1016/s0140-6736(26)02505-5
+      Health and science after the US midterm elections
+  [Lancet] 10.1016/s0140-6736(26)02120-3
+      HIV as an overlooked modifier of sickle cell disease
+  [Lancet] 10.1016/s0140-6736(26)02468-2
+      Department of Error
+  [Lancet] 10.1016/s0140-6736(26)02470-0
+      Department of Error
+  [Lancet] 10.1016/s0140-6736(26)02464-5
+      Critical interculturality: an Indigenous Yanomami woman with fever in Brazil
+  [Lancet] 10.1016/s0140-6736(26)02289-0
+      The RATE trial: anticoagulation during ECMO – Authors' reply
+  [Lancet] 10.1016/s0140-6736(26)02367-6
+      WHO Disability Health Equity Network: road to 2030 and beyond
+  [Lancet] 10.1016/s0140-6736(26)02339-1
+      HIV as an overlooked modifier of sickle cell disease – Authors' reply
+  [Lancet] 10.1016/s0140-6736(26)02371-8
+      Greece is getting its doctors back. Now what?
+  [Lancet] 10.1016/s0140-6736(26)02369-x
+      Drug-related deaths in Scotland: more urgency required
+  [Lancet] 10.1016/s0140-6736(26)02535-3
+      Iberdomide charts a novel path to approval in multiple myeloma
+  [Lancet] 10.1016/s0140-6736(26)02508-0
+      The neglect of Rocky Mountain spotted fever
+  [Lancet] 10.1016/s0140-6736(26)02465-7
+      Nathaniel Pierce
+  [Lancet] 10.1016/s0140-6736(26)02409-8
+      Reforming the global health architecture for true country ownership
+  [Lancet] 10.1016/s0140-6736(26)02462-1
+      Margaret Kruk: a health systems thinker
+  [Lancet] 10.1016/s0140-6736(26)01994-x
+      The RATE trial: anticoagulation during ECMO
+  [Lancet] 10.1016/s0140-6736(26)02507-9
+      Newly empowered US Democrats target health care
+  [Lancet] 10.1016/s0140-6736(26)02467-0
+      Department of Error
+  [Lancet] 10.1016/s0140-6736(26)02365-2
+      Etentamig versus standard available therapies in patients with relapsed or refractory mu
+  [Lancet] 10.1016/s0140-6736(26)02411-6
+      Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexametha
+  [Lancet] 10.1016/s0140-6736(26)02506-7
+      Offline: How to defeat diabetes
+  [Lancet] 10.1016/s0140-6736(26)02404-9
+      Pathway to harm: health effects of third-country removals
+  [Lancet] 10.1016/s0140-6736(26)02355-x
+      From surviving to thriving: fourth report of the Lancet Commission on Investing in Healt
+  [Lancet] 10.1016/s0140-6736(26)02469-4
+      Department of Error
+  [Lancet] 10.1016/s0140-6736(26)02463-3
+      Fascism and the political determinants of health
+  [Lancet] 10.1016/s0140-6736(26)02445-1
+      Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy
+  [JAMA] 10.1001/jama.2026.24165
+      What Is Attention-Deficit/Hyperactivity Disorder?
+  [JAMA] 10.1001/jama.2026.26172
+      Errors in Date Ranges
+  [JAMA] 10.1001/jama.2026.23996
+      Psilocybin and the Gastrointestinal Tract—Reply
+  [JAMA] 10.1001/jama.2026.20871
+      The Hospital Dietary
+  [JAMA] 10.1001/jama.2026.21381
+      Attention-Deficit/Hyperactivity Disorder
+  [JAMA] 10.1001/jama.2026.24067
+      Surveillance Mammography May Not Reduce Advanced Second Cancers in Older Women
+  [JAMA] 10.1001/jama.2025.16128
+      JAMA
+  [JAMA] 10.1001/jama.2026.23201
+      The 30-Year Legacy of Statin Therapy
+  [JAMA] 10.1001/jama.2026.24065
+      P-tau217 May Predict Future Cognitive Decline Risk
+  [JAMA] 10.1001/jama.2026.24388
+      Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke
+  [JAMA] 10.1001/jama.2026.23967
+      Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Strok
+  [JAMA] 10.1001/jama.2026.24066
+      Sodium Intake Declined in US Children and Adults
+  [JAMA] 10.1001/jama.2026.24062
+      FDA Grants Accelerated Approval to Squamous Cell Carcinoma Treatment
+  [JAMA] 10.1001/jama.2026.23665
+      Transthyretin Amyloid Cardiomyopathy in Gene Silencer Therapy
+  [JAMA] 10.1001/jama.2026.23252
+      Guidance for Author Use of AI in Medical Publication—Reply
+  [JAMA] 10.1001/jama.2026.23249
+      Guidance for Author Use of AI in Medical Publication
+  [JAMA] 10.1001/jama.2026.24063
+      Chronic Hand Eczema Affects Nearly 1 in 10 US Adults
+  [JAMA] 10.1001/jama.2026.24093
+      Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Strok
+  [JAMA] 10.1001/jama.2026.24529
+      Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infan
+  [JAMA] 10.1001/jama.2026.20328
+      Such slight ligaments
+  [JAMA] 10.1001/jama.2026.24064
+      WHO Issues First Guidelines for Type 1 Diabetes in Adults
+  [JAMA] 10.1001/jama.2026.23827
+      Gender-Affirming Hormone Therapy for Youths After US State Bans and Shield Laws
+  [JAMA] 10.1001/jama.2026.26540
+      What Is a Newborn Vitamin K Shot?
+  [JAMA] 10.1001/jama.2026.25057
+      Breast Masses in Adult Men
+  [JAMA] 10.1001/jama.2026.24804
+      Rethinking Cord Management for Nonvigorous Newborn Infants
+  [JAMA] 10.1001/jama.2026.24943
+      Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infan
+  [JAMA] 10.1001/jama.2026.23982
+      Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke
+  [JAMA] 10.1001/jama.2026.20878
+      JAMA Editors' Summary Podcast
+  [JAMA] 10.1001/jama.2026.22545
+      Research of the Year 2026
+  [JAMA] 10.1001/jama.2026.27277
+      The World Medical Association Declaration of Rotterdam
+  [JAMA] 10.1001/jama.2026.24990
+      Loberamisal and Functional Outcomes After Acute Ischemic Stroke—Reply
+  [JAMA] 10.1001/jama.2026.24987
+      Loberamisal and Functional Outcomes After Acute Ischemic Stroke
+  [JAMA] 10.1001/jama.2026.20331
+      Ties That Bind: Medicine, Poetry, and Monstrous Death
+  [JAMA] 10.1001/jama.2026.27239
+      More
+                    <i>JAMA</i>
+                    , Less Print
+  [JAMA] 10.1001/jama.2026.23246
+      Guidance for Author Use of AI in Medical Publication
+  [JAMA] 10.1001/jama.2026.28066
+      Error in Table 5
+  [JAMA] 10.1001/jama.2026.25236
+      You Are My Sunshine
+  [JAMA] 10.1001/jama.2026.25533
+      A Tobacco Regulatory Science Framework for Cannabis Research
+  [JAMA] 10.1001/jama.2026.24585
+      Beyond Reperfusion—The Next Frontiers in Targeted Hypothermia After Thrombectomy
+  [JAMA] 10.1001/jama.2026.23993
+      Psilocybin and the Gastrointestinal Tract
+  [JAMA] 10.1001/jama.2026.24103
+      Retail Prescription Drug Spending Concentration Among US Patients
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.020
+      Phase 1, Two-Part, Multiple Ascending Dose Study of HTX-001 In Adults and Participants W
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.075
+      Large Language Models to Distinguish Explained From Actionable Gaps in Guideline-Directe
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.022
+      Gene therapy clinical and natural history studies for debilitating inherited cardiomyopa
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.083
+      Lipoprotein (a) is associated with impaired natural killer (NK) cell function and impair
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.069
+      Eplontersen and Outcomes in the CARDIO-TTRansform Trial: Prespecified Time-to-First Even
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.072
+      Use of Artificial Intelligence in the Electronic Health Record to Ascertain Outcomes, Es
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.062
+      Sex-Specific Observed Event Rates in Relation to Trial-Level Estimates in Contemporary C
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.035
+      Randomized, double-Blind, placebo-Controlled, parallel-Group, multicenter study to evalu
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.073
+      Large language model–based adjudication of specific causes of death in cardiovascular cl
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.099
+      Registry-to-randomization: A Multicenter Heart Failure Registry as Epidemiological Infra
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.108
+      Expanding Evidence of Cardiovascular Outcomes Trials for Tirzepatide, Semaglutide, and D
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.059
+      Real-world comparative effectiveness of evolocumab versus ezetimibe in adults with ather
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.050
+      Efficacy and safety of survodutide for the treatment of obesity in adults without diabet
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.060
+      Flagged lipid abnormalities and impact on guideline-based lipid management: the FLAG lip
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.037
+      Design of CALIBRATE-HF: a phase 2 trial of the CaMKII inhibitor CRD-4730 in patients wit
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.021
+      Loop diuretic use and longitudinal trajectories in obstructive hypertrophic cardiomyopat
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.106
+      Real-world Initiation, Persistence, and Target Trial Emulation of GLP-1 Receptor Agonist
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.003
+      Eplontersen and Outpatient Worsening Heart Failure in Transthyretin Amyloid Cardiomyopat
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.036
+      Weight-adjusted proteomic signature of bimagrumab versus semaglutide in obesity (BELIEVE
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.052
+      Survodutide and cardiovascular outcomes in obesity: results from the SYNCHRONIZE®-CVOT t
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.120
+      High Prevalence of Coronary Inflammation Despite Low hsCRP in Clinically Stable Post-Myo
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.033
+      The BENEFIT-HF Trial: Barostim-Enabled Neurohormonal Intervention for Improving Treatmen
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.110
+      Bivalent RSV Prefusion F Protein-based Vaccine and Cardiovascular Outcomes in a General 
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.027
+      Epicardial adipose tissue in type 2 diabetes is associated with cardiac remodelling and 
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.044
+      Beyond Vasodilation in PAH: The EPIMODE Phase IIb Design to Evaluate CS1 and its Potenti
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.113
+      Effects of siRNA-Mediated Profound FXI Inhibition on ex Vivo Coagulation and Platelet Fu
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.068
+      HLA-C*05:01 is Significantly Associated with Transaminase Elevations Following Dosing wi
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.025
+      Enrichment criteria for clinical outcomes trials among patients with CKD and type 2 diab
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.078
+      Lipoprotein(a) Composition and Coronary Plaque Phenotypes: Insights from the Essence-TIM
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.089
+      Prognostic Enrichment Beyond Albuminuria for Kidney Outcome Trials
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.098
+      Cardiovascular-Kidney-Liver-Metabolic Syndrome in Heart Failure with Reduced and Preserv
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.039
+      Patient perspectives on the gene therapy clinical studies of umiposgene parvec (AB-1002)
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.091
+      Three-year follow-up of the first-in-human trial of umiposgene parvec (AB-1002) in non-i
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.094
+      Baseline Left Ventricular Ejection Fraction and Response to Cardiac Microcurrent Therapy
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.034
+      Dynamic Treatment Effect Modification of Eplontersen by Background Stabilizer Therapy an
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.079
+      Beyond Lp(a) Concentration: Multidomain Phenotyping of Recurrent Cardiovascular Risk and
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.046
+      Cardiovascular outcomes, all-cause readmission burden, and risk factors following type 1
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.084
+      Targeting NLRP3 Inflammasome Signalling in Clonal Haematopoiesis and Coronary Artery Dis
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.061
+      Acute Pericarditis in Older Adults: Presentation, Inflammatory Profile and Recurrence in
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.096
+      A Four-Category Definition of Worsening Renal Function Improves Prognostic Discriminatio
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.081
+      Risk of Stroke and TIA With Pulsed Field Compared With Radiofrequency Ablation for Atria
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.101
+      Carotid Baroreceptor Activation Therapy vs. Usual Care in Patients with Resistant Hypert
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.066
+      Artificial Intelligence Enabled Multidomain Echocardiography For Monitoring Disease Prog
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.015
+      Safety and Dose Exploration of Autologous Mitochondrial Transplantation for No-option Cr
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.042
+      THRV-1268, an Oral Selective SGK1 Inhibitor, Advances to Phase 2a ASPIRE-HF: Human Genet
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.007
+      Explainable deep learning for pediatric 12-lead electrocardiograms: attributions align w
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.011
+      Efficacy and safety of enlicitide, an oral PCSK9 inhibitor, across BMI groups and in par
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.093
+      EQ-5D-3L functional dimensions define patient-reported phenotypes for risk stratificatio
+  [J Am Coll Cardiol] 10.1016/s0735-1097(26)10494-x
+      Full Issue PDF
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.067
+      From Amyloid Deposition to Myocardial Response: Understanding the Biology of Cardiac Amy
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.019
+      Optimising First-in-Human Clinical Trial Designs to Inform the Development of Gene Thera
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.004
+      Medication Burden and Clinical Outcomes in ATTR-CM: A Secondary Analysis of CARDIO-TTRan
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.056
+      When Can Patients Safely Resume Fasting After PCI? Evidence From a Multicenter Prospecti
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.111
+      Participant Demographic Representation and Its Association with Primary Outcome Results 
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.070
+      Using a Large Language Model for Case Discovery in Transthyretin Cardiac Amyloidosis
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.024
+      Kidney Disease-Related Health Status Impairment Across the Spectrum of Cardio-Kidney-Met
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.087
+      Aficamten Improves Myocardial Energetics, Perfusion and Oxygenation in Symptomatic Obstr
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.040
+      Discrepancies between assumed and observed event rates and effect sizes in heart failure
+  [J Am Coll Cardiol] 10.1016/s0735-1097(26)10493-8
+      Title Page
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.041
+      Targeting the Endotrophin Adipokine Axis in Obesity-Associated HFpEF: The PRV-101 Clinic
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.049
+      Survodutide in adults with obesity and metabolic dysfunction--associated steatotic liver
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.013
+      Charting the path to Phase 3 for the oral NLRP3 inhibitor ruvonoflast: anti-inflammatory
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.12.001
+      One-Time Gene Editing With Nexiguran Ziclumeran for ATTR Amyloidosis With Cardiomyopathy
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.032
+      Mode of Death in Heart Failure with Reduced Ejection Fraction: A Review of Landmark Tria
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.017
+      Harmonisation of native cardiac T1 mapping across MRI scanners: a reference-based approa
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.051
+      Survodutide, a glucagon receptor/GLP-1 receptor dual agonist, for weight reduction in ad
+  [J Am Coll Cardiol] 10.1016/s0735-1097(26)10308-8
+      Contents
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.058
+      Accuracy of effect size estimates and sex specific treatment effect in contemporary card
+  [J Am Coll Cardiol] 10.1016/s0735-1097(26)10525-7
+      Full Issue PDF
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.063
+      Adrenal hormone imbalance and cardiovascular risk: a real-world analysis of serum cortis
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.095
+      A Non-Invasive Hemodynamic-Guided Strategy to Prevent Heart Failure Decompensation: 12-M
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.012
+      GFORCE-2: A phase 2b randomized study of the oral NEK7 degrader MRT-8102 in patients wit
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.097
+      Quantile Time Ratios to Assess Clinical Benefits of Heart Failure Therapies Measured by 
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.115
+      Effect of Apple Watch vs Control Device on Patient-Quality of Life: Results from the Hea
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.054
+      Long-term efficacy and safety of olezarsen in patients with severe hypertriglyceridemia
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.065
+      Nexiguran Ziclumeran in ATTR Amyloidosis with Cardiomyopathy: Safety and Efficacy Update
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.028
+      Cardiovascular outcomes with tirzepatide in type 2 diabetes: a systematic review and met
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.006
+      Initial Insights into Performance of a Novel CCTA-derived AI-Enabled Advanced CAD Stagin
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.047
+      Ethnic disparities in acute myocardial infarction in the USA: a systematic review of ris
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.031
+      From clinic to bench a prespecified decision framework for preclinical heart failure dru
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.002
+      Effect of Eplontersen on Disease Progression in Transthyretin Amyloid Cardiomyopathy: In
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.085
+      Heterogeneity of lipoprotein(a) distributions across cardiovascular phenotypes: A multi-
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.104
+      Intensive Blood Pressure Lowering in Patients with Diabetes: An Individual Participant D
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.077
+      Efficacy and Safety of Enlicitide, an Oral PCSK9 Inhibitor, in Statin-Intolerant Partici
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.030
+      Atherosclerotic Cardiovascular and Polyvascular Disease, Outcomes, and Finerenone in HFm
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.038
+      The patient voice in cardiovascular gene therapy trials: insights from exit surveys in t
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.074
+      AI-enabled ECG for Hypertension and Hypertensive Heart Disease: Development, External Va
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.103
+      Transform-HTN Open Label Extension and Embedded Randomized Treatment Withdrawal Trial: L
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.102
+      Sustained Remission of Primary Aldosteronism Two Years after an Extended Course of Aldos
+  [J Am Coll Cardiol] 10.1016/j.jacc.2026.11.057
+      "I would like to do it if it could help somebody else": What women weigh before joining 
+  [JAMA Cardiol] 10.1001/jamacardio.2025.3573
+      JAMA Cardiology
+  [JACC Heart Fail] 10.1016/j.jchf.2026.103638
+      Rethinking Worsening Renal Function in Heart Failure: From Binary Definitions to Graded 
+  [JACC Heart Fail] 10.1016/s2213-1779(26)00626-8
+      Editorial Board
+  [JACC Heart Fail] 10.1016/s2213-1779(26)00625-6
+      Full issue PDF
+  [JACC Cardiovasc Imaging] 10.1016/s1936-878x(26)00592-9
+      Editorial Board
+  [JACC Cardiovasc Imaging] 10.1016/s1936-878x(26)00619-4
+      Full issue PDF
+  [Atherosclerosis] 10.1016/j.atherosclerosis.2026.121991
+      Polyvascular disease: Current evidence and practical considerations to optimize LDL-C ma
+  [Atherosclerosis] 10.1016/j.atherosclerosis.2026.121984
+      Editorial Board
+  [Atherosclerosis] 10.1016/j.atherosclerosis.2026.121988
+      Implementation and clinical effectiveness of statin therapy in older adults with acute c
+COB_DONE
