@@ -1,0 +1,13 @@
+{
+ "numero": "n27",
+ "fecha": "2026-12-14T09:35:50",
+ "metodo": "revisar_enlaces_chrome.py: Chrome real del usuario por AppleScript, de 4 en 4",
+ "total": 41,
+ "rotos_a_sciencedirect": [
+  "a16",
+  "a17",
+  "a25",
+  "a28"
+ ],
+ "pendientes_usuario": []
+}

@@ -1,0 +1,334 @@
+{
+ "numero": "n27",
+ "fecha": "2026-12-14T09:39:13",
+ "resultados": [
+  {
+   "clave": "a1",
+   "revista": "Circulation",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001498",
+   "titulo": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines | Circulation",
+   "final": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001498",
+   "estado": "ok"
+  },
+  {
+   "clave": "a2",
+   "revista": "Circulation",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.126.083262",
+   "titulo": "A New Era of Integrated Cardiovascular Disease Primary Prevention Across the Life Course | Circulation",
+   "final": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.126.083262",
+   "estado": "ok"
+  },
+  {
+   "clave": "a3",
+   "revista": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag916",
+   "titulo": "Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report | European Heart Journal | Oxford Academic",
+   "final": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag916/9204521",
+   "estado": "ok"
+  },
+  {
+   "clave": "a4",
+   "revista": "Eur J Prev Cardiol",
+   "url": "https://doi.org/10.1093/eurjpc/zwag625",
+   "titulo": "Systolic blood pressure and risk of cardiovascular events, functional decline, and death in older adults: the role of geriatric vulnerability | European Journal of Preventive Cardiology | Oxford Academic",
+   "final": "https://academic.oup.com/eurjpc/advance-article-abstract/doi/10.1093/eurjpc/zwag625/9230076?redirectedFrom=fulltext",
+   "estado": "ok"
+  },
+  {
+   "clave": "a5",
+   "revista": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag957",
+   "titulo": "Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death | European Heart Journal | Oxford Academic",
+   "final": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag957/9204523",
+   "estado": "ok"
+  },
+  {
+   "clave": "a6",
+   "revista": "Eur J Heart Fail",
+   "url": "https://doi.org/10.1093/ejhf/xuag353",
+   "titulo": "Cardiovascular–kidney–liver–metabolic overlap and finerenone in heart failure with preserved ejection fraction | European Journal of Heart Failure | Oxford Academic",
+   "final": "https://academic.oup.com/eurjhf/advance-article/doi/10.1093/ejhf/xuag353/9201356",
+   "estado": "ok"
+  },
+  {
+   "clave": "a7",
+   "revista": "Atherosclerosis",
+   "url": "https://www.atherosclerosis-journal.com/article/S0021-9150(26)01353-5/fulltext",
+   "titulo": "Interleukin-6 and cardiovascular prognosis in individuals without manifest atherosclerosis - Atherosclerosis",
+   "final": "https://www.atherosclerosis-journal.com/article/S0021-9150(26)01353-5/abstract",
+   "estado": "ok"
+  },
+  {
+   "clave": "a8",
+   "revista": "JAMA",
+   "url": "https://doi.org/10.1001/jama.2026.22665",
+   "titulo": "Validate User",
+   "final": "https://jamanetwork.com/crawlprevention/governor?content=%2fjournals%2fjama%2ffullarticle%2f2857753",
+   "estado": "ok"
+  },
+  {
+   "clave": "a9",
+   "revista": "Eur J Prev Cardiol",
+   "url": "https://doi.org/10.1093/eurjpc/zwag611",
+   "titulo": "Lipoprotein(a), achieved LDL-cholesterol, and long-term cardiovascular risk in familial hypercholesterolemia | European Journal of Preventive Cardiology | Oxford Academic",
+   "final": "https://academic.oup.com/eurjpc/advance-article/doi/10.1093/eurjpc/zwag611/9201530",
+   "estado": "ok"
+  },
+  {
+   "clave": "a10",
+   "revista": "J Am Heart Assoc",
+   "url": "https://www.ahajournals.org/doi/10.1161/JAHA.126.050719",
+   "titulo": "Lipid Polygenic Risk Score Performance Across Populations: From Demographics to Clinical Implications | Journal of the American Heart Association",
+   "final": "https://www.ahajournals.org/doi/10.1161/JAHA.126.050719",
+   "estado": "ok"
+  },
+  {
+   "clave": "a11",
+   "revista": "J Am Heart Assoc",
+   "url": "https://www.ahajournals.org/doi/10.1161/JAHA.126.049420",
+   "titulo": "Estimation of Longitudinal Lipid Levels Among Cohorts of Patients With Type 2 Diabetes in the ACCORD Study | Journal of the American Heart Association",
+   "final": "https://www.ahajournals.org/doi/10.1161/JAHA.126.049420",
+   "estado": "ok"
+  },
+  {
+   "clave": "a12",
+   "revista": "Eur J Prev Cardiol",
+   "url": "https://doi.org/10.1093/eurjpc/zwag622",
+   "titulo": "Sustainability of international screening programs for familial hypercholesterolaemia: A scoping review | European Journal of Preventive Cardiology | Oxford Academic",
+   "final": "https://academic.oup.com/eurjpc/advance-article/doi/10.1093/eurjpc/zwag622/9230074",
+   "estado": "ok"
+  },
+  {
+   "clave": "a13",
+   "revista": "N Engl J Med",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMra2516382",
+   "titulo": "Coronary-Artery Bypass Grafting | New England Journal of Medicine",
+   "final": "https://www.nejm.org/doi/full/10.1056/NEJMra2516382",
+   "estado": "ok"
+  },
+  {
+   "clave": "a14",
+   "revista": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag914",
+   "titulo": "Spontaneous coronary artery dissection: a novel risk score | European Heart Journal | Oxford Academic",
+   "final": "https://academic.oup.com/eurheartj/advance-article-abstract/doi/10.1093/eurheartj/ehag914/9216120?redirectedFrom=fulltext",
+   "estado": "ok"
+  },
+  {
+   "clave": "a15",
+   "revista": "JACC Adv",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103584",
+   "titulo": "Clinical Features and Pathophysiological Correlates of Isolated High Microvascular Resistance in ANOCA: The J-CMD Registry | JACC: Advances",
+   "final": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103584",
+   "estado": "ok"
+  },
+  {
+   "clave": "a16",
+   "revista": "JACC Adv",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2772963X26010318",
+   "titulo": "Just a moment...",
+   "final": "https://www.sciencedirect.com/science/article/pii/S2772963X26010318",
+   "estado": "dudoso"
+  },
+  {
+   "clave": "a17",
+   "revista": "JACC Adv",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2772963X26010161",
+   "titulo": "Just a moment...",
+   "final": "https://www.sciencedirect.com/science/article/pii/S2772963X26010161",
+   "estado": "dudoso"
+  },
+  {
+   "clave": "a18",
+   "revista": "Circ Heart Fail",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCHEARTFAILURE.126.014206",
+   "titulo": "Prognostic Impact of Left Ventricular Assist Device–Related Complications Under the New Heart Transplant Allocation System | Circulation: Heart Failure",
+   "final": "https://www.ahajournals.org/doi/10.1161/CIRCHEARTFAILURE.126.014206",
+   "estado": "ok"
+  },
+  {
+   "clave": "a19",
+   "revista": "Eur J Heart Fail",
+   "url": "https://doi.org/10.1093/ejhf/xuag363",
+   "titulo": "Circulating Tumor Markers in Non-Cancer Patients with Heart Failure and Reduced Ejection Fraction: Association with Cardiac Biomarkers and Mortality | European Journal of Heart Failure | Oxford Academic",
+   "final": "https://academic.oup.com/eurjhf/advance-article-abstract/doi/10.1093/ejhf/xuag363/9223778?redirectedFrom=fulltext",
+   "estado": "ok"
+  },
+  {
+   "clave": "a20",
+   "revista": "J Am Heart Assoc",
+   "url": "https://www.ahajournals.org/doi/10.1161/JAHA.126.051597",
+   "titulo": "Cardiothoracic Surgery STAT Response Team: A Novel Paradigm in Resuscitative Care | Journal of the American Heart Association",
+   "final": "https://www.ahajournals.org/doi/10.1161/JAHA.126.051597",
+   "estado": "ok"
+  },
+  {
+   "clave": "a21",
+   "revista": "Circulation",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001487",
+   "titulo": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management: A Scientific Statement From the American Heart Association | Circulation",
+   "final": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001487",
+   "estado": "ok"
+  },
+  {
+   "clave": "a22",
+   "revista": "JACC Clin Electrophysiol",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacep.2026.10.032",
+   "titulo": "Ventricular Arrhythmia Recurrence After Severe Arrhythmic Presentation in Acute Myocarditis: Implications for Defibrillator Strategy | JACC: Clinical Electrophysiology",
+   "final": "https://www.jacc.org/doi/10.1016/j.jacep.2026.10.032",
+   "estado": "ok"
+  },
+  {
+   "clave": "a23",
+   "revista": "Heart Rhythm",
+   "url": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03083-3/fulltext",
+   "titulo": "Myocarditis as a cause of sudden cardiac death in the young: temporal trends and characteristics in a nationwide cohort - Heart Rhythm",
+   "final": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03083-3/abstract",
+   "estado": "ok"
+  },
+  {
+   "clave": "a24",
+   "revista": "Eur J Heart Fail",
+   "url": "https://doi.org/10.1093/ejhf/xuag358",
+   "titulo": "Liver stiffness reflects multisystem disease burden in adult congenital heart disease | European Journal of Heart Failure | Oxford Academic",
+   "final": "https://academic.oup.com/eurjhf/advance-article-abstract/doi/10.1093/ejhf/xuag358/9204698?redirectedFrom=fulltext",
+   "estado": "ok"
+  },
+  {
+   "clave": "a25",
+   "revista": "JACC Cardiovasc Imaging",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1936878X26006364",
+   "titulo": "ScienceDirect",
+   "final": "https://www.sciencedirect.com/science/article/pii/S1936878X26006364?__cf_chl_rt_tk=CnMic_Bunu2nRAIjcze2fiSubGjac0SapZeVg6rR1SIkZfk1_GchOf0qxMrU_R4oqXD6gpE9ovZM2PUEdFPE7LxZr6KKB-rQ3hbteFRwYFsfpZb7j8KPKWh6Ob-zAJechR7KGTVXO1Yzhhw1UeSxbjn-CU69YdE",
+   "estado": "ok"
+  },
+  {
+   "clave": "a26",
+   "revista": "Circ Cardiovasc Interv",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.125.016297",
+   "titulo": "Risk Factors for Infective Endocarditis Following Transcatheter Pulmonary Valve Implantation: Insights From the ENDOCPULM International Registry | Circulation: Cardiovascular Interventions",
+   "final": "https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.125.016297",
+   "estado": "ok"
+  },
+  {
+   "clave": "a27",
+   "revista": "J Am Coll Cardiol",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.09.1867",
+   "titulo": "Age- and Sex-Adjusted Reference Values of Myocardial Flow Reserve From a Large Multicenter Referral Cohort for Personalized Cardiovascular Risk Assessment | JACC",
+   "final": "https://www.jacc.org/doi/10.1016/j.jacc.2026.09.1867",
+   "estado": "ok"
+  },
+  {
+   "clave": "a28",
+   "revista": "JACC Cardiovasc Imaging",
+   "url": "https://www.sciencedirect.com/science/article/pii/S1936878X26006340",
+   "titulo": "Just a moment...",
+   "final": "https://www.sciencedirect.com/science/article/pii/S1936878X26006340",
+   "estado": "dudoso"
+  },
+  {
+   "clave": "a29",
+   "revista": "Eur Heart J Cardiovasc Ima",
+   "url": "https://doi.org/10.1093/ehjci/jeag308",
+   "titulo": "Computed tomography attenuation scan-derived body composition is associated with cardiorespiratory fitness in multicentre external validation | European Heart Journal - Cardiovascular Imaging | Oxford Academic",
+   "final": "https://academic.oup.com/ehjcimaging/advance-article/doi/10.1093/ehjci/jeag308/9122820",
+   "estado": "ok"
+  },
+  {
+   "clave": "a30",
+   "revista": "Eur Heart J Cardiovasc Ima",
+   "url": "https://doi.org/10.1093/ehjci/jeag353",
+   "titulo": "Resting Lung Ultrasound B-Lines and Mortality in Patients with Chronic Coronary Syndromes | European Heart Journal - Cardiovascular Imaging | Oxford Academic",
+   "final": "https://academic.oup.com/ehjcimaging/advance-article-abstract/doi/10.1093/ehjci/jeag353/9204627?redirectedFrom=fulltext",
+   "estado": "ok"
+  },
+  {
+   "clave": "a31",
+   "revista": "Eur Heart J Cardiovasc Ima",
+   "url": "https://doi.org/10.1093/ehjci/jeag334",
+   "titulo": "N-terminal pro-B-type natriuretic peptide association, reproducibility, and measurability of HFA-PEFF major and minor echocardiographic criteria: insights from the PORTHOS study | European Heart Journal - Cardiovascular Imaging | Oxford Academic",
+   "final": "https://academic.oup.com/ehjcimaging/advance-article-abstract/doi/10.1093/ehjci/jeag334/9201158?redirectedFrom=fulltext",
+   "estado": "ok"
+  },
+  {
+   "clave": "a32",
+   "revista": "EuroIntervention",
+   "url": "https://eurointervention.pcronline.com/doi/10.4244/EIJ-D-26-00593",
+   "titulo": "Percutaneous treatment of ostial circumflex lesions: the 20th consensus document from the European Bifurcation Club | EuroIntervention",
+   "final": "https://eurointervention.pcronline.com/article/percutaneous-treatment-of-ostial-circumflex-lesions-the-20th-consensus-document-from-the-european-bifurcation-club",
+   "estado": "ok"
+  },
+  {
+   "clave": "a33",
+   "revista": "Circulation",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.126.083155",
+   "titulo": "Long-Term Quality of Life in Patients With Postthrombotic Syndrome Following Endovascular Iliac Vein Stent Placement: A Multicenter Randomized Trial | Circulation",
+   "final": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.126.083155",
+   "estado": "ok"
+  },
+  {
+   "clave": "a34",
+   "revista": "J Am Heart Assoc",
+   "url": "https://www.ahajournals.org/doi/10.1161/JAHA.126.050720",
+   "titulo": "Transportability Analysis of the INFINITY‐SWEDEHEART Trial and US National Cardiovascular Data Registry | Journal of the American Heart Association",
+   "final": "https://www.ahajournals.org/doi/10.1161/JAHA.126.050720",
+   "estado": "ok"
+  },
+  {
+   "clave": "a35",
+   "revista": "EuroIntervention",
+   "url": "https://eurointervention.pcronline.com/doi/10.4244/EIJ-D-26-00915",
+   "titulo": "Crystalline versus amorphous paclitaxel-coated balloons for de novo coronary artery disease: a network meta-analysis of randomised trials | EuroIntervention",
+   "final": "https://eurointervention.pcronline.com/article/crystalline-versus-amorphous-paclitaxel-coated-balloons-for-de-novo-coronary-artery-disease-a-network-meta-analysis-of-randomised-trials",
+   "estado": "ok"
+  },
+  {
+   "clave": "a36",
+   "revista": "EuroIntervention",
+   "url": "https://eurointervention.pcronline.com/doi/10.4244/EIJ-D-26-00249",
+   "titulo": "Clinical evaluation of a combined optical coherence tomography and near-infrared autofluorescence imaging catheter | EuroIntervention",
+   "final": "https://eurointervention.pcronline.com/article/clinical-evaluation-of-a-combined-optical-coherence-tomography-and-near-infrared-autofluorescence-imaging-catheter",
+   "estado": "ok"
+  },
+  {
+   "clave": "a37",
+   "revista": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag763",
+   "titulo": "Validate User",
+   "final": "https://academic.oup.com/crawlprevention/governor?content=%2feurheartj%2fadvance-article-abstract%2fdoi%2f10.1093%2feurheartj%2fehag763%2f9216085%3fredirectedFrom%3dfulltext",
+   "estado": "ok"
+  },
+  {
+   "clave": "a38",
+   "revista": "Heart Rhythm",
+   "url": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03082-1/fulltext",
+   "titulo": "Validation of a Prespecified Algorithm for the Management of Conduction Disturbances After Transcatheter Aortic Valve Replacement: 1-Year Outcomes of the PROMOTE Study - Heart Rhythm",
+   "final": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03082-1/abstract",
+   "estado": "ok"
+  },
+  {
+   "clave": "a39",
+   "revista": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag925",
+   "titulo": "Left atrial appendage closure and oral anticoagulation in atrial fibrillation | European Heart Journal | Oxford Academic",
+   "final": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag925/9216170",
+   "estado": "ok"
+  },
+  {
+   "clave": "a40",
+   "revista": "Heart Rhythm",
+   "url": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03027-4/fulltext",
+   "titulo": "One-year Outcomes of Dapagliflozin on Recurrence After Catheter Ablation for Atrial Fibrillation: Extended Follow-Up of the DARE-AF Trial - Heart Rhythm",
+   "final": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03027-4/abstract",
+   "estado": "ok"
+  },
+  {
+   "clave": "a41",
+   "revista": "JACC Clin Electrophysiol",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacep.2026.11.007",
+   "titulo": "Long-Term Outcomes of Left Bundle Branch Pacing in Bradycardia: A Propensity-Weighted Emulated Clinical Trial | JACC: Clinical Electrophysiology",
+   "final": "https://www.jacc.org/doi/10.1016/j.jacep.2026.11.007",
+   "estado": "ok"
+  }
+ ]
+}
