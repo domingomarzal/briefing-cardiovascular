@@ -98,6 +98,7 @@ body{margin:0;background:#eceff4;color:#16202e;font-family:"Segoe UI",-apple-sys
 .mast-title{margin:0;font-size:36px;font-weight:800;letter-spacing:-.02em;line-height:1;}
 .mast-title .ac{color:var(--titleac);} .mast-title .iabig{font-size:inherit;}
 .mast-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:20px;}
+.mast-bottom{flex-wrap:wrap;row-gap:12px;} /* 14-dic-2026: en iPhone estrecho «Nº» se salía de la pantalla */
 .lang{display:inline-flex;border:1px solid rgba(255,255,255,.32);border-radius:20px;overflow:hidden;}
 .lang button{font-family:inherit;border:none;background:transparent;color:#cdd8e0;font-size:11px;font-weight:700;letter-spacing:.05em;padding:5px 13px;cursor:pointer;}
 .lang button.on{background:var(--titleac);color:#fff;}
@@ -158,7 +159,18 @@ main{padding:24px 40px 0;}
 .sec-head .chev{flex:0 0 auto;margin-left:auto;font-size:30px;line-height:1;position:relative;top:-2px;transition:transform .18s ease;}
 /* 📱 30-nov-2026: SIN JavaScript (visor del iPhone al abrir desde WhatsApp/Archivos) las secciones van
    ABIERTAS: el visor no aplica :target y no se podían desplegar. El plegado solo se activa con html.js. */
-.sec .chev{transform:rotate(90deg);} html.js .sec .chev{transform:none;}
+/* 📱 14-dic-2026: el visor de WhatsApp del iPhone abrió el N27 SIN ejecutar el JavaScript: todas las secciones
+   abiertas y sin poder plegarlas ni navegar. Ahora, sin JS, las secciones van plegadas y se abren con una casilla
+   (la misma técnica de los pop-ups, que en ese visor sí funcionan). Con JS manda el código de siempre (.open):
+   los clics llevan preventDefault, así que la casilla no cambia. */
+.sec{position:relative;} .sectg{position:absolute;top:0;left:0;width:1px;height:1px;margin:0;opacity:0;pointer-events:none;}
+.sec-body{display:none;} .sectg:checked ~ .sec-body{display:block;}
+.sec .chev{transform:none;} .sectg:checked ~ .sec-head-row .chev{transform:rotate(90deg);}
+label.sec-head,label.chevlink,label.ix{cursor:pointer;-webkit-tap-highlight-color:rgba(15,154,160,.15);}
+/* Palabras larguísimas sin espacios (p. ej. «ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA» en el N27) ensanchaban
+   la página más que la pantalla del iPhone: se permite partirlas donde haga falta. */
+.wrap,.cmodal{overflow-wrap:anywhere;word-break:break-word;}
+.mast,.lang,button,.filtros,.sec-num,.nn{overflow-wrap:normal;word-break:normal;}
 html.js .sec-body{display:none;} html.js .sec.open .sec-body{display:block;} html.js .sec.open .chev{transform:rotate(90deg);}
 #nolink{position:fixed;inset:0;z-index:900;background:rgba(10,30,50,.45);display:flex;align-items:flex-end;justify-content:center;padding:16px;}
 #nolink .nl-box{background:#fff;border-radius:14px;max-width:460px;width:100%;padding:18px 18px 14px;font-family:Arial,Helvetica,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3);}
@@ -375,7 +387,7 @@ def build(variant):
     # index
     idx = ""
     for s,arts in sections:
-        idx += '<li><a class="ix" href="#s%d"><span><span class="nn c%d">%02d</span>%s</span></a></li>\n' % (s,s,s,T(SECES[s],SECEN[s]))
+        idx += '<li><label class="ix" for="tg-s%d" data-href="#s%d"><span><span class="nn c%d">%02d</span>%s</span></label></li>\n' % (s,s,s,s,T(SECES[s],SECEN[s]))
     # top3
     t3 = ""
     for i,k in enumerate(TOP3,1):
@@ -391,8 +403,8 @@ def build(variant):
         else:
             ordered=sorted(arts, key=lambda a:(a["key"] not in PIN_FIRST, PRIO_RANK[IMP[a["prio"]]], _grp(a), -a["total"]))
             ah="\n".join(article(a) for a in ordered)
-        secs += ('<section class="sec" id="s%d"><div class="sec-head-row"><a class="sec-head" href="#s%d"><span class="sec-num c%d">%02d</span><h2>%s</h2></a>' + AB_SEC[s] + '<a class="chevlink" href="#s%d" aria-label="Desplegar"><span class="chev t%d">▸</span></a></div>'
-                 '<div class="sec-body">%s<div class="sec-foot"><a href="#indice" class="toindex" aria-label="Secciones">↩︎</a></div></div></section>\n') % (s,s,s,s,T(SECES[s],SECEN[s]),s,s,ah)
+        secs += ('<section class="sec" id="s%d"><input type="checkbox" class="sectg" id="tg-s%d" tabindex="-1" aria-hidden="true"><div class="sec-head-row"><label class="sec-head" for="tg-s%d" data-href="#s%d"><span class="sec-num c%d">%02d</span><h2>%s</h2></label>' + AB_SEC[s] + '<label class="chevlink" for="tg-s%d" data-href="#s%d" aria-label="Desplegar"><span class="chev t%d">▸</span></label></div>'
+                 '<div class="sec-body">%s<div class="sec-foot"><a href="#indice" class="toindex" aria-label="Secciones">↩︎</a></div></div></section>\n') % (s,s,s,s,s,s,T(SECES[s],SECEN[s]),s,s,s,ah)
     modals="\n".join(modal(a) for _,arts in sections for a in arts)
     # Figura del Destacado ampliable como pop-up (mismo checkbox-hack sin JS que las fichas;
     # funciona en Quick Look del iPhone). El cambio de idioma actúa sobre TODOS los [data-es],
@@ -550,7 +562,7 @@ SCRIPT = """<script>
  function collapse(){abre(null);}
  (function(){var m=(location.hash||'').match(/^#s(\d+)$/); if(m){var s=document.getElementById('s'+m[1]); if(s){abre(s);setTimeout(function(){ve(s);},60);}}})();
  btns.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');setActive(f);if(f==='all'){clearFilter();collapse();return;}body.classList.add('filtering');document.querySelectorAll('article[data-impact]').forEach(function(a){a.style.display=(a.getAttribute('data-impact')===f)?'':'none';});document.querySelectorAll('section.sec').forEach(function(s){var any=false;s.querySelectorAll('article[data-impact]').forEach(function(a){if(a.style.display!=='none')any=true;});s.style.display=any?'':'none';});});});
- function destino(a){var h=a.getAttribute('href')||''; return h.charAt(0)==='#'&&h.length>1?document.getElementById(h.slice(1)):null;}
+ function destino(a){var h=a.getAttribute('data-href')||a.getAttribute('href')||''; return h.charAt(0)==='#'&&h.length>1?document.getElementById(h.slice(1)):null;}
  document.querySelectorAll('.indice .ix').forEach(function(a){a.addEventListener('click',function(e){var s=destino(a); if(!s)return; e.preventDefault();clearFilter();setActive('all');abre(s);ve(s);});});
  document.querySelectorAll('.sec-head, .chevlink').forEach(function(a){a.addEventListener('click',function(e){var s=destino(a); if(!s)return; e.preventDefault();
    if(s.classList.contains('open')&&!body.classList.contains('filtering')){clearFilter();setActive('all');abre(null);ve(document.getElementById('indice'));return;}

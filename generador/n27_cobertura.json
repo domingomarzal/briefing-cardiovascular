@@ -176,13 +176,13 @@
  },
  {
   "journal": "JAMA",
-  "doi": "10.1001/jama.2026.23996",
-  "title": "Psilocybin and the Gastrointestinal Tract—Reply"
+  "doi": "10.1001/jama.2026.20871",
+  "title": "The Hospital Dietary"
  },
  {
   "journal": "JAMA",
-  "doi": "10.1001/jama.2026.20871",
-  "title": "The Hospital Dietary"
+  "doi": "10.1001/jama.2026.23996",
+  "title": "Psilocybin and the Gastrointestinal Tract—Reply"
  },
  {
   "journal": "JAMA",
@@ -246,13 +246,13 @@
  },
  {
   "journal": "JAMA",
-  "doi": "10.1001/jama.2026.24063",
-  "title": "Chronic Hand Eczema Affects Nearly 1 in 10 US Adults"
+  "doi": "10.1001/jama.2026.24093",
+  "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke"
  },
  {
   "journal": "JAMA",
-  "doi": "10.1001/jama.2026.24093",
-  "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke"
+  "doi": "10.1001/jama.2026.24063",
+  "title": "Chronic Hand Eczema Affects Nearly 1 in 10 US Adults"
  },
  {
   "journal": "JAMA",
@@ -311,13 +311,13 @@
  },
  {
   "journal": "JAMA",
-  "doi": "10.1001/jama.2026.27277",
-  "title": "The World Medical Association Declaration of Rotterdam"
+  "doi": "10.1001/jama.2026.24990",
+  "title": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke—Reply"
  },
  {
   "journal": "JAMA",
-  "doi": "10.1001/jama.2026.24990",
-  "title": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke—Reply"
+  "doi": "10.1001/jama.2026.27277",
+  "title": "The World Medical Association Declaration of Rotterdam"
  },
  {
   "journal": "JAMA",
@@ -371,6 +371,16 @@
  },
  {
   "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.11.069",
+  "title": "Eplontersen and Outcomes in the CARDIO-TTRansform Trial: Prespecified Time-to-First Event and Win Statistics Analyses"
+ },
+ {
+  "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.11.072",
+  "title": "Use of Artificial Intelligence in the Electronic Health Record to Ascertain Outcomes, Estimate Treatment Effects, and Conduct 25-year Follow-up of the COURAGE Trial"
+ },
+ {
+  "journal": "J Am Coll Cardiol",
   "doi": "10.1016/j.jacc.2026.11.020",
   "title": "Phase 1, Two-Part, Multiple Ascending Dose Study of HTX-001 In Adults and Participants With Nonobstructive Hypertrophic Cardiomyopathy: Safety, Tolerability, PK/PD and Target Engagement"
  },
@@ -391,18 +401,8 @@
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.069",
-  "title": "Eplontersen and Outcomes in the CARDIO-TTRansform Trial: Prespecified Time-to-First Event and Win Statistics Analyses"
- },
- {
-  "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.072",
-  "title": "Use of Artificial Intelligence in the Electronic Health Record to Ascertain Outcomes, Estimate Treatment Effects, and Conduct 25-year Follow-up of the COURAGE Trial"
- },
- {
-  "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.062",
-  "title": "Sex-Specific Observed Event Rates in Relation to Trial-Level Estimates in Contemporary Cardiovascular Trials: a Systematic Review"
+  "doi": "10.1016/j.jacc.2026.11.073",
+  "title": "Large language model–based adjudication of specific causes of death in cardiovascular clinical trials"
  },
  {
   "journal": "J Am Coll Cardiol",
@@ -411,8 +411,8 @@
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.073",
-  "title": "Large language model–based adjudication of specific causes of death in cardiovascular clinical trials"
+  "doi": "10.1016/j.jacc.2026.11.062",
+  "title": "Sex-Specific Observed Event Rates in Relation to Trial-Level Estimates in Contemporary Cardiovascular Trials: a Systematic Review"
  },
  {
   "journal": "J Am Coll Cardiol",
@@ -421,13 +421,13 @@
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.108",
-  "title": "Expanding Evidence of Cardiovascular Outcomes Trials for Tirzepatide, Semaglutide, and Dulaglutide to Patients Without Atherosclerotic Cardiovascular Disease"
+  "doi": "10.1016/j.jacc.2026.11.059",
+  "title": "Real-world comparative effectiveness of evolocumab versus ezetimibe in adults with atherosclerotic cardiovascular disease: a U.S. active-comparator new-user study"
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.059",
-  "title": "Real-world comparative effectiveness of evolocumab versus ezetimibe in adults with atherosclerotic cardiovascular disease: a U.S. active-comparator new-user study"
+  "doi": "10.1016/j.jacc.2026.11.108",
+  "title": "Expanding Evidence of Cardiovascular Outcomes Trials for Tirzepatide, Semaglutide, and Dulaglutide to Patients Without Atherosclerotic Cardiovascular Disease"
  },
  {
   "journal": "J Am Coll Cardiol",
@@ -586,8 +586,8 @@
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.015",
-  "title": "Safety and Dose Exploration of Autologous Mitochondrial Transplantation for No-option Critical Limb Ischaemia: A Randomized Early-Phase Trial"
+  "doi": "10.1016/j.jacc.2026.11.011",
+  "title": "Efficacy and safety of enlicitide, an oral PCSK9 inhibitor, across BMI groups and in participants using GLP-1 receptor agonists: a pooled analysis of the Phase 3 CORALreef Lipids and HeFH trials"
  },
  {
   "journal": "J Am Coll Cardiol",
@@ -601,13 +601,18 @@
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.011",
-  "title": "Efficacy and safety of enlicitide, an oral PCSK9 inhibitor, across BMI groups and in participants using GLP-1 receptor agonists: a pooled analysis of the Phase 3 CORALreef Lipids and HeFH trials"
+  "doi": "10.1016/j.jacc.2026.11.015",
+  "title": "Safety and Dose Exploration of Autologous Mitochondrial Transplantation for No-option Critical Limb Ischaemia: A Randomized Early-Phase Trial"
  },
  {
   "journal": "J Am Coll Cardiol",
   "doi": "10.1016/j.jacc.2026.11.093",
   "title": "EQ-5D-3L functional dimensions define patient-reported phenotypes for risk stratification and response to echocardiographic screening: a secondary analysis of the OPT-PACE trial"
+ },
+ {
+  "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.11.004",
+  "title": "Medication Burden and Clinical Outcomes in ATTR-CM: A Secondary Analysis of CARDIO-TTRansform"
  },
  {
   "journal": "J Am Coll Cardiol",
@@ -623,11 +628,6 @@
   "journal": "J Am Coll Cardiol",
   "doi": "10.1016/j.jacc.2026.11.019",
   "title": "Optimising First-in-Human Clinical Trial Designs to Inform the Development of Gene Therapies for Cardiomyopathies"
- },
- {
-  "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.004",
-  "title": "Medication Burden and Clinical Outcomes in ATTR-CM: A Secondary Analysis of CARDIO-TTRansform"
  },
  {
   "journal": "J Am Coll Cardiol",
@@ -661,13 +661,13 @@
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/s0735-1097(26)10493-8",
-  "title": "Title Page"
+  "doi": "10.1016/j.jacc.2026.11.041",
+  "title": "Targeting the Endotrophin Adipokine Axis in Obesity-Associated HFpEF: The PRV-101 Clinical Development Program"
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.041",
-  "title": "Targeting the Endotrophin Adipokine Axis in Obesity-Associated HFpEF: The PRV-101 Clinical Development Program"
+  "doi": "10.1016/s0735-1097(26)10493-8",
+  "title": "Title Page"
  },
  {
   "journal": "J Am Coll Cardiol",
@@ -686,11 +686,6 @@
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.032",
-  "title": "Mode of Death in Heart Failure with Reduced Ejection Fraction: A Review of Landmark Trials From the Heart Failure Collaboratory"
- },
- {
-  "journal": "J Am Coll Cardiol",
   "doi": "10.1016/j.jacc.2026.11.017",
   "title": "Harmonisation of native cardiac T1 mapping across MRI scanners: a reference-based approach for multi-centre cardiovascular trials"
  },
@@ -698,6 +693,11 @@
   "journal": "J Am Coll Cardiol",
   "doi": "10.1016/j.jacc.2026.11.051",
   "title": "Survodutide, a glucagon receptor/GLP-1 receptor dual agonist, for weight reduction in adults with obesity and type 2 diabetes (T2D): the SYNCHRONIZE®-2 randomized phase 3 clinical trial"
+ },
+ {
+  "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.11.032",
+  "title": "Mode of Death in Heart Failure with Reduced Ejection Fraction: A Review of Landmark Trials From the Heart Failure Collaboratory"
  },
  {
   "journal": "J Am Coll Cardiol",
@@ -741,16 +741,6 @@
  },
  {
   "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.054",
-  "title": "Long-term efficacy and safety of olezarsen in patients with severe hypertriglyceridemia"
- },
- {
-  "journal": "J Am Coll Cardiol",
-  "doi": "10.1016/j.jacc.2026.11.065",
-  "title": "Nexiguran Ziclumeran in ATTR Amyloidosis with Cardiomyopathy: Safety and Efficacy Update with a Propensity Score–Based Comparison to a Cohort from the National Amyloidosis Center"
- },
- {
-  "journal": "J Am Coll Cardiol",
   "doi": "10.1016/j.jacc.2026.11.028",
   "title": "Cardiovascular outcomes with tirzepatide in type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials"
  },
@@ -761,6 +751,11 @@
  },
  {
   "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.11.054",
+  "title": "Long-term efficacy and safety of olezarsen in patients with severe hypertriglyceridemia"
+ },
+ {
+  "journal": "J Am Coll Cardiol",
   "doi": "10.1016/j.jacc.2026.11.047",
   "title": "Ethnic disparities in acute myocardial infarction in the USA: a systematic review of risk factors and outcomes"
  },
@@ -768,6 +763,11 @@
   "journal": "J Am Coll Cardiol",
   "doi": "10.1016/j.jacc.2026.11.031",
   "title": "From clinic to bench a prespecified decision framework for preclinical heart failure drug development"
+ },
+ {
+  "journal": "J Am Coll Cardiol",
+  "doi": "10.1016/j.jacc.2026.11.065",
+  "title": "Nexiguran Ziclumeran in ATTR Amyloidosis with Cardiomyopathy: Safety and Efficacy Update with a Propensity Score–Based Comparison to a Cohort from the National Amyloidosis Center"
  },
  {
   "journal": "J Am Coll Cardiol",
