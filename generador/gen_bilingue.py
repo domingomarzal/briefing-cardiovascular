@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import json, io, os, html
+import json, io, os, html, re
 from urllib.parse import quote
 
 DATA = json.load(open("/tmp/n2_data.json")) if os.path.exists("/tmp/n2_data.json") else {}
@@ -1118,7 +1118,10 @@ for cfg in CONFIGS:
             cad = "/Cardio al día_"+cfg["lnum"]+".html"
             if os.path.isdir(UICAR):
                 io.open(UICAR+cad,"w",encoding="utf-8").write(h)
-                if os.path.isdir(DESK):
+                # Escritorio: SOLO el número más reciente (14/12/2026: al regenerar el N26 para
+                # un arreglo apareció en el Escritorio junto al N27 y el usuario se confundió).
+                ultimo = max(int(m.group(1)) for m in (re.match(r"n(\d+)$", d) for d in os.listdir(BASE)) if m)
+                if os.path.isdir(DESK) and int(cfg["n"][1:]) == ultimo:
                     io.open(DESK+cad,"w",encoding="utf-8").write(h)
                 sob = LOCALBASE+"/"+cfg["local"]+cad          # limpiar restos de antes
                 if os.path.exists(sob): os.remove(sob)
