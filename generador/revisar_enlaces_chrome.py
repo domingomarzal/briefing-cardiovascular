@@ -107,12 +107,12 @@ def cierra_ventana(wid):
         pass
 
 
-def revisa(lista):
+def revisa(lista, tanda_max=TANDA):
     wid = nueva_ventana()
     res = []
     try:
-        for i in range(0, len(lista), TANDA):
-            tanda = lista[i:i + TANDA]
+        for i in range(0, len(lista), tanda_max):
+            tanda = lista[i:i + tanda_max]
             tids = [abre(wid, e["url"], j == 0) for j, e in enumerate(tanda)]
             time.sleep(ESPERA)
             for e, tid in zip(tanda, tids):
@@ -169,7 +169,9 @@ def main():
     if elsevier:
         subprocess.run([sys.executable, os.path.join(G, "enlaces_directos.py"), str(n), "--pii"] + elsevier, check=True)
         # se comprueba que ScienceDirect abre de verdad
-        nuevos = revisa([e for e in enlaces(n) if e["clave"] in elsevier])
+        # ScienceDirect, DE UNO EN UNO: con 4 a la vez saca «Are you a robot?» (14-dic-2026).
+        # Si aun así sale captcha, quedan «dudoso»: se pide UN clic al usuario y se relee.
+        nuevos = revisa([e for e in enlaces(n) if e["clave"] in elsevier], tanda_max=1)
         for r in nuevos:
             previo[r["clave"]] = dict(r, antes="Page Not Found en la web de la sociedad")
         json.dump(dict(numero=f"n{n}", fecha=datetime.datetime.now().isoformat(timespec="seconds"),
