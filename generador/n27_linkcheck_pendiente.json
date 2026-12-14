@@ -1,0 +1,174 @@
+{
+ "numero": "n27",
+ "generado": "2026-12-14T07:23:36Z",
+ "motivo": "nube",
+ "explicacion": "La revision enlace a enlace en un navegador REAL (PASO 7b, capa 2) NO se puede hacer desde la nube: la politica de red del entorno deniega el CONNECT a doi.org, jacc.org, sciencedirect.com, ahajournals.org y nejm.org. La capa 1 (Crossref, verifica_enlaces.py) SI se ejecuto aqui: los 41 enlaces del numero superan la comprobacion de DOI registrado, titulo que casa y PII correcto. Queda pendiente abrir los enlaces en el Chrome real del usuario y comprobar que ninguno aterriza en 'Page Not Found'.",
+ "capa1_crossref": "OK: 41 de 41 enlaces verificados con verifica_enlaces.py el 14-dic-2026",
+ "total_enlaces": 41,
+ "subconjunto_riesgo": [
+  {
+   "clave": "a1",
+   "revista": "Circulation",
+   "doi": "10.1161/CIR.0000000000001498",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001498"
+  },
+  {
+   "clave": "a2",
+   "revista": "Circulation",
+   "doi": "10.1161/CIRCULATIONAHA.126.083262",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.126.083262"
+  },
+  {
+   "clave": "a7",
+   "revista": "Atherosclerosis",
+   "doi": "10.1016/j.atherosclerosis.2026.121987",
+   "url": "https://www.atherosclerosis-journal.com/article/S0021-9150(26)01353-5/fulltext"
+  },
+  {
+   "clave": "a10",
+   "revista": "J Am Heart Assoc",
+   "doi": "10.1161/JAHA.126.050719",
+   "url": "https://www.ahajournals.org/doi/10.1161/JAHA.126.050719"
+  },
+  {
+   "clave": "a11",
+   "revista": "J Am Heart Assoc",
+   "doi": "10.1161/JAHA.126.049420",
+   "url": "https://www.ahajournals.org/doi/10.1161/JAHA.126.049420"
+  },
+  {
+   "clave": "a13",
+   "revista": "N Engl J Med",
+   "doi": "10.1056/NEJMra2516382",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMra2516382"
+  },
+  {
+   "clave": "a15",
+   "revista": "JACC Adv",
+   "doi": "10.1016/j.jacadv.2026.103584",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103584"
+  },
+  {
+   "clave": "a16",
+   "revista": "JACC Adv",
+   "doi": "10.1016/j.jacadv.2026.103609",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103609"
+  },
+  {
+   "clave": "a17",
+   "revista": "JACC Adv",
+   "doi": "10.1016/j.jacadv.2026.103594",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2026.103594"
+  },
+  {
+   "clave": "a18",
+   "revista": "Circ Heart Fail",
+   "doi": "10.1161/CIRCHEARTFAILURE.126.014206",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCHEARTFAILURE.126.014206"
+  },
+  {
+   "clave": "a20",
+   "revista": "J Am Heart Assoc",
+   "doi": "10.1161/JAHA.126.051597",
+   "url": "https://www.ahajournals.org/doi/10.1161/JAHA.126.051597"
+  },
+  {
+   "clave": "a21",
+   "revista": "Circulation",
+   "doi": "10.1161/CIR.0000000000001487",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001487"
+  },
+  {
+   "clave": "a22",
+   "revista": "JACC Clin Electrophysiol",
+   "doi": "10.1016/j.jacep.2026.10.032",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacep.2026.10.032"
+  },
+  {
+   "clave": "a23",
+   "revista": "Heart Rhythm",
+   "doi": "10.1016/j.hrthm.2026.12.009",
+   "url": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03083-3/fulltext"
+  },
+  {
+   "clave": "a25",
+   "revista": "JACC Cardiovasc Imaging",
+   "doi": "10.1016/j.jcmg.2026.09.022",
+   "url": "https://www.jacc.org/doi/10.1016/j.jcmg.2026.09.022"
+  },
+  {
+   "clave": "a26",
+   "revista": "Circ Cardiovasc Interv",
+   "doi": "10.1161/CIRCINTERVENTIONS.125.016297",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.125.016297"
+  },
+  {
+   "clave": "a27",
+   "revista": "J Am Coll Cardiol",
+   "doi": "10.1016/j.jacc.2026.09.1867",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.09.1867"
+  },
+  {
+   "clave": "a28",
+   "revista": "JACC Cardiovasc Imaging",
+   "doi": "10.1016/j.jcmg.2026.09.021",
+   "url": "https://www.jacc.org/doi/10.1016/j.jcmg.2026.09.021"
+  },
+  {
+   "clave": "a32",
+   "revista": "EuroIntervention",
+   "doi": "10.4244/EIJ-D-26-00593",
+   "url": "https://eurointervention.pcronline.com/doi/10.4244/EIJ-D-26-00593"
+  },
+  {
+   "clave": "a33",
+   "revista": "Circulation",
+   "doi": "10.1161/CIRCULATIONAHA.126.083155",
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.126.083155"
+  },
+  {
+   "clave": "a34",
+   "revista": "J Am Heart Assoc",
+   "doi": "10.1161/JAHA.126.050720",
+   "url": "https://www.ahajournals.org/doi/10.1161/JAHA.126.050720"
+  },
+  {
+   "clave": "a35",
+   "revista": "EuroIntervention",
+   "doi": "10.4244/EIJ-D-26-00915",
+   "url": "https://eurointervention.pcronline.com/doi/10.4244/EIJ-D-26-00915"
+  },
+  {
+   "clave": "a36",
+   "revista": "EuroIntervention",
+   "doi": "10.4244/EIJ-D-26-00249",
+   "url": "https://eurointervention.pcronline.com/doi/10.4244/EIJ-D-26-00249"
+  },
+  {
+   "clave": "a38",
+   "revista": "Heart Rhythm",
+   "doi": "10.1016/j.hrthm.2026.12.008",
+   "url": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03082-1/fulltext"
+  },
+  {
+   "clave": "a40",
+   "revista": "Heart Rhythm",
+   "doi": "10.1016/j.hrthm.2026.11.042",
+   "url": "https://www.heartrhythmjournal.com/article/S1547-5271(26)03027-4/fulltext"
+  },
+  {
+   "clave": "a41",
+   "revista": "JACC Clin Electrophysiol",
+   "doi": "10.1016/j.jacep.2026.11.007",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacep.2026.11.007"
+  }
+ ],
+ "que_hacer": [
+  "python3 generador/revisar_enlaces.py 27",
+  "abrir las tandas de 4 con mcp__Control_Chrome__open_url / list_tabs / close_tab (20 s de espera)",
+  "los rotos -> python3 generador/enlaces_directos.py 27 --pii <claves>",
+  "python3 generador/verifica_enlaces.py 27 && python3 generador/gen_bilingue.py n27 && python3 generador/gen_audit_N27.py",
+  "sync.py, commit y push; actualizar el borrador de Gmail con update_draft solo si cambia el Destacado o el Top 3",
+  "escribir generador/n27_linkcheck_hecho.json (formato del N25) y retirar este fichero con mv"
+ ]
+}

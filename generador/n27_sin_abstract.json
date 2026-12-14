@@ -1,5 +1,70 @@
 [
  {
+  "pmid": "",
+  "journal": "Atherosclerosis",
+  "doi": "10.1016/j.atherosclerosis.2026.121991",
+  "title": "Polyvascular disease: Current evidence and practical considerations to optimize LDL-C management",
+  "ptypes": [
+   "(no indexado en PubMed)"
+  ],
+  "adate": "2026/12 (Crossref)",
+  "origen": "Crossref (PASO 1b)",
+  "seccion_probable": "3 Dislipemia",
+  "nota": "No esta en PubMed; Crossref no deposita resumen; Europe PMC inaccesible desde la nube (403 del proxy). Leer en la web del editor."
+ },
+ {
+  "pmid": "",
+  "journal": "Atherosclerosis",
+  "doi": "10.1016/j.atherosclerosis.2026.121988",
+  "title": "Implementation and clinical effectiveness of statin therapy in older adults with acute coronary syndromes",
+  "ptypes": [
+   "(no indexado en PubMed)"
+  ],
+  "adate": "2026/12 (Crossref)",
+  "origen": "Crossref (PASO 1b)",
+  "seccion_probable": "4 Cardiopatia isquemica",
+  "nota": "No esta en PubMed; Crossref no deposita resumen; Europe PMC inaccesible desde la nube. Leer en la web del editor."
+ },
+ {
+  "pmid": "",
+  "journal": "JACC Heart Fail",
+  "doi": "10.1016/j.jchf.2026.103638",
+  "title": "Rethinking Worsening Renal Function in Heart Failure: From Binary Definitions to Graded Risk",
+  "ptypes": [
+   "(no indexado en PubMed)"
+  ],
+  "adate": "2026/12 (Crossref)",
+  "origen": "Crossref (PASO 1b)",
+  "seccion_probable": "5 Insuficiencia cardiaca",
+  "nota": "No esta en PubMed; Crossref no deposita resumen. Leer en la web del editor."
+ },
+ {
+  "pmid": "43159096",
+  "journal": "JAMA",
+  "doi": "10.1001/jama.2026.23665",
+  "title": "Transthyretin Amyloid Cardiomyopathy in Gene Silencer Therapy",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09",
+  "origen": "Crossref (PASO 1b) + PubMed sin resumen",
+  "seccion_probable": "6 Miocardiopatias",
+  "nota": "En PubMed SIN resumen. Probable pieza de comentario/clinical insights; confirmar el tipo en la web de JAMA antes de incluirlo."
+ },
+ {
+  "pmid": "43159070",
+  "journal": "JAMA",
+  "doi": "10.1001/jama.2026.23201",
+  "title": "The 30-Year Legacy of Statin Therapy",
+  "ptypes": [
+   "Journal Article"
+  ],
+  "adate": "2026/12/09",
+  "origen": "Crossref (PASO 1b) + PubMed sin resumen",
+  "seccion_probable": "3 Dislipemia",
+  "nota": "En PubMed SIN resumen. Es el comentario que acompana al WOSCOPS a 30 anos (a8), segun 2 Minute Medicine: probable descarte por tipo."
+ },
+ {
   "pmid": "43170751",
   "journal": "JACC Cardiovasc Imaging",
   "doi": "10.1016/j.jcmg.2026.11.002",
